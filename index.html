@@ -1,0 +1,1033 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Garage French cleat walls</title>
+<meta name="description" content="Build plans for three French cleat walls and a car-ramp rack in a garage: 3D model, drawings, build steps, sheet plan, cut list and a combined shopping list.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600&family=Barlow+Condensed:wght@600;700&display=swap" rel="stylesheet">
+<style>
+
+:root{color-scheme:light dark;
+--bg:light-dark(#ffffff,#141517);
+--ink:light-dark(#17181a,#ecebe7);
+--mute:light-dark(#5a5c60,#a6a8ac);
+--line:light-dark(#e4e0d8,#2e3034);
+--band:light-dark(#e9d1a1,#2b2419);
+--soft:light-dark(#f8f1e2,#1d1a15);
+--red:light-dark(#c8262d,#ff676b);
+--pf:light-dark(#ecd09a,#b8925a);
+--cf:light-dark(#d9b06a,#9c7640);
+--hf:light-dark(#f6e7c8,#6d5b3e);
+--pine:light-dark(#f2dc8e,#a88f45);
+--edge:light-dark(#7d5e30,#f0dcb2);
+--hatch:light-dark(#b9b5ad,#55585d);
+--wallf:light-dark(#f3f2ef,#22252a);
+--btn:light-dark(#ffffff,#24262a)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.55 Barlow,system-ui,-apple-system,"Segoe UI",sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Barlow Condensed",Barlow,system-ui,sans-serif;font-weight:700;line-height:1.05;margin:0}
+h1{font-size:clamp(36px,5.4vw,54px);letter-spacing:-.01em}
+h2{font-size:clamp(28px,3.6vw,38px);margin-bottom:14px}
+h3{font-size:23px;font-weight:600;margin-bottom:6px}
+p{margin:0 0 12px;max-width:70ch}
+.band{padding-block:clamp(28px,4vw,56px);padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+.lede{font-size:clamp(17px,1.6vw,19px);max-width:62ch;margin-top:14px}
+.figs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0;margin-top:26px;border-top:2px solid var(--ink)}
+.figs div{padding:12px 14px 4px 0}
+.figs b{display:block;font:700 clamp(26px,3.4vw,38px)/1 "Barlow Condensed",Barlow,sans-serif}
+.figs span{color:var(--mute);font-size:14.5px}
+.figs div:first-child b{color:var(--red)}
+@media(max-width:640px){.figs{grid-template-columns:repeat(2,minmax(0,1fr))}}
+a{color:var(--red)}
+nav.scroll{display:flex;gap:6px;white-space:nowrap;margin-top:22px;padding-bottom:4px}
+nav.scroll a{flex:none;color:var(--ink);text-decoration:none;font-weight:500;padding:8px 12px;border:1px solid var(--line);border-radius:999px;font-size:15px}
+nav.scroll a:hover{border-color:var(--ink)}
+.scroll{overflow-x:auto}
+.stage{background:var(--band);padding:0 0 18px}
+#view{position:relative;height:clamp(340px,60vh,640px);max-width:1400px;margin:0 auto;touch-action:none}
+#c{display:block;width:100%;height:100%;outline:none;cursor:grab}
+#c:active{cursor:grabbing}
+#labels{position:absolute;inset:0;pointer-events:none;overflow:hidden}
+#labels span{position:absolute;left:0;top:0;white-space:nowrap;font-size:13px;font-weight:600;color:#17181a;background:rgba(255,255,255,.9);padding:2px 8px;border-radius:999px;box-shadow:0 1px 3px rgba(0,0,0,.18)}
+#labels span.warn{background:#fff3f2;color:#a3161c}
+#fallback{position:absolute;inset:0;display:none;place-items:center;text-align:center;padding:24px;color:var(--ink)}
+.vbar{max-width:1240px;margin:0 auto;display:flex;flex-wrap:wrap;gap:10px 18px;align-items:center;padding:12px max(5vw,16px) 0}
+.seg{display:flex;flex-wrap:wrap;gap:6px}
+button,.tog{font:600 15px Barlow,system-ui,sans-serif;color:var(--ink)}
+.seg button{min-height:44px;padding:0 16px;border-radius:999px;border:1.5px solid var(--ink);background:var(--btn);cursor:pointer}
+.seg button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+button:focus-visible,input:focus-visible,a:focus-visible{outline:3px solid var(--red);outline-offset:2px}
+.tog{display:inline-flex;align-items:center;gap:8px;min-height:44px;cursor:pointer}
+.tog input,.chk input{width:22px;height:22px;accent-color:var(--red);margin:0}
+.cap{max-width:1240px;margin:8px auto 0;padding:0 max(5vw,16px);font-size:14px;color:var(--mute)}
+.meas{background:var(--soft)}
+.inputs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin:18px 0 10px}
+@media(max-width:860px){.inputs{grid-template-columns:repeat(2,minmax(0,1fr))}.inputs small{min-height:3.95em}}
+.inputs label{display:flex;flex-direction:column;gap:4px;font-weight:600}
+.inputs small{font-weight:400;color:var(--mute);font-size:14px;line-height:1.3;min-height:2.6em}
+.inputs input{font:600 20px Barlow,system-ui,sans-serif;padding:10px 12px;border:1.5px solid var(--ink);border-radius:8px;background:var(--bg);color:var(--ink);width:100%}
+.inputs input[aria-invalid=true]{border-color:var(--red)}
+.inputs em{font-style:normal;font-size:14px;color:var(--mute)}
+.note{font-size:14.5px;color:var(--mute)}
+.checks{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:14px;margin-top:22px}
+.checks div{border-top:3px solid var(--red);padding-top:10px}
+.checks b{display:block;font-weight:600;margin-bottom:2px}
+.checks p{font-size:15.5px;margin:0}
+.two{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:clamp(20px,3vw,44px);align-items:start}
+@media(max-width:900px){.two{grid-template-columns:minmax(0,1fr)}}
+figure{margin:0}
+figcaption{font-size:14px;color:var(--mute);margin-top:8px}
+.draw{overflow-x:auto;border:1px solid var(--line);border-radius:10px;background:var(--bg);padding:8px}
+.draw svg{display:block;width:100%;height:auto}
+#plan,#elev{min-width:560px}
+#elev{min-width:640px}
+svg text{fill:var(--ink);font:500 13px Barlow,system-ui,sans-serif}
+svg text.sm{fill:var(--mute)}
+svg text.halo{paint-order:stroke;stroke:var(--bg);stroke-width:4px;stroke-linejoin:round}
+.wl{fill:url(#hp);stroke:var(--hatch)}
+.hl{stroke:var(--hatch);stroke-width:1.2}
+.pa{fill:var(--pf);stroke:var(--edge);stroke-width:1}
+.cl{fill:var(--cf);stroke:var(--edge);stroke-width:1}
+.ho{fill:var(--hf);stroke:var(--edge);stroke-width:1}
+.fu{fill:var(--pine);stroke:var(--edge);stroke-width:1}
+.bk{fill:none;stroke:var(--edge);stroke-width:1;stroke-dasharray:4 3}
+.dm{stroke:var(--ink);stroke-width:1;fill:none}
+.ext{stroke:var(--mute);stroke-width:.6;stroke-dasharray:2 3}
+.ld{stroke:var(--mute);stroke-width:1;fill:none}
+.dot{fill:var(--ink)}
+.kerf{fill:var(--red)}
+.ceil{stroke:var(--ink);stroke-width:2}
+.dash{stroke:var(--mute);stroke-width:1;stroke-dasharray:6 4;fill:none}
+.cab{fill:var(--wallf);stroke:var(--mute)}
+.plate{fill:var(--bg);stroke:var(--ink)}
+.rec{background:var(--soft);border-radius:10px;padding:14px 16px;margin:14px 0}
+.rec b{color:var(--red)}
+.profs{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:20px;margin-top:8px}
+@media(max-width:760px){.profs{grid-template-columns:minmax(0,1fr)}}
+ol.steps{list-style:none;counter-reset:s;padding:0;margin:8px 0 0;display:grid;gap:0}
+ol.steps li{counter-increment:s;display:grid;grid-template-columns:52px minmax(0,1fr);gap:4px 14px;padding:16px 0;border-top:1px solid var(--line)}
+ol.steps li::before{content:counter(s);font:700 34px/1 "Barlow Condensed",sans-serif;color:var(--red);grid-row:span 2}
+ol.steps h3{font-size:21px}
+ol.steps p{margin:0;max-width:78ch}
+.phase{counter-increment:none!important;font:700 15px Barlow,sans-serif;color:var(--mute);padding:22px 0 4px;border:0!important;display:block!important}
+.phase::before{content:none!important}
+table{border-collapse:collapse;width:100%;font-size:15.5px}
+th,td{text-align:left;padding:10px 12px 10px 0;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-weight:600;color:var(--mute);font-size:14px;border-bottom:2px solid var(--ink)}
+td b{font-weight:600}
+td.n{font:700 20px/1.1 "Barlow Condensed",sans-serif;white-space:nowrap}
+.mat{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:clamp(20px,3vw,44px)}
+@media(max-width:860px){.mat{grid-template-columns:minmax(0,1fr)}}
+.chk{list-style:none;padding:0;margin:0}
+.chk li{border-bottom:1px solid var(--line)}
+.chk label{display:grid;grid-template-columns:28px 64px minmax(0,1fr);gap:10px;align-items:start;padding:11px 0;cursor:pointer}
+.chk .q{font:700 20px/1.1 "Barlow Condensed",sans-serif}
+.chk small{display:block;color:var(--mute);font-size:14px}
+.chk input:checked~span{text-decoration:line-through;color:var(--mute)}
+.tools{columns:2 220px;padding-left:18px;margin:0}
+.tools li{margin-bottom:6px}
+.foot{background:var(--band)}
+.foot p{max-width:80ch}
+@media(max-width:600px){table{font-size:14px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--line)}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:7.5em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7em;margin-inline-start:-7.5em;white-space:normal;color:var(--mute);font-size:13px;font-weight:500;font-family:Barlow,sans-serif}.stack td:empty{display:none}}
+@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important}}
+
+#notch{min-width:420px}#ramp{min-width:300px;max-width:460px;margin:0 auto}
+.ctl{fill:light-dark(#e9eaec,#c9ccd0);stroke:var(--ink)}
+.red{fill:light-dark(#f2c9c6,#8a3a36);stroke:var(--red);stroke-width:1.2}
+.keep{fill:light-dark(rgba(200,38,45,.08),rgba(255,103,107,.12));stroke:var(--red);stroke-dasharray:5 4}
+svg text.rt{fill:var(--red)}
+.sh{fill:none;stroke:var(--ink);stroke-width:1.5}
+.spare{fill:light-dark(#faf6ee,#2a261f);stroke:var(--edge);stroke-dasharray:4 3}
+.cut{fill:var(--bg);stroke:var(--red);stroke-width:1.2}
+svg text.st{font:600 15px Barlow,system-ui,sans-serif}
+.sheets{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:12px}
+@media(max-width:760px){.sheets{grid-template-columns:minmax(0,1fr)}}
+.sheets svg{min-width:0!important}
+.partno{display:inline-block;font:700 15px Barlow,sans-serif;color:var(--red);margin-bottom:6px}
+.run{display:flex;flex-wrap:wrap;gap:6px;margin:14px 0 4px;font-size:15px}
+.run span{padding:6px 10px;border-radius:6px;background:var(--bg);border:1px solid var(--line)}
+.run b{font-weight:600}
+.mtab td:first-child{font-weight:600}
+.buy td.n{color:var(--red)}
+.buy label{display:flex;gap:10px;align-items:flex-start;cursor:pointer}
+.buy input{width:22px;height:22px;accent-color:var(--red);margin:2px 0 0;flex:none}
+.buy input:checked+span{text-decoration:line-through;color:var(--mute)}
+.buy small{display:block;color:var(--mute);font-size:13.5px}
+@media print{.stage,nav.scroll,.vbar{display:none}.band{padding:14px 0}body{font-size:12pt}.draw{border:0}#planA,#elevA,#elevB,#notch{min-width:0}}
+</style>
+<script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
+</head>
+<body>
+
+<header class="band">
+ <div class="wrap">
+  <h1>Garage French cleat walls</h1>
+  <p class="lede">Three French cleat walls and a ramp rack along one side of the garage, all built from the same 3″ plywood cleats at 6″ on center. In the back corner, a 72″ panel on the toolbox wall runs into the corner over a furred-out indent, and a 46″ panel on the cabinet wall butts into it. By the garage door, a full 95-3/4″ panel is notched around the irrigation controller. Under the beam, two car ramps hang wide end up, one above the other. Everything comes out of four sheets of plywood.</p>
+  <div class="figs">
+   <div><b>213-3/4″</b><span>of cleat wall, 48″ tall</span></div>
+   <div><b>24 rows</b><span>3″ cleats, 6″ on center</span></div>
+   <div><b>4 sheets</b><span>¾″ plywood, plus 2×4s</span></div>
+   <div><b>2 ramps</b><span>hung under the beam</span></div>
+  </div>
+  <nav class="scroll" aria-label="Sections">
+   <a href="#render">Model</a><a href="#measure">Measurements</a><a href="#back">Back corner</a><a href="#front">Front wall</a><a href="#ramps">Ramp rack</a><a href="#cleats">Cleats</a><a href="#steps">Build steps</a><a href="#sheets">Sheet plan</a><a href="#cuts">Cut list</a><a href="#buy">Shopping list</a>
+  </nav>
+ </div>
+</header>
+
+<section class="stage" id="render" aria-label="3D model">
+ <div id="view">
+  <canvas id="c" aria-label="Rotatable 3D model of the garage side wall with all three French cleat walls and the ramp rack"></canvas>
+  <div id="labels" aria-hidden="true"></div>
+  <div id="fallback"><p>The 3D model needs WebGL, which this browser didn't provide. The drawings below show the same build.</p></div>
+ </div>
+ <div class="vbar">
+  <div class="seg" role="group" aria-label="Camera view">
+   <button id="v-side" type="button" aria-pressed="true">Whole side</button>
+   <button id="v-back" type="button" aria-pressed="false">Back corner</button>
+   <button id="v-corner" type="button" aria-pressed="false">Corner joint</button>
+   <button id="v-indent" type="button" aria-pressed="false">Indent</button>
+   <button id="v-wall" type="button" aria-pressed="false">Front wall</button>
+   <button id="v-notch" type="button" aria-pressed="false">Controller</button>
+   <button id="v-ramps" type="button" aria-pressed="false">Ramps</button>
+   <button id="v-door" type="button" aria-pressed="false">Door end</button>
+  </div>
+  <label class="tog"><input type="checkbox" id="t-hold" checked> Sample holders</label>
+  <label class="tog"><input type="checkbox" id="t-xray"> See through panels</label>
+ </div>
+ <p class="cap">Drag to orbit, scroll or pinch to zoom, right-drag or two-finger drag to pan. The cleat walls, notch and ramp rack are drawn to your measurements. The saw, toolbox, light, bulkhead and door hardware are placed from photos and are approximate. Holders are examples for scale.</p>
+</section>
+
+<section class="band meas" id="measure">
+ <div class="wrap">
+  <h2>The measurements behind every number</h2>
+  <p>Along the side wall, from the garage door to the back corner:</p>
+  <div class="run"><span><b>96″</b> front cleat wall</span><span><b>13-1/2″</b> beam, ramps under it</span><span><b>77″</b> storage rack</span><span><b>24″</b> cabinet</span><span><b>49″</b> to the back corner, with a <b>46″</b> cleat wall</span></div>
+  <div class="scroll" style="margin-top:14px"><table class="stack mtab"><thead><tr><th>Where</th><th>Measurement</th></tr></thead><tbody>
+   <tr><td>Back corner indent</td><td>2″ deep, 19″ wide, on the toolbox wall at the corner</td></tr>
+   <tr><td>Toolbox-wall outlet</td><td>72-1/2″ from the corner; top 50″ below the ceiling</td></tr>
+   <tr><td>Cabinet</td><td>49″ from the back corner; 24″ wide</td></tr>
+   <tr><td>Front wall span</td><td>96″, garage-door corner to the face of the beam</td></tr>
+   <tr><td>Irrigation controller</td><td>20-1/4″ to 29-1/4″ from the front corner; 39-1/4″ to 47-1/2″ below the ceiling</td></tr>
+   <tr><td>Front-wall outlet</td><td>Top 50″ below the ceiling, below the panel</td></tr>
+   <tr><td>Beam</td><td>13-1/2″ wide; bottom 87-1/2″ off the floor</td></tr>
+   <tr><td>Ceiling</td><td>100″ at the beam, 100-1/2″ at the door; the floor slopes toward the door</td></tr>
+   <tr><td>Door hardware</td><td>Track 13-3/4″ off the wall; opener 5″; automatic lock 7″</td></tr>
+   <tr><td>Car ramps</td><td>36″ long, 10″ high, 11″ wide</td></tr>
+   <tr><td>Storage rack</td><td>77″ long, 96″ high, 24″ deep</td></tr>
+  </tbody></table></div>
+
+  <h3 style="margin-top:26px">Check these before you cut</h3>
+  <div class="checks">
+   <div><b>Back corner: the bulkhead</b><p>Hold a tape at the toolbox panel's top outer corner, 72″ from the corner and ¼″ below the ceiling. If the bulkhead comes down there, notch the panel around it.</p></div>
+   <div><b>Back corner: the shop light's end</b><p>It runs almost to the cabinet wall. The panel plus cleat stands 1-1/2″ out, so the top cleat hits an end cap closer than about 2″. Slide the fixture if it's tight.</p></div>
+   <div><b>Back corner: hooks and outlet cable</b><p>Pull the two pins holding the drywall square by the cabinet. Scan the stud at the toolbox panel's end with a stud finder's AC mode: the outlet's cable likely runs up it.</p></div>
+   <div><b>Front wall: the sloping floor</b><p>The floor drops 1/2″ toward the door. Set every panel from a level line measured down from the ceiling, never up from the floor.</p></div>
+   <div><b>Front wall: opener and release cord</b><p>The opener sits 5″ out over the panel's top corner at the door end, so the cleats fit behind it. Keep the first 12″ of the top half free so the red emergency-release handle stays reachable.</p></div>
+   <div><b>Front wall: lock and controller</b><p>The door lock is 7″ out: no notch, but keep holders near the bottom door-end corner under 5″ deep. The controller's lid swings toward the beam, so keep 10″ beside it clear on the bottom two rows.</p></div>
+  </div>
+ </div>
+</section>
+
+<section class="band" id="back">
+ <div class="wrap">
+  <span class="partno">Part 1 · Back corner</span>
+  <h2>Fur the 2″ indent flush, then run the toolbox wall through the corner</h2>
+  <div class="two">
+   <figure>
+    <div class="draw"><svg id="planA" role="img" aria-label="Plan view of the back corner showing furring in the indent and the butt order of panels and cleats"></svg></div>
+    <figcaption>Plan view looking down at the back corner, cut through a cleat row, with the room at the bottom. The dashed outline shows the blocks between the furring strips, at the top, middle and bottom of the panel.</figcaption>
+   </figure>
+   <div>
+    <h3>The indent</h3>
+    <p>A panel screwed across a hollow will flex once it's loaded, so build the 19″ × 2″ indent out flush with the main wall first. Lay a straight 2×4 flat on the saw, set the fence to 2″, and rip; each 2×4 gives one strip, 1-1/2″ wide and exactly 2″ deep. Run two 48″ strips, one tight against the cabinet wall and one tight against the jog. Add a third on any stud in between; a 19″ indent almost certainly has one. Fit three blocks between the strips (top, middle, bottom, about 16″ long). Use construction adhesive on every piece and 4″ screws into the framing, then check with a level laid across onto the main wall.</p>
+    <h3 style="margin-top:20px">The corner</h3>
+    <p>The toolbox-wall panel goes in first, 48″ × 72″, all the way to the cabinet-wall drywall. It ends 1/2″ short of the outlet. The cabinet-wall panel butts against its face, giving up the indent depth plus ¾″, so it comes out at 46″. The cleats follow the same order: toolbox-wall cleats (71-1/4″) stop at the cabinet-wall panel, and cabinet-wall cleats (45-1/4″) butt into the toolbox cleats' faces. The joints are tight butts, with no end grain showing and no compound miters on a bevel.</p>
+   </div>
+  </div>
+  <figure style="margin-top:28px">
+   <div class="draw"><svg id="elevA" role="img" aria-label="Unfolded elevation of the back corner: toolbox wall and cabinet wall with eight cleat rows"></svg></div>
+   <figcaption>Unfolded elevation of the back corner, as you see it facing the corner: toolbox wall on the left, cabinet wall on the right. Rows are measured up from each panel's bottom edge, which sits 48-1/4″ below the ceiling. That leaves roughly 15″ above the saw's top, so keep the bottom row for shallow holders.</figcaption>
+  </figure>
+ </div>
+</section>
+
+<section class="band meas" id="front">
+ <div class="wrap">
+  <span class="partno">Part 2 · Front wall by the garage door</span>
+  <h2>One full sheet, notched at the bottom around the controller</h2>
+  <div class="two">
+   <figure>
+    <div class="draw"><svg id="notch" role="img" aria-label="Detail of the notch around the irrigation controller"></svg></div>
+    <figcaption>Front view as you face the wall, with the door end on the right. The dashed red area is where the controller's lid swings.</figcaption>
+   </figure>
+   <div>
+    <p>Trim a sheet to 95-3/4″ so it drops into the 96″ span with 1/8″ at each end. Hang it at the same height as the back corner, from ¼″ to 48-1/4″ below the ceiling.</p>
+    <p>The controller's bottom is only ¾″ above the panel's bottom edge. A closed cutout would leave a sliver that snaps and would trap the conduit and the power cord, so cut a <b>10″ × 9-1/2″</b> notch open through the bottom edge. On the panel itself, the notch runs from 19-5/8″ to 29-5/8″ from the door-end edge, giving 1/2″ of clearance on the top and both sides. Drill a 3/8″ hole at each inside corner, then cut between them.</p>
+    <p>The notch splits the bottom two cleat rows into a 19-5/8″ piece and a 66-1/8″ piece each. The other six rows run full length. The door track is 13-3/4″ off the wall, so every row is usable, including the top one.</p>
+    <p>To hang the panel, set its bottom edge on the ledger with the top tipped out, then lean it in. The open notch straddles the box as it goes.</p>
+   </div>
+  </div>
+  <figure style="margin-top:28px">
+   <div class="draw"><svg id="elevB" role="img" aria-label="Elevation of the front wall from the garage door to the storage rack, with the panel, notch, cleats and ramp rack"></svg></div>
+   <figcaption>Elevation of the front section, with the garage door on the right. Panel heights are measured from the ceiling; ramp rack heights from the floor. The dashed red areas are where holders shouldn't go.</figcaption>
+  </figure>
+ </div>
+</section>
+
+<section class="band" id="ramps">
+ <div class="wrap">
+  <span class="partno">Part 3 · Ramp rack under the beam</span>
+  <h2>Ramps hang wide end up, their end plates resting on short ledges</h2>
+  <div class="two">
+   <figure>
+    <div class="draw"><svg id="ramp" role="img" aria-label="Side section of a ramp hanging wide end up from a 2x6 ledge block that fits inside it"></svg></div>
+    <figcaption>Side section through the lower ramp, with the wall on the left. The upper one is identical, 40″ higher.</figcaption>
+   </figure>
+   <div>
+    <p>The 13-1/2″ under the beam fits one ramp's 11″ width but not two, so the ramps hang one above the other. Each ramp hangs upside down, open underside to the wall and end plate across the top. A 2×6 block, about 8″ wide and 5-1/2″ deep, slips up inside it between the side braces, and the end plate rests on the block. The weight sits over the block and the toe leans on the board, so the ramp can't swing out unless you lift it. A wooden turn button just above each end plate keeps it from getting bumped off.</p>
+    <p>Each ramp gets its own 13″ × 40″ board, cut from sheet 2's offcut. The lower board runs from 3″ to 43″ off the floor and the upper one from 43″ to 83″, both screwed into the beam's post. Each ledge top sits 37″ up from its board's bottom edge, which puts the ledges at 40″ and 80″ off the floor. The lower ramp's toe hangs to 4″ off the floor. The upper ramp's end plate stays 7″ under the beam, so you can lift it on, but a step stool helps.</p>
+    <p class="note">Before cutting the blocks, turn a ramp over and measure the clear width between its side braces, just under the end plate. Cut the blocks 1″ narrower than that. To take a ramp down, swing the button aside, lift an inch, and pull it off.</p>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="band meas" id="cleats">
+ <div class="wrap">
+  <h2>Every wall uses the same 3″ cleats at 6″ on center</h2>
+  <div class="two">
+   <div class="profs">
+    <figure><div class="draw"><svg viewBox="0 0 368 441" role="img" aria-label="Section through three wall cleats at 6 inch centers with a holder hung on the middle one"><defs><pattern id="hp2" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="7" class="hl"/></pattern></defs><rect x="18.0" y="14.0" width="52.8" height="417.6" style="fill:url(#hp2)" class="wl"/><rect x="70.8" y="14.0" width="18.0" height="417.6" class="pa"/><polygon points="88.8,402.8 106.8,402.8 106.8,329.9 88.8,347.9" class="cl"/><polygon points="88.8,258.8 106.8,258.8 106.8,185.9 88.8,203.9" class="cl"/><polygon points="88.8,114.8 106.8,114.8 106.8,41.9 88.8,59.9" class="cl"/><rect x="106.8" y="131.0" width="18.0" height="192.0" class="ho"/><rect x="124.8" y="305.0" width="100.8" height="18.0" class="ho"/><polygon points="88.8,203.9 106.8,185.9 106.8,131.0 88.8,131.0" class="ho"/><line x1="277.2" y1="402.8" x2="277.2" y2="258.8" class="dm"/><line x1="272.2" y1="402.8" x2="282.2" y2="402.8" class="dm"/><line x1="272.2" y1="258.8" x2="282.2" y2="258.8" class="dm"/><text x="284.4" y="335.8" text-anchor="start">6″ on center</text><line x1="106.8" y1="402.8" x2="284.4" y2="402.8" class="ext"/><line x1="106.8" y1="258.8" x2="284.4" y2="258.8" class="ext"/><line x1="127.2" y1="402.8" x2="127.2" y2="329.9" class="dm"/><line x1="122.2" y1="402.8" x2="132.2" y2="402.8" class="dm"/><line x1="122.2" y1="329.9" x2="132.2" y2="329.9" class="dm"/><text x="134.4" y="371.4" text-anchor="start">3″ face</text><line x1="156.0" y1="131.0" x2="156.0" y2="114.8" class="dm"/><line x1="151.0" y1="131.0" x2="161.0" y2="131.0" class="dm"/><line x1="151.0" y1="114.8" x2="161.0" y2="114.8" class="dm"/><text x="0.0" y="0.0" text-anchor="start"></text><text x="163.2" y="127.9">≈⅝″ to lift a holder in</text><text x="152.4" y="52.4">Wall cleat: long face out,</text><text x="152.4" y="69.4">bevel slopes down to the wall</text><line x1="150.0" y1="48.4" x2="98.4" y2="50.9" class="ld"/><circle cx="98.4" cy="50.9" r="2.5" class="dot"/><text x="152.4" y="177.2">Holder cleat: same stock,</text><text x="152.4" y="194.2">flipped, hooks into the V</text><line x1="150.0" y1="173.2" x2="99.6" y2="170.3" class="ld"/><circle cx="99.6" cy="170.3" r="2.5" class="dot"/><text x="63.6" y="435.2" text-anchor="end">¾″ panel</text><text x="98.4" y="435.2" text-anchor="middle">¾″</text><text x="44.4" y="35.6" text-anchor="middle" class="sm">wall</text><text x="109.2" y="37.9" class="sm">45°</text></svg></div><figcaption>Section through the wall, with a holder hung on the middle cleat.</figcaption></figure>
+    <figure><div class="draw"><svg viewBox="0 0 338 300" role="img" aria-label="A 5 and a half inch plywood strip ripped down the middle at 45 degrees into two cleats"><rect x="26.0" y="46.0" width="286.0" height="39.0" class="pa"/><polygon points="144.9,46.0 154.1,46.0 193.1,85.0 183.9,85.0" class="kerf"/><line x1="26.0" y1="22.6" x2="312.0" y2="22.6" class="dm"/><line x1="26.0" y1="17.6" x2="26.0" y2="27.6" class="dm"/><line x1="312.0" y1="17.6" x2="312.0" y2="27.6" class="dm"/><text x="169.0" y="14.6" text-anchor="middle">5-1/2″ strip, ¾″ plywood</text><text x="198.9" y="109.0">45° bevel, centered</text><line x1="196.3" y1="103.0" x2="171.6" y2="70.7" class="ld"/><circle cx="171.6" cy="70.7" r="2.5" class="dot"/><polygon points="18.2,202.0 137.1,202.0 176.1,241.0 18.2,241.0" class="cl"/><polygon points="161.9,202.0 319.8,202.0 319.8,241.0 200.9,241.0" class="cl"/><text x="98.8" y="263.0" text-anchor="middle">3″ long face</text><text x="98.8" y="193.0" text-anchor="middle">2-1/4″ short face</text><text x="239.2" y="193.0" text-anchor="middle">3″ long face</text><text x="239.2" y="263.0" text-anchor="middle">2-1/4″ short face</text><text x="169.0" y="297.0" text-anchor="middle" class="sm">Two identical cleats per strip (1/8″ kerf)</text></svg></div><figcaption>One rip at 90°, one bevel rip down the middle.</figcaption></figure>
+   </div>
+   <div>
+    <p>Rip 5-1/2″ strips of ¾″ plywood, then tilt the blade to 45° and rip each one down its center. That gives two identical cleats with a 3″ long face and a 2-1/4″ short face. Mount them long face out, with the bevel on top sloping down toward the wall. Rows sit at 0, 6, 12, 18, 24, 30, 36 and 42″ up from each panel's bottom edge.</p>
+    <p>At 6″ on center, a holder cleat cut from the same stock drops in with about ⅝″ to spare. One saw setup makes every wall cleat and every holder.</p>
+    <p>The saw's blade tilts left, so keep the fence on the right: the blade leans away from the fence and the offcut can't get trapped. Use a push block that rides the fence. Rip one strip and test a scrap holder before you run the rest.</p>
+    <p>Fasten each cleat with wood glue and 1-1/4″ screws every 8″, keeping the screws about 2″ away from the panel screws.</p>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="band" id="steps">
+ <div class="wrap">
+  <h2>Build steps</h2>
+  <ol class="steps">
+   <li class="phase">Prepare</li>
+   <li><h3>Clear both areas and run the checks</h3><p>Roll the saw out on its base. Pull the hooks by the cabinet, then move the ladder, hose and wire rack away from the front wall. Do the six checks under <a href="#measure">Measurements</a>.</p></li>
+   <li><h3>Mark every stud</h3><p>Use a stud finder on the toolbox wall, the cabinet wall and the front wall, from the ceiling down to about 50″, and under the beam from the floor up. Put tape on the ceiling above each one. Expect a stud inside the indent and a cluster of two or three under the beam.</p></li>
+   <li class="phase">Cut everything in one session</li>
+   <li><h3>Break down the plywood</h3><p>Follow the <a href="#sheets">sheet plan</a>. From sheet 1, cut the toolbox-wall panel at 48″ × 72″, then rip four 5-1/2″ × 48″ strips from the offcut. From sheet 3, trim the front panel to 95-3/4″ and cut the notch. Rip all of sheet 4 into eight 5-1/2″ × 96″ strips. Leave sheet 2 whole for now.</p></li>
+   <li><h3>Make all the cleats</h3><p>Tilt the blade to 45° and bevel-rip every strip down its center. That gives 16 long cleats at 96″ and 8 short ones at 48″. Break the sharp edges with 180-grit, and cut them to length later, in place.</p></li>
+   <li><h3>Rip furring, ledge blocks and buttons</h3><p>Rip two 2×4s laid flat at 2″, then cut two 48″ furring strips and three blocks about 16″ long. From a 2×6, cut two ledge blocks 1″ narrower than a ramp's inside width (about 8″) by 5-1/2″. Cut two turn buttons, 1-1/2″ × 4″, from scrap.</p></li>
+   <li class="phase">Back corner</li>
+   <li><h3>Level line and ledgers</h3><p>Mark 48-1/4″ below the ceiling at its lowest point over both walls, and carry the line level around the corner. Screw a straight 2×4 ledger to the studs on each wall with its top edge on the line. They hold the panels and set the bottom cleat row.</p></li>
+   <li><h3>Install the furring</h3><p>Dry-fit the strips and blocks in the indent, check them flush with a level, and shim where needed. Glue them in, and screw the strips to the framing with 4″ screws.</p></li>
+   <li><h3>Hang the toolbox-wall panel</h3><p>Set it on the ledger and slide it tight into the corner against the cabinet-wall drywall. Pre-drill and countersink, then drive 3″ screws into every stud and furring strip at 1-1/2″, 13-1/2″, 25-1/2″, 37-1/2″ and 46-1/2″ up from the bottom edge. The cleats will hide all but the top row of screws.</p></li>
+   <li><h3>Cut and hang the cabinet-wall panel</h3><p>Measure from the face of the toolbox panel to the cabinet; expect 46-1/4″. Subtract 1/4″ and cut sheet 2 to 48″ × that width, saving the offcut for the ramp boards. Set the panel on the ledger, push it tight against the toolbox panel, and screw it off at the same heights.</p></li>
+   <li><h3>Back-corner cleats</h3><p>Mark the rows on both panels with a story stick. Cut eight toolbox-wall cleats, about 71-1/4″, from long cleats; save the 24-5/8″ offcuts. Fit them first, each tight to the cabinet-wall panel and the bottom one sitting on the ledger. Then cut eight cabinet-wall cleats, about 45-1/4″, from the 48″ short cleats, and butt each one into its toolbox twin.</p></li>
+   <li class="phase">Front wall</li>
+   <li><h3>Level line and short ledgers</h3><p>Mark 48-1/4″ below the ceiling and carry it level; don't measure from the sloping floor. Cut the back-corner ledgers down and reuse them: a long one (about 60″) on the beam side of the controller's conduit, and a short one near the door. Keep both clear of the outlet and the cords.</p></li>
+   <li><h3>Hang the front panel</h3><p>Set it 1/8″ off the front corner and tip it in around the controller. Screw it to every stud at the same five heights, skipping any that land in the notch.</p></li>
+   <li><h3>Front-wall cleats</h3><p>Cut six long cleats at 95-3/4″ for rows three through eight. For the two notched rows, cut a 66-1/8″ piece from each of the last two long cleats and a 19-5/8″ piece from two of the 24-5/8″ offcuts, all flush to the notch.</p></li>
+   <li class="phase">Ramp rack and finish</li>
+   <li><h3>Fasten the ledges to the boards</h3><p>From sheet 2's offcut, cut two boards at 13″ × 40″. On each, mark the ledge top 37″ up from the bottom edge, centered. Glue a block's back edge on the mark, then drive three 3″ screws through the board into it from behind.</p></li>
+   <li><h3>Mount the boards</h3><p>Hang the lower board under the beam, 1/4″ from the front panel's end, with its bottom 3″ off the floor. Put the upper board directly above it, from 43″ to 83″. Check both for plumb and screw them into the beam's post every 12″, keeping clear of the ledge screws.</p></li>
+   <li><h3>Finish</h3><p>Pull the temporary ledgers and patch the holes. Give the plywood a coat of water-based poly or shellac so it stays clean, then roll the saw back.</p></li>
+   <li><h3>Hang the ramps</h3><p>Flip each ramp wide end up, open side to the board. Lift it just above its ledge, push it in so the block slides inside, and lower it until the end plate sits on the block. Screw a turn button just above each end plate, loose enough to swing aside.</p></li>
+  </ol>
+ </div>
+</section>
+
+<section class="band meas" id="sheets">
+ <div class="wrap">
+  <h2>Four sheets cover all three walls and the ramp rack</h2>
+  <p>The offcut from the toolbox-wall panel's sheet makes all the cabinet-wall cleats, and sheet 2's offcut makes both ramp boards. That leaves one full sheet for all the long cleats.</p>
+  <div class="sheets"><figure><div class="draw"><svg viewBox="0 0 515 288" role="img" aria-label="Sheet 1 · back corner"><text x="8" y="15" class="st">Sheet 1 · back corner</text><rect x="8" y="30" width="499.2" height="249.6" class="sh"/><rect x="8.0" y="30.0" width="374.4" height="249.6" class="pa"/><rect x="383.1" y="30.0" width="28.6" height="249.6" class="cl"/><rect x="412.3" y="30.0" width="28.6" height="249.6" class="cl"/><rect x="441.6" y="30.0" width="28.6" height="249.6" class="cl"/><rect x="470.8" y="30.0" width="28.6" height="249.6" class="cl"/><text x="195.2" y="144.4" text-anchor="middle" class="">Toolbox-wall panel</text><text x="195.2" y="175.6" text-anchor="middle" class="sm">48″ × 72″</text><text transform="translate(442.2,154.8) rotate(-90)" text-anchor="middle" class="sm halo">4 strips 5-1/2″ × 48″</text><text transform="translate(472.4,154.8) rotate(-90)" text-anchor="middle" class="sm halo">→ 8 cabinet-wall cleats</text></svg></div></figure><figure><div class="draw"><svg viewBox="0 0 515 288" role="img" aria-label="Sheet 2 · back corner + ramps"><text x="8" y="15" class="st">Sheet 2 · back corner + ramps</text><rect x="8" y="30" width="499.2" height="249.6" class="sh"/><rect x="8.0" y="30.0" width="239.2" height="249.6" class="pa"/><rect x="247.8" y="30.0" width="208.0" height="67.6" class="ho"/><rect x="247.8" y="98.2" width="208.0" height="67.6" class="ho"/><rect x="456.5" y="30.0" width="20.8" height="7.8" class="ho"/><rect x="456.5" y="38.5" width="20.8" height="7.8" class="ho"/><rect x="247.8" y="166.5" width="259.4" height="113.1" class="spare"/><text x="127.6" y="139.2" text-anchor="middle" class="">Cabinet-wall panel</text><text x="127.6" y="170.4" text-anchor="middle" class="sm">48″ × 46″, cut to fit</text><text x="351.7" y="69.5" text-anchor="middle" class="sm">Ramp board 13″ × 40″</text><text x="351.7" y="137.6" text-anchor="middle" class="sm">Ramp board 13″ × 40″</text><text x="377.2" y="227.6" text-anchor="middle" class="sm">Spare for holders</text><text x="377.2" y="253.6" text-anchor="middle" class="sm">about 21″ × 49″</text></svg></div></figure><figure><div class="draw"><svg viewBox="0 0 515 288" role="img" aria-label="Sheet 3 · front wall"><text x="8" y="15" class="st">Sheet 3 · front wall</text><rect x="8" y="30" width="499.2" height="249.6" class="sh"/><rect x="9.3" y="30.0" width="497.9" height="249.6" class="pa"/><polygon points="353.2,279.6 353.2,230.2 405.2,230.2 405.2,279.6" class="cut"/><text x="257.6" y="134.0" text-anchor="middle" class="">Front-wall panel, face up</text><text x="257.6" y="165.2" text-anchor="middle" class="sm">48″ × 95-3/4″</text><text x="379.3" y="220.3" text-anchor="middle" class="sm rt">notch 10″ × 9-1/2″</text><text x="501.0" y="53.4" text-anchor="end" class="sm">door end</text><text x="379.3" y="272.3" text-anchor="middle" class="sm"></text></svg></div></figure><figure><div class="draw"><svg viewBox="0 0 515 288" role="img" aria-label="Sheet 4 · cleats for both walls"><text x="8" y="15" class="st">Sheet 4 · cleats for both walls</text><rect x="8" y="30" width="499.2" height="249.6" class="sh"/><rect x="8.0" y="30.0" width="499.2" height="28.6" class="cl"/><rect x="8.0" y="59.2" width="499.2" height="28.6" class="cl"/><rect x="8.0" y="88.5" width="499.2" height="28.6" class="cl"/><rect x="8.0" y="117.8" width="499.2" height="28.6" class="cl"/><rect x="8.0" y="147.0" width="499.2" height="28.6" class="cl"/><rect x="8.0" y="176.2" width="499.2" height="28.6" class="cl"/><rect x="8.0" y="205.5" width="499.2" height="28.6" class="cl"/><rect x="8.0" y="234.8" width="499.2" height="28.6" class="cl"/><text x="257.6" y="48.7" text-anchor="middle" class="sm halo"></text><text x="257.6" y="78.0" text-anchor="middle" class="sm halo"></text><text x="257.6" y="107.2" text-anchor="middle" class="sm halo"></text><text x="257.6" y="136.5" text-anchor="middle" class="sm halo">8 strips 5-1/2″ × 96″ → 16 long cleats</text><text x="257.6" y="165.7" text-anchor="middle" class="sm halo"></text><text x="257.6" y="195.0" text-anchor="middle" class="sm halo"></text><text x="257.6" y="224.2" text-anchor="middle" class="sm halo"></text><text x="257.6" y="253.5" text-anchor="middle" class="sm halo"></text></svg></div></figure></div>
+  <p class="note" style="margin-top:12px">Left over for holders: six 24-5/8″ cleats, two 29-3/4″ cleats, and about 21″ × 49″ of plywood from sheet 2. Holders will need more cleat stock, so plan on a fifth sheet when you start building them.</p>
+ </div>
+</section>
+
+<section class="band" id="cuts">
+ <div class="wrap">
+  <h2>Cut list</h2>
+  <div class="scroll"><table class="stack"><thead><tr><th>Part</th><th>Qty</th><th>Size</th><th>From</th></tr></thead><tbody>
+   <tr><td colspan="4" class="phase" style="padding-top:18px">Cleat stock</td></tr>
+   <tr><td><b>Long cleat strips</b></td><td class="n">8</td><td>5-1/2″ × 96″, bevel-ripped into 16 cleats</td><td>Sheet 4</td></tr>
+   <tr><td><b>Short cleat strips</b></td><td class="n">4</td><td>5-1/2″ × 48″, bevel-ripped into 8 cleats</td><td>Sheet 1 offcut</td></tr>
+   <tr><td colspan="4" class="phase" style="padding-top:18px">Back corner</td></tr>
+   <tr><td><b>Toolbox-wall panel</b></td><td class="n">1</td><td>48″ × 72″</td><td>Sheet 1</td></tr>
+   <tr><td><b>Cabinet-wall panel</b></td><td class="n">1</td><td>48″ × 46″, cut to fit</td><td>Sheet 2</td></tr>
+   <tr><td><b>Toolbox-wall cleats</b></td><td class="n">8</td><td>71-1/4″</td><td>Long cleats</td></tr>
+   <tr><td><b>Cabinet-wall cleats</b></td><td class="n">8</td><td>45-1/4″</td><td>Short cleats</td></tr>
+   <tr><td><b>Furring strips</b></td><td class="n">2</td><td>1-1/2″ × 2″ × 48″, plus one on any stud between</td><td>2×4, ripped</td></tr>
+   <tr><td><b>Furring blocks</b></td><td class="n">3</td><td>1-1/2″ × 2″ × about 16″</td><td>2×4, ripped</td></tr>
+   <tr><td><b>Temporary ledgers</b></td><td class="n">2</td><td>About 72″ and 46″, reused on the front wall</td><td>2×4</td></tr>
+   <tr><td colspan="4" class="phase" style="padding-top:18px">Front wall</td></tr>
+   <tr><td><b>Panel</b></td><td class="n">1</td><td>48″ × 95-3/4″, notch 10″ × 9-1/2″</td><td>Sheet 3</td></tr>
+   <tr><td><b>Full-row cleats</b></td><td class="n">6</td><td>95-3/4″</td><td>Long cleats</td></tr>
+   <tr><td><b>Split-row cleats</b></td><td class="n">2 + 2</td><td>66-1/8″ and 19-5/8″</td><td>Long cleats; toolbox-cleat offcuts</td></tr>
+   <tr><td colspan="4" class="phase" style="padding-top:18px">Ramp rack</td></tr>
+   <tr><td><b>Ramp boards</b></td><td class="n">2</td><td>13″ × 40″</td><td>Sheet 2 offcut</td></tr>
+   <tr><td><b>Ledge blocks</b></td><td class="n">2</td><td>About 8″ × 5-1/2″, fit to your ramp</td><td>2×6, laid flat</td></tr>
+   <tr><td><b>Turn buttons</b></td><td class="n">2</td><td>1-1/2″ × 4″</td><td>¾″ plywood scrap</td></tr>
+  </tbody></table></div>
+ </div>
+</section>
+
+<section class="band meas" id="buy">
+ <div class="wrap">
+  <h2>Shopping list for the whole project</h2>
+  <p>Totals for everything, with each part's share beside them. Tick items off as you buy them; this browser remembers the ticks.</p>
+  <div class="scroll"><table class="stack buy"><thead><tr><th>Item</th><th>Total</th><th>Back corner</th><th>Front wall</th><th>Ramp rack</th></tr></thead><tbody>
+   <tr><td><label><input type="checkbox" id="b1"><span>¾″ plywood, 4×8<small>Birch for sheets 1 and 4, which also make cleats; sanded pine is fine for 2 and 3. Sheet 4 is all long cleats, shared by both walls.</small></span></label></td><td class="n">4</td><td>Sheets 1, 2 and half of 4</td><td>Sheet 3 and half of 4</td><td>Sheet 2 offcut</td></tr>
+   <tr><td><label><input type="checkbox" id="b3"><span>2×4 × 8′, straight and dry<small>Two ripped for furring; two as temporary ledgers, reused on both walls</small></span></label></td><td class="n">4</td><td>4</td><td>Reused</td><td>—</td></tr>
+   <tr><td><label><input type="checkbox" id="b4"><span>2×6, about 2′<small>An offcut is fine</small></span></label></td><td class="n">1</td><td>—</td><td>—</td><td>1</td></tr>
+   <tr><td><label><input type="checkbox" id="b5"><span>3″ construction screws, #9 or #10 star drive<small>Panels and ramp boards to studs, ledge blocks, ledgers</small></span></label></td><td class="n">~140</td><td>75</td><td>45</td><td>20</td></tr>
+   <tr><td><label><input type="checkbox" id="b6"><span>4″ construction screws<small>Furring into the framing</small></span></label></td><td class="n">~12</td><td>12</td><td>—</td><td>—</td></tr>
+   <tr><td><label><input type="checkbox" id="b7"><span>#8 × 1-1/4″ wood screws<small>Cleats to panels; about two 1 lb boxes</small></span></label></td><td class="n">~250</td><td>140</td><td>110</td><td>—</td></tr>
+   <tr><td><label><input type="checkbox" id="b8"><span>#10 × 2″ screws with washers<small>Turn buttons</small></span></label></td><td class="n">2</td><td>—</td><td>—</td><td>2</td></tr>
+   <tr><td><label><input type="checkbox" id="b9"><span>Construction adhesive<small>Furring and blocks</small></span></label></td><td class="n">1 tube</td><td>1</td><td>—</td><td>—</td></tr>
+   <tr><td><label><input type="checkbox" id="b10"><span>Wood glue, 16 oz<small>Cleats and ledge blocks</small></span></label></td><td class="n">1</td><td>Shared</td><td>Shared</td><td>Shared</td></tr>
+   <tr><td><label><input type="checkbox" id="b11"><span>Composite shims<small>Leveling the furring</small></span></label></td><td class="n">1 pack</td><td>1</td><td>—</td><td>—</td></tr>
+   <tr><td><label><input type="checkbox" id="b12"><span>180-grit sandpaper, painter's tape<small>Easing edges, marking studs</small></span></label></td><td class="n">—</td><td>Shared</td><td>Shared</td><td>—</td></tr>
+   <tr><td><label><input type="checkbox" id="b13"><span>Finish (optional)<small>Water-based poly or shellac, about a quart</small></span></label></td><td class="n">1 qt</td><td>Shared</td><td>Shared</td><td>Shared</td></tr>
+  </tbody></table></div>
+  <h3 style="margin-top:26px">Tools</h3>
+  <ul class="tools">
+   <li>Table saw, for the rips and bevel rips</li>
+   <li>Track saw or circular saw, to break down sheets</li>
+   <li>Jigsaw and a 3/8″ bit, for the notch</li>
+   <li>Drill and impact driver, with a countersink</li>
+   <li>4′ level, or a laser level</li>
+   <li>Stud finder with AC detection</li>
+   <li>Tape, speed square, pencil, story stick</li>
+   <li>Push block and featherboard</li>
+   <li>Caulk gun and a few clamps</li>
+   <li>Step stool</li>
+  </ul>
+ </div>
+</section>
+
+<footer class="band foot">
+ <div class="wrap">
+  <p>Cleat faces of 3.04″ and 2.29″ assume a 1/8″-kerf blade and ¾″ (23/32″) plywood. Panel heights are measured from the ceiling, and ramp rack heights from the floor. Cut the cleats and the cabinet-wall panel to fit once the panels before them are hung; the sizes here are what to expect.</p>
+ </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/three@0.128.0/build/three.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/three@0.128.0/examples/js/controls/OrbitControls.js"></script>
+<script>
+{
+const $ = id => document.getElementById(id);
+const T = 0.75, FF = 3.037, BF = 2.287, PITCH = 6, ROWS = 8, H = 48, GAP = 0.25, CLR = 0.5;
+const fr = v => {
+  const neg = v < 0; v = Math.abs(v);
+  const n = Math.round(v * 16); const w = Math.floor(n / 16); let r = n % 16, d = 16;
+  while (r && r % 2 === 0) { r /= 2; d /= 2; }
+  const s = r ? (w ? w + '-' + r + '/' + d : r + '/' + d) : String(w);
+  return (neg ? '-' : '') + s + '″';
+};
+
+/* ---------- Part 1: back corner drawings ---------- */
+const A = (() => {
+  const P = {D: 2, W: 19, O: 72.5, C: 49}, CEIL = 100;
+  function dv() {
+    const LA = Math.min(72, P.O - 0.5), LB = Math.max(12, P.C - P.D - 1), PB = CEIL - GAP - H;
+    return {LA, LB, PB, PT: PB + H, cA: LA - T, cB: LB - T};
+  }
+function furring() {
+  const D = P.D, W = P.W;
+  const one = W < 4;
+  const ext = one ? 0 : Math.max(0, Math.ceil((W - 3) / 16) - 1);
+  const nV = one ? 1 : 2 + ext;
+  const fs = [2.5, 3, 3.5, 4, 5, 6].find(x => x >= D + 2) || 6;
+  const blk = one ? 0 : (W - 1.5 * nV) / (nV - 1);
+  let per = 0, kind;
+  if (D <= 0.25) kind = 'shim';
+  else if (D <= 0.75) kind = 'ply';
+  else if (D <= 3.5) { kind = 'rip'; per = Math.max(1, Math.floor((3.5 + 0.125) / (D + 0.125))); }
+  else kind = 'edge';
+  const len = nV * 48 + (one ? 0 : 3 * blk * (nV - 1));
+  const n2x4 = kind === 'rip' ? Math.ceil(len * 1.1 / (96 * per)) : kind === 'edge' ? Math.ceil(len * 2.2 / 96) : 0;
+  return {nV, fs, blk, kind, per, n2x4, one};
+}
+
+
+/* ---------- plan view ---------- */
+function drawPlan() {
+  const svg = $('planA'); if (!svg) return;
+  const D = P.D, W = P.W;
+  const xl = W + 10, xr = -3.6, yt = -D - 6.4, yb = 14.5;
+  const cw = Math.max(svg.parentElement.clientWidth - 16, 560);
+  const s = Math.min(cw / (xl - xr), 34);
+  const w = (xl - xr) * s, h = (yb - yt) * s;
+  const X = x => +((xl - x) * s).toFixed(1), Y = y => +((y - yt) * s).toFixed(1);
+  const R = (x0, x1, y0, y1, c) => '<rect x="' + X(Math.max(x0, x1)) + '" y="' + Y(Math.min(y0, y1)) + '" width="' + (Math.abs(x1 - x0) * s).toFixed(1) + '" height="' + (Math.abs(y1 - y0) * s).toFixed(1) + '" class="' + c + '"/>';
+  const L = (x0, y0, x1, y1, c) => '<line x1="' + X(x0) + '" y1="' + Y(y0) + '" x2="' + X(x1) + '" y2="' + Y(y1) + '" class="' + c + '"/>';
+  const Tx = (x, y, t, a, c) => '<text x="' + X(x) + '" y="' + Y(y) + '" text-anchor="' + (a || 'start') + '" class="' + (c || '') + '">' + t + '</text>';
+  const wy = -D - 3.5;
+  let o = '<defs><pattern id="hp" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="7" class="hl"/></pattern></defs>';
+  o += R(xr, 0, wy, yb, 'wl') + R(0, W, wy, -D, 'wl') + R(W, xl, wy, 0, 'wl');
+  const f = furring();
+  if (f.kind !== 'shim') {
+    const xs = f.one ? [0] : Array.from({length: f.nV}, (_, i) => i === f.nV - 1 ? W - 1.5 : i * (1.5 + f.blk));
+    const fw = f.one ? W : 1.5;
+    xs.forEach((x, i) => {
+      if (!f.one && i < xs.length - 1) o += R(x + 1.5, xs[i + 1], -D, 0, 'bk');
+      o += R(x, x + fw, -D, 0, 'fu') + L(x, -D, x + fw, 0, 'ld') + L(x + fw, -D, x, 0, 'ld');
+    });
+  }
+  o += R(0, xl, 0, T, 'pa') + R(0, T, T, yb, 'pa') + R(T, xl, T, 2 * T, 'cl') + R(T, 2 * T, 2 * T, yb, 'cl');
+  // dims
+  const dy = -D - 5;
+  o += L(0, dy, W, dy, 'dm') + L(0, dy - 0.35, 0, dy + 0.35, 'dm') + L(W, dy - 0.35, W, dy + 0.35, 'dm');
+  o += L(0, dy + 0.35, 0, wy, 'ext') + L(W, dy + 0.35, W, wy, 'ext');
+  o += Tx(W / 2, dy - 0.45, 'indent width ' + fr(W), 'middle');
+  const dx = Math.max(2, W - 2.6);
+  if (D > 0) {
+    o += L(dx, -D, dx, 0, 'dm') + L(dx - 0.35, -D, dx + 0.35, -D, 'dm') + L(dx - 0.35, 0, dx + 0.35, 0, 'dm');
+    o += '<text x="' + (X(dx) + 6) + '" y="' + (Y(-D / 2) + 4.5) + '" class="halo">depth ' + fr(D) + '</text>';
+  }
+  o += Tx(W + 1.2, wy + 1.9, 'toolbox wall', 'start', 'halo');
+  o += '<text transform="translate(' + X(-1.8) + ',' + Y(yb - 0.6) + ') rotate(-90)" class="halo">cabinet wall</text>';
+  // callouts
+  const ax = 3.0;
+  const call = (ty, text, px, py) => Tx(ax, ty, text, 'end') + '<line x1="' + (X(ax) + 3) + '" y1="' + (Y(ty) - 4) + '" x2="' + X(px) + '" y2="' + Y(py) + '" class="ld"/><circle cx="' + X(px) + '" cy="' + Y(py) + '" r="2.5" class="dot"/>';
+  o += call(4.0, 'Toolbox-wall panel runs to the cabinet wall', 6.5, T / 2);
+  o += call(6.4, 'Its cleats stop at the cabinet-wall panel', 1.2, 1.12);
+  o += call(8.8, 'Cabinet-wall panel butts the toolbox panel', T / 2, 7.6);
+  o += call(11.2, 'Its cleats butt the toolbox-wall cleats', 1.12, 10.1);
+  if (f.kind !== 'shim') o += Tx(xl - 0.6, 4.0, 'Furring ripped to', 'start') + Tx(xl - 0.6, 4.0 + 17 / s, 'the indent depth', 'start') + '<line x1="' + (X(xl - 0.6) + 40) + '" y1="' + (Y(4.0) - 15) + '" x2="' + X(W - 0.75) + '" y2="' + Y(-D / 2) + '" class="ld"/><circle cx="' + X(W - 0.75) + '" cy="' + Y(-D / 2) + '" r="2.5" class="dot"/>';
+  o += Tx(xl - 0.6, yb - 0.8, 'room side', 'start', 'sm');
+  svg.setAttribute('viewBox', '0 0 ' + w.toFixed(0) + ' ' + h.toFixed(0));
+  svg.innerHTML = o;
+}
+
+/* ---------- unfolded elevation ---------- */
+function drawElev() {
+  const svg = $('elevA'); if (!svg) return;
+  const d = dv(), LA = d.LA, LB = d.LB;
+  const ul = -15, ur = LA + LB + 18, vt = -9, vb = 68;
+  const cw = Math.max(svg.parentElement.clientWidth - 16, 640);
+  const s = cw / (ur - ul);
+  const X = u => +((u - ul) * s).toFixed(1), Y = v => +((v - vt) * s).toFixed(1);
+  const R = (u0, u1, v0, v1, c) => '<rect x="' + X(Math.min(u0, u1)) + '" y="' + Y(Math.min(v0, v1)) + '" width="' + (Math.abs(u1 - u0) * s).toFixed(1) + '" height="' + (Math.abs(v1 - v0) * s).toFixed(1) + '" class="' + c + '"/>';
+  const L = (u0, v0, u1, v1, c) => '<line x1="' + X(u0) + '" y1="' + Y(v0) + '" x2="' + X(u1) + '" y2="' + Y(v1) + '" class="' + c + '"/>';
+  const Tx = (u, v, t, a, c) => '<text x="' + X(u) + '" y="' + Y(v) + '" text-anchor="' + (a || 'start') + '" class="' + (c || '') + '">' + t + '</text>';
+  const tick = (u, v) => L(u, v - 0.8, u, v + 0.8, 'dm');
+  const top = GAP, bot = GAP + H;
+  let o = '';
+  // bulkhead (approx)
+  const bh = LA - 73.5;
+  o += R(ul, Math.min(bh, -1), 0, 6, 'dash') + Tx(ul + 0.8, 4.2, 'bulkhead?', 'start', 'sm');
+  // panels
+  o += R(0, LA, top, bot, 'pa') + R(LA, LA + LB, top, bot, 'pa');
+  for (let r = 0; r < ROWS; r++) {
+    const vb0 = bot - PITCH * r;
+    o += R(0, LA - T, vb0 - FF, vb0, 'cl') + R(LA + T, LA + LB, vb0 - FF, vb0, 'cl');
+  }
+  // indent marker
+  o += L(LA - P.W, top - 2, LA - P.W, vb - 2, 'dash');
+  o += Tx(LA - P.W / 2, vb - 2.6, 'indent', 'middle', 'sm');
+  // ceiling
+  o += L(ul, 0, ur, 0, 'ceil') + Tx(ul + 0.5, -1.2, 'ceiling', 'start', 'sm');
+  // corner
+  o += L(LA, -6, LA, vb, 'dash') + Tx(LA, -6.6, 'corner', 'middle', 'sm');
+  // outlet
+  const ou0 = LA - P.O - 2.75, ou1 = LA - P.O;
+  o += R(ou0, ou1, 50, 54.5, 'plate') + Tx((ou0 + ou1) / 2, 58, 'outlet', 'middle', 'sm');
+  o += L(ou1 - 1.4, 0, ou1 - 1.4, 50, 'ext') + Tx(ou0 - 0.8, 30, '50″ to', 'end', 'sm') + Tx(ou0 - 0.8, 30 + 16 / s, 'outlet', 'end', 'sm');
+  // cabinet
+  const cu = LA + LB + 0.25;
+  o += R(cu, cu + 5, 2, vb, 'cab') + '<text transform="translate(' + X(cu + 3.4) + ',' + Y(40) + ') rotate(-90)" class="sm" text-anchor="middle">cabinet</text>';
+  // saw top
+  o += L(LA - 68, CEIL - 36, LA + 30, CEIL - 36, 'dash') + Tx(LA - 66, CEIL - 37.2, 'saw top, about 36″ off the floor', 'start', 'sm');
+  // top dims
+  const dv0 = -3.4;
+  o += L(0, dv0, LA, dv0, 'dm') + tick(0, dv0) + tick(LA, dv0) + Tx(LA / 2, dv0 - 0.9, fr(LA) + ' toolbox wall', 'middle');
+  o += L(LA, dv0, LA + LB, dv0, 'dm') + tick(LA + LB, dv0) + Tx(LA + LB / 2, dv0 - 0.9, fr(LB) + ' cabinet wall', 'middle');
+  // right dims
+  const ru = cu + 11;
+  o += L(ru, top, ru, bot, 'dm') + L(ru - 0.8, top, ru + 0.8, top, 'dm') + L(ru - 0.8, bot, ru + 0.8, bot, 'dm');
+  o += '<text transform="translate(' + (X(ru) + 16) + ',' + Y((top + bot) / 2) + ') rotate(-90)" text-anchor="middle">48″ panel</text>';
+  const r2 = cu + 6.8;
+  o += L(r2, bot - 6, r2, bot, 'dm') + L(r2 - 0.6, bot - 6, r2 + 0.6, bot - 6, 'dm') + L(r2 - 0.6, bot, r2 + 0.6, bot, 'dm');
+  o += Tx(r2 + 0.7, bot - 2.4, '6″', 'start', 'sm');
+  o += Tx(ru + 0.2, top - 0.9, '¼″ gap', 'middle', 'sm');
+  svg.setAttribute('viewBox', '0 0 ' + Math.round((ur - ul) * s) + ' ' + Math.round((vb - vt) * s));
+  svg.innerHTML = o;
+}
+
+
+  return {drawPlan, drawElev};
+})();
+
+/* ---------- Parts 2 and 3: front wall and ramps ---------- */
+const CT = {s0: 20.25, s1: 29.25, v0: 39.25, v1: 47.5};
+const RL = 36, RH = 10, BEAMW = 13.5, RACKW = 77, RACKD = 24, RACKH = 96, CABW = 24;
+const BACK = {D: 2, W: 19, O: 72.5, C: 49, LA: 72};
+const OUT = {s0: 12.4, s1: 15.15};
+const P = {S: 96, G: 13.5, R: 11, CH: 100, BB: 87.5};
+function dv() {
+  const g = 0.125;
+  const PL = Math.min(96, P.S - 0.25);
+  const PB = P.CH - GAP - H, PT = P.CH - GAP;
+  const n0 = CT.s0 - CLR - g, n1 = CT.s1 + CLR - g;
+  const nh = H + GAP - (CT.v0 - CLR);
+  const split = [];
+  for (let r = 0; r < ROWS; r++) if (PITCH * r < nh) split.push(r);
+  let lay = P.G >= 2 * P.R + 3 ? 'side' : P.G >= P.R + 1 ? 'stack' : 'tight';
+  let BW, bases;
+  const LW = Math.max(4, P.R - 3);
+  if (lay === 'side') { BW = Math.min(P.G - 0.5, 2 * P.R + 3); bases = [40]; }
+  else {
+    BW = Math.max(P.R + 0.5, Math.min(P.G - 0.5, P.R + 3));
+    const L = Math.max(37, Math.min(40, P.BB - 42.75));
+    bases = [L, L + 40];
+  }
+  const bk0 = bases[0] - RL - 1, bk1 = bases[bases.length - 1] + 3;
+  const fitsH = bases[bases.length - 1] + 2.75 <= P.BB;
+  const hang = lay === 'side' ? [[0.25, bases[0]], [0.75, bases[0]]] : [[0.5, bases[0]], [0.5, bases[1]]];
+  const sb0 = P.S + Math.max(0.25, (P.G - BW) / 2);
+  return {g, PL, PB, PT, n0, n1, nh, split, cF: n0, cBk: PL - n1, lay, BW, LW, bases, hang: hang.map(([f, L]) => [sb0 + f * BW, L]), bk0, bk1, BH: bk1 - bk0, fitsH, sb0, beamGap: P.S - PL - g, SB: P.S + P.G + RACKW + CABW + BACK.C - BACK.D};
+}
+
+/* ---- svg helpers ---- */
+const hatchDef = id => '<defs><pattern id="' + id + '" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="7" class="hl"/></pattern></defs>';
+function mk(svg, x0, x1, y0, y1, minW, flipX, maxW) {
+  const cw = Math.min(maxW || 1e9, Math.max(svg.parentElement.clientWidth - 16, minW));
+  const k = cw / (x1 - x0);
+  const X = flipX ? (s => +((x1 - s) * k).toFixed(1)) : (s => +((s - x0) * k).toFixed(1));
+  const Y = v => +((v - y0) * k).toFixed(1);
+  const R = (a0, a1, b0, b1, c, st) => '<rect x="' + Math.min(X(a0), X(a1)) + '" y="' + Math.min(Y(b0), Y(b1)) + '" width="' + Math.abs(X(a1) - X(a0)).toFixed(1) + '" height="' + Math.abs(Y(b1) - Y(b0)).toFixed(1) + '" class="' + c + '"' + (st ? ' style="' + st + '"' : '') + '/>';
+  const L = (a0, b0, a1, b1, c) => '<line x1="' + X(a0) + '" y1="' + Y(b0) + '" x2="' + X(a1) + '" y2="' + Y(b1) + '" class="' + c + '"/>';
+  const Tx = (a, b, t, an, c) => '<text x="' + X(a) + '" y="' + Y(b) + '" text-anchor="' + (an || 'start') + '" class="' + (c || '') + '">' + t + '</text>';
+  const dimH = (a0, a1, b, t, up) => L(a0, b, a1, b, 'dm') + L(a0, b - 0.6, a0, b + 0.6, 'dm') + L(a1, b - 0.6, a1, b + 0.6, 'dm') + Tx((a0 + a1) / 2, b + (up === false ? 1.9 : -0.7), t, 'middle');
+  const dimV = (a, b0, b1, t, side) => L(a, b0, a, b1, 'dm') + L(a - 0.6, b0, a + 0.6, b0, 'dm') + L(a - 0.6, b1, a + 0.6, b1, 'dm') + '<text x="' + (X(a) + (side === 'l' ? -6 : 6)) + '" y="' + (Y((b0 + b1) / 2) + 4.5) + '" text-anchor="' + (side === 'l' ? 'end' : 'start') + '" class="halo">' + t + '</text>';
+  svg.setAttribute('viewBox', '0 0 ' + Math.round((x1 - x0) * k) + ' ' + Math.round((y1 - y0) * k));
+  return {k, X, Y, R, L, Tx, dimH, dimV};
+}
+function panelPath(f, d, s0, s1, v0, v1) {
+  // panel outline with notch, in s (along wall) / v (below ceiling), clipped to view
+  const a = d.g, b = d.g + d.PL, top = GAP, bot = GAP + H, ns0 = d.g + d.n0, ns1 = d.g + d.n1, nt = bot - d.nh;
+  const pts = [[a, top], [b, top], [b, bot], [ns1, bot], [ns1, nt], [ns0, nt], [ns0, bot], [a, bot]];
+  return '<polygon points="' + pts.map(p => f.X(p[0]) + ',' + f.Y(p[1])).join(' ') + '" class="pa"/>';
+}
+function cleatRects(f, d) {
+  let o = '';
+  for (let r = 0; r < ROWS; r++) {
+    const vb = GAP + H - PITCH * r;
+    const segs = d.split.includes(r) ? [[d.g, d.g + d.n0], [d.g + d.n1, d.g + d.PL]] : [[d.g, d.g + d.PL]];
+    segs.forEach(([a, b]) => o += f.R(a, b, vb - FF, vb, 'cl'));
+  }
+  return o;
+}
+
+function drawNotch() {
+  const svg = $('notch'); if (!svg) return;
+  const d = dv();
+  const f = mk(svg, 6, 46, 27, 57.5, 420, true);
+  let o = hatchDef('hpn');
+  o += f.R(6, 46, 27, 57.5, '', 'fill:var(--wallf)');
+  o += panelPath(f, d) + cleatRects(f, d);
+  o += f.R(CT.s1, CT.s1 + 9.5, CT.v0, CT.v1, 'keep') + f.Tx(CT.s1 + 4.75, CT.v0 + 4.6, 'lid swings here', 'middle', 'rt');
+  o += f.R(CT.s0, CT.s1, CT.v0, CT.v1, 'ctl') + f.Tx((CT.s0 + CT.s1) / 2, CT.v0 + 4.4, 'controller', 'middle');
+  o += f.L(27.8, CT.v1, 27.8, 57.5, 'dash');
+  o += f.R(OUT.s0, OUT.s1, 50, 54.5, 'plate') + f.Tx((OUT.s0 + OUT.s1) / 2, 56.2, 'outlet', 'middle', 'sm');
+  const ns0 = d.g + d.n0, ns1 = d.g + d.n1, nt = GAP + H - d.nh, bot = GAP + H;
+  o += f.dimH(ns0, ns1, bot + 1.7, '10″ wide', false);
+  o += f.dimV(ns0 - 1.6, nt, bot, '9-1/2″ tall', 'r');
+  o += f.L(ns0, bot, ns0, bot + 5.2, 'ext') + f.L(ns1, bot, ns1, bot + 5.2, 'ext');
+  o += f.Tx(ns0 - 0.3, bot + 6.4, fr(CT.s0 - CLR) + ' from corner', 'start', 'sm') + f.Tx(ns1 + 0.3, bot + 6.4, fr(CT.s1 + CLR) + ' from corner', 'end', 'sm');
+  o += f.Tx(6.5, nt - 0.6, fr(CT.v0 - CLR) + ' below ceiling', 'end', 'sm halo') + f.L(ns0, nt, 6.6, nt, 'ext');
+  o += f.Tx(45.5, 29.2, '← toward the beam', 'start', 'sm') + f.Tx(6.5, 29.2, 'toward the door →', 'end', 'sm');
+  o += f.Tx(45.5, bot + 1.6, 'panel bottom edge', 'start', 'sm');
+  svg.innerHTML = o;
+}
+
+function drawElevB() {
+  const svg = $('elevB'); if (!svg) return;
+  const d = dv(), S = P.S, G = P.G, CH = P.CH;
+  const sMax = S + G + 30, sMin = -8;
+  const f = mk(svg, sMin, sMax, -12, CH + 6, 640, true);
+  const bb = CH - P.BB;
+  let o = hatchDef('hpe');
+  o += f.R(sMin, 0, 0, CH, 'wl', 'fill:url(#hpe)') + '<text transform="translate(' + (f.X(-4) + 4) + ',' + f.Y(CH / 2) + ') rotate(-90)" text-anchor="middle" class="sm halo">door wall</text>';
+  o += f.R(S, Math.min(S + BEAMW, sMax), 0, bb, 'wl', 'fill:url(#hpe)') + f.Tx(S + Math.min(BEAMW, sMax - S) / 2, bb / 2 + 1.5, 'beam', 'middle', 'halo');
+  o += f.R(S + G, sMax, CH - RACKH, CH, 'dash') + f.Tx(S + G + 2, CH - RACKH + 4, 'storage rack', 'end', 'sm');
+  o += f.L(sMin, 0, sMax, 0, 'ceil') + f.L(sMin, CH, sMax, CH, 'ceil') + f.Tx(sMax - 1, -1.4, 'ceiling', 'start', 'sm') + f.Tx(sMax - 1, CH + 4.5, 'floor', 'start', 'sm');
+  o += panelPath(f, d) + cleatRects(f, d);
+  o += f.R(0.2, 12, 1, 26, 'keep') + f.Tx(6, 14.4, 'opener', 'middle', 'rt halo') + f.Tx(6, 17, '5″ out', 'middle', 'rt halo') + f.Tx(6, 19.6, '+ cord', 'middle', 'rt halo');
+  o += f.R(0.5, 10, 44, 50, 'keep');
+  o += f.R(CT.s1 + 0.5, CT.s1 + 10, CT.v0, CT.v1 + 0.75, 'keep');
+  o += f.R(CT.s0, CT.s1, CT.v0, CT.v1, 'ctl') + f.L(27.8, CT.v1, 27.8, CH, 'dash');
+  o += f.R(OUT.s0, OUT.s1, 50, 54.5, 'plate');
+  o += f.Tx(5.2, 53.6, 'lock, 7″ out', 'middle', 'rt');
+  // ramp rack
+  const v = h => CH - h;
+  o += f.R(d.sb0, d.sb0 + d.BW, v(d.bk1), v(d.bk0), 'pa');
+  d.hang.forEach(([c, L]) => {
+    o += f.R(c - P.R / 2, c + P.R / 2, v(L + 0.25), v(L - RL), 'red');
+    o += f.R(c - d.LW / 2, c + d.LW / 2, v(L), v(L - 1.5), 'bk');
+    o += f.R(c - 2, c + 2, v(L + 1.9), v(L + 0.4), 'ho');
+  });
+  o += f.Tx(d.sb0 + d.BW / 2, v(d.bk1) - 1.4, 'ramps', 'middle');
+  // dims
+  o += f.dimH(d.g, d.g + d.PL, -5, fr(d.PL) + ' panel (span ' + fr(S) + ')');
+  o += f.dimV(-3, GAP, GAP + H, '48″', 'l');
+  d.bases.forEach((L, i) => { o += f.L(d.sb0 + d.BW + 0.5, v(L), d.sb0 + d.BW + 3.5, v(L), 'ext') + f.Tx(d.sb0 + d.BW + 3.8, v(L) + 1.2, fr(L) + ' up', 'end', 'sm'); });
+  o += f.Tx(S + G + 2, bb + 4, 'beam bottom ' + fr(P.BB) + ' up', 'end', 'sm');
+  svg.innerHTML = o;
+}
+
+function drawRamp() {
+  const svg = $('ramp'); if (!svg) return;
+  const d = dv(), L = d.bases[0], top = L + 7, bot = Math.max(-1, L - RL - 5);
+  const f = mk(svg, -5, 26, -3, top - bot + 2, 300, false, 460);
+  const Y = h => top - h;
+  let o = hatchDef('hpr');
+  o += f.R(-5, 0, Y(top), Y(bot), 'wl', 'fill:url(#hpr)');
+  if (bot <= 0) o += f.L(-5, Y(0), 26, Y(0), 'ceil') + f.Tx(25.5, Y(0) - 0.7, 'floor', 'end', 'sm');
+  o += f.R(0, T, Y(top), Y(Math.max(bot, d.bk0)), 'pa');
+  if (d.bases.length > 1) o += f.L(0, Y(d.bases[0] + 3), T, Y(d.bases[0] + 3), 'dm') + f.Tx(-0.6, Y(d.bases[0] + 3) + 1.2, 'board joint', 'end', 'sm');
+  const pts = [[T + 0.2, L + 0.25], [T + 10.2, L + 0.25], [T + 0.4, L - RL]];
+  o += '<polygon points="' + pts.map(p => f.X(p[0]) + ',' + f.Y(Y(p[1]))).join(' ') + '" class="red"/>';
+  o += f.R(T + 0.2, T + 10.2, Y(L + 0.3), Y(L), 'red');
+  o += f.R(T, T + 5.5, Y(L), Y(L - 1.5), 'fu');
+  o += f.R(T, 2 * T, Y(L + 1.9), Y(L + 0.4), 'ho');
+  o += f.L(T + 0.3, Y(L), T + 0.3, Y(L - RL), 'ld');
+  o += f.Tx(2 * T + 0.4, Y(L + 1.15) + 4 / f.k, 'turn button', 'start', 'sm');
+  o += f.Tx(T + 10.8, Y(L + 2.6), 'end plate rests', 'start') + f.Tx(T + 10.8, Y(L + 2.6) + 16 / f.k, 'on the ledge', 'start');
+  o += f.Tx(T + 6, Y(L - 0.75) + 4.5 / f.k, '2×6 block inside', 'start', 'sm halo');
+  o += f.Tx(T + 6, Y(L - 0.75) + 21 / f.k, 'the ramp, 5-1/2″ deep', 'start', 'sm halo');
+  o += f.Tx(T + 3.2, Y(L - RL + 3), 'toe rests on the board', 'start', 'sm');
+  o += f.Tx(T + 6.4, Y(L - 15), 'open side', 'start', 'sm halo') + f.Tx(T + 6.4, Y(L - 15) + 16 / f.k, 'faces the board', 'start', 'sm halo');
+  o += f.L(T + 10.6, Y(L), 25, Y(L), 'ext') + f.Tx(25.5, Y(L) - 5 / f.k, fr(L) + ' up', 'end', 'sm');
+  if (d.bases.length > 1) o += f.Tx(T + 1, Y(top) + 2.2, 'Upper ledge: identical, at ' + fr(d.bases[1]) + ' up', 'start', 'sm');
+  o += f.Tx(-0.6, Y(top) + 5, 'board', 'end', 'sm');
+  svg.innerHTML = o;
+}
+
+
+
+const drawAll = () => { A.drawPlan(); A.drawElev(); drawNotch(); drawElevB(); drawRamp(); };
+drawAll();
+const ro = new ResizeObserver(drawAll);
+['planA', 'elevA', 'notch', 'elevB', 'ramp'].forEach(id => ro.observe($(id).parentElement));
+try { const sv = JSON.parse(localStorage.getItem('gfc-buy-v1') || '{}'); document.querySelectorAll('.buy input').forEach(c => { if (sv[c.id]) c.checked = true; }); } catch (e) {}
+document.querySelectorAll('.buy input').forEach(c => c.addEventListener('change', () => {
+  try { const o = {}; document.querySelectorAll('.buy input').forEach(x => { if (x.checked) o[x.id] = 1; }); localStorage.setItem('gfc-buy-v1', JSON.stringify(o)); } catch (e) {}
+}));
+
+/* ---- 3D ---- */
+function init3D() {
+  if (!window.THREE || !THREE.OrbitControls) throw new Error('three.js not loaded');
+  const view = $('view'), cv = $('c');
+  const R3 = new THREE.WebGLRenderer({canvas: cv, antialias: true, alpha: true});
+  R3.setPixelRatio(Math.min(window.devicePixelRatio || 1, 2));
+  R3.shadowMap.enabled = true; R3.shadowMap.type = THREE.PCFShadowMap;
+  R3.setClearColor(0x000000, 0);
+  const scene = new THREE.Scene();
+  const cam = new THREE.PerspectiveCamera(50, 1, 1, 3000);
+  const ctl = new THREE.OrbitControls(cam, cv);
+  Object.assign(ctl, {enableDamping: false, minDistance: 10, maxDistance: 420, minPolarAngle: 0.05, maxPolarAngle: Math.PI * 0.55, minAzimuthAngle: -1.3, maxAzimuthAngle: 1.3, zoomSpeed: 0.9});
+  scene.add(new THREE.HemisphereLight(0xffffff, 0x9a9183, 0.78));
+  const sun = new THREE.DirectionalLight(0xffffff, 0.6);
+  sun.castShadow = true; sun.shadow.mapSize.set(2048, 2048);
+  Object.assign(sun.shadow.camera, {left: -120, right: 120, top: 120, bottom: -120, near: 60, far: 700});
+  sun.shadow.bias = -0.0003; sun.shadow.normalBias = 0.12; sun.shadow.radius = 3;
+  scene.add(sun, sun.target);
+  const side = new THREE.DirectionalLight(0xfff1de, 0.22); side.position.set(120, 90, 80); scene.add(side);
+
+  const tex = (w, h, draw) => { const c = document.createElement('canvas'); c.width = w; c.height = h; draw(c.getContext('2d'), w, h); const t = new THREE.CanvasTexture(c); t.anisotropy = 4; return t; };
+  const grain = tex(1024, 512, (g, w, h) => {
+    g.fillStyle = '#e6c993'; g.fillRect(0, 0, w, h);
+    for (let i = 0; i < 170; i++) {
+      const y = Math.random() * h, a = 4 + Math.random() * 14, fq = 0.002 + Math.random() * 0.006, ph = Math.random() * 6;
+      g.strokeStyle = Math.random() < 0.75 ? 'rgba(150,104,48,' + (0.04 + Math.random() * 0.09) + ')' : 'rgba(255,240,210,' + (0.1 + Math.random() * 0.15) + ')';
+      g.lineWidth = 0.6 + Math.random() * 2.4; g.beginPath();
+      for (let x = 0; x <= w; x += 16) { const yy = y + Math.sin(x * fq + ph) * a; x ? g.lineTo(x, yy) : g.moveTo(x, yy); }
+      g.stroke();
+    }
+  });
+  const plies = tex(16, 4, g => { g.fillStyle = '#f0dcb0'; g.fillRect(0, 0, 8, 4); g.fillStyle = '#c99d5c'; g.fillRect(8, 0, 8, 4); });
+  plies.wrapS = THREE.RepeatWrapping; plies.repeat.set(4.67, 1);
+  const S_ = (c, o) => new THREE.MeshStandardMaterial(Object.assign({color: c, roughness: 0.86, metalness: 0}, o || {}));
+  const M = {
+    wall: S_(0xeeeae4, {roughness: 0.96}), wall2: S_(0xf1efeb, {emissive: 0x6e6e6a}), floor: S_(0xbab7b1, {roughness: 1}), ceil: S_(0xf6f6f4, {emissive: 0x9c9c98}),
+    ply: S_(0xffffff, {map: grain}), cleat: S_(0xe2bf82), cap: S_(0xffffff, {map: plies}), hold: S_(0xf0d9aa), pine: S_(0xf2d27c),
+    black: S_(0x232427, {roughness: 0.7}), dark: S_(0x3a3d42), steel: S_(0xb9bdc1, {roughness: 0.35, metalness: 0.6}), door: S_(0xf4f4f1, {emissive: 0x8e8e8a}),
+    ctl: S_(0xe4e6e8, {roughness: 0.6}), plate: S_(0xf8f8f5), pvc: S_(0xf2f2ee), ramp: S_(0xb93a2c, {roughness: 0.75}), wood: S_(0xc79a5e),
+    grass: S_(0x8fb06a, {roughness: 1}), red: S_(0xc0262d, {roughness: 0.5}), bin: S_(0x2f3338), slate: S_(0x45505c),
+    maple: S_(0xeee0c0, {roughness: 0.8}), tb: S_(0xb8232a, {roughness: 0.55}), iron: S_(0x8b8f94, {roughness: 0.45, metalness: 0.35}), alu: S_(0xe6e7e8, {roughness: 0.4}), glow: new THREE.MeshBasicMaterial({color: 0xffffff})
+  };
+  const EM = new THREE.LineBasicMaterial({color: 0x6a4d24, transparent: true, opacity: 0.38});
+  const CLEAT = [[0, 0], [T, 0], [T, FF], [0, BF]];
+  const XR = [M.ply, M.cleat, M.cap, M.hold];
+  function setX(on) { XR.forEach(m => { m.transparent = on; m.opacity = on ? 0.2 : 1; m.depthWrite = !on; m.needsUpdate = true; }); req(); }
+  const HOLD = [[0, 0], [T, T], [T, FF], [0, FF]];
+  let G = null, HG = null, pending = false;
+  const req = () => { if (!pending) { pending = true; requestAnimationFrame(() => { pending = false; draw(); }); } };
+  ctl.addEventListener('change', req);
+  const edges = (me, g) => me.add(new THREE.LineSegments(new THREE.EdgesGeometry(g, 25), EM));
+  function box(x0, x1, y0, y1, z0, z1, m, op, grp) {
+    op = op || {};
+    const g = new THREE.BoxGeometry(Math.abs(x1 - x0), Math.abs(z1 - z0), Math.abs(y1 - y0));
+    const me = new THREE.Mesh(g, m);
+    me.position.set(-(x0 + x1) / 2, (z0 + z1) / 2, (y0 + y1) / 2);
+    me.castShadow = op.cast !== false; me.receiveShadow = true;
+    if (op.edge) edges(me, g);
+    (grp || G).add(me); return me;
+  }
+  function ext(pts, a0, a1, oB, zB, m, grp) {
+    const sh = new THREE.Shape(pts.map(p => new THREE.Vector2(p[0], p[1])));
+    const g = new THREE.ExtrudeGeometry(sh, {depth: a1 - a0, bevelEnabled: false});
+    const me = new THREE.Mesh(g, m);
+    me.rotation.y = -Math.PI / 2; me.position.set(-a0, zB, oB);
+    me.castShadow = true; me.receiveShadow = true; edges(me, g);
+    (grp || G).add(me); return me;
+  }
+  const W3 = p => new THREE.Vector3(-p[0], p[2], p[1]);
+  function bar(p1, p2, w, h, m, grp) {
+    const a = W3(p1), b = W3(p2), len = a.distanceTo(b);
+    const me = new THREE.Mesh(new THREE.BoxGeometry(w, h, len), m);
+    me.position.copy(a).add(b).multiplyScalar(0.5); me.lookAt(b);
+    me.castShadow = true; me.receiveShadow = true; (grp || G).add(me); return me;
+  }
+  function extB(pts, a0, a1, sFace, zB, m, grp) {
+    const sh = new THREE.Shape(pts.map(p => new THREE.Vector2(p[0], p[1])));
+    const g = new THREE.ExtrudeGeometry(sh, {depth: a1 - a0, bevelEnabled: false});
+    const me = new THREE.Mesh(g, m);
+    me.position.set(-sFace, zB, a0);
+    me.castShadow = true; me.receiveShadow = true; edges(me, g);
+    (grp || G).add(me); return me;
+  }
+  function holderB(SB, row, a0, a1, h, dep, PB) {
+    const zb = PB + PITCH * row, zt = zb + BF + FF, zs = zt - h;
+    extB(HOLD, a0, a1, SB - T, zb + BF, [M.cap, M.hold], HG);
+    box(SB - 3 * T, SB - 2 * T, a0, a1, zs, zt, M.hold, {edge: true}, HG);
+    if (dep) {
+      box(SB - 3 * T - dep, SB - 3 * T, a0, a1, zs, zs + T, M.hold, {edge: true}, HG);
+      const sh = Math.min(h - 1.2, dep * 0.9);
+      box(SB - 3 * T - dep, SB - 3 * T, a0, a0 + T, zs + T, zs + T + sh, M.hold, {edge: true}, HG);
+      box(SB - 3 * T - dep, SB - 3 * T, a1 - T, a1, zs + T, zs + T + sh, M.hold, {edge: true}, HG);
+    }
+    return zs + (dep ? T : 0);
+  }
+  function holder(row, a0, a1, h, dep, PB) {
+    const zb = PB + PITCH * row, zt = zb + BF + FF;
+    ext(HOLD, a0, a1, T, zb + BF, [M.cap, M.hold], HG);
+    box(a0, a1, 2 * T, 3 * T, zt - h, zt, M.hold, {edge: true}, HG);
+    const zs = zt - h;
+    if (dep) {
+      box(a0, a1, 3 * T, 3 * T + dep, zs, zs + T, M.hold, {edge: true}, HG);
+      const sh = Math.min(h - 1.2, dep * 0.9);
+      box(a0, a0 + T, 3 * T, 3 * T + dep, zs + T, zs + T + sh, M.hold, {edge: true}, HG);
+      box(a1 - T, a1, 3 * T, 3 * T + dep, zs + T, zs + T + sh, M.hold, {edge: true}, HG);
+    }
+    return zs + (dep ? T : 0);
+  }
+  function ramp(c, L) {
+    const R = P.R;
+    box(c - R / 2, c + R / 2, T + 0.3, T + 10.3, L, L + 0.25, M.ramp);
+    bar([c, T + 10.3, L + 0.1], [c, T + 0.6, L - RL], R, 0.2, M.ramp);
+    [-1, 1].forEach(sg => {
+      bar([c + sg * (R / 2 - 0.1), T + 9.6, L], [c + sg * (R / 2 - 0.1), T + 0.2, L - RL + 0.5], 0.15, 1.6, M.ramp);
+      bar([c + sg * (R / 2 - 0.6), T + 0.6, L - 0.1], [c + sg * (R / 2 - 0.6), T + 5.1, L - 18], 0.3, 1.2, M.ramp);
+    });
+  }
+
+  const labels = [];
+  const lab = (text, p, warn) => { const e = document.createElement('span'); e.textContent = text; if (warn) e.className = 'warn'; $('labels').append(e); labels.push({e, p}); };
+
+  function build() {
+    if (G) { scene.remove(G); G.traverse(o => { if (o.geometry) o.geometry.dispose(); }); }
+    G = new THREE.Group(); HG = new THREE.Group(); scene.add(G); G.add(HG);
+    $('labels').textContent = ''; labels.length = 0;
+    const d = dv(), S = P.S, Gp = P.G, CH = P.CH, BB = P.BB, PB = d.PB, PT = d.PT;
+    const SB = d.SB, XE = SB + BACK.D + 6, YE = 160;
+    // room
+    box(-6, XE, -6, YE, -1, 0, M.floor, {cast: false});
+    box(-90, -6, -6, YE, -1.2, -0.2, M.grass, {cast: false});
+    box(-6, XE, -6, 0, 0, CH, M.wall, {cast: false});
+    box(-6, 0, 0, 15, 0, CH, M.wall, {cast: false});
+    box(-6, 0, 15, YE, 84, CH, M.wall, {cast: false});
+    const cg = new THREE.PlaneGeometry(XE + 6, YE + 6), cm = new THREE.Mesh(cg, M.ceil);
+    cm.rotation.x = Math.PI / 2; cm.position.set(-(XE - 6) / 2, CH, (YE - 6) / 2); G.add(cm);
+    // beam
+    box(S, S + BEAMW, -6, YE, BB, CH, M.wall2, {cast: false});
+    // garage door, tracks, opener, lock
+    box(2, 88, 15.5, YE, CH - 4.6, CH - 2.6, M.door, {cast: false});
+    box(10, S, 13.75, 15.25, CH - 6, CH - 2.5, M.steel, {cast: false});
+    box(0.5, 3.5, 13.75, 15.25, 0, CH - 12, M.steel, {cast: false});
+    for (let i = 0; i < 6; i++) { const a0 = i / 6 * Math.PI / 2, a1 = (i + 1) / 6 * Math.PI / 2; bar([10 - 8 * Math.cos(a0), 14.5, CH - 12 + 8 * Math.sin(a0)], [10 - 8 * Math.cos(a1), 14.5, CH - 12 + 8 * Math.sin(a1)], 1.5, 3, M.steel); }
+    box(0.5, 10, 5, 11, CH - 15, CH - 2, M.black);
+    bar([6, 8, CH - 15], [6, 8, CH - 24], 0.12, 0.12, M.red); box(5.5, 6.5, 7.5, 8.5, CH - 26, CH - 24, M.red);
+    box(0.5, 3.5, 7, 10, CH - 50, CH - 45, M.black);
+    // controller, conduit, outlet
+    box(CT.s0, CT.s1, 0, 3.8, CH - CT.v1, CH - CT.v0, M.ctl, {edge: true});
+    box(CT.s0 + 1.2, CT.s1 - 3, 3.8, 3.9, CH - CT.v1 + 3.5, CH - CT.v0 - 1.5, M.dark, {cast: false});
+    const cyl = new THREE.Mesh(new THREE.CylinderGeometry(0.6, 0.6, CH - CT.v1, 16), M.pvc); cyl.position.set(-27.8, (CH - CT.v1) / 2, 1.4); cyl.castShadow = true; G.add(cyl);
+    box(OUT.s0, OUT.s1, 0, 0.25, CH - 54.5, CH - 50, M.plate, {cast: false});
+    box(OUT.s0 + 0.3, OUT.s1 - 0.3, 0.25, 2.2, CH - 53.5, CH - 51, M.black);
+    // storage rack
+    const r0 = S + Gp, r1 = r0 + RACKW;
+    [[r0 + 0.75, 1.5], [r1 - 0.75, 1.5], [r0 + 0.75, RACKD], [r1 - 0.75, RACKD]].forEach(([s, y]) => box(s - 0.75, s + 0.75, y - 0.75, y + 0.75, 0, RACKH, M.black));
+    [4, 26, 48, 70, 94.5].forEach(z => box(r0, r1, 0.8, RACKD + 0.7, z, z + 0.75, M.wood));
+    box(r0 + 4, r0 + 22, 2, 20, 26.75, 40, M.plate); box(r0 + 26, r0 + 44, 3, 19, 48.75, 57, M.dark); box(r0 + 48, r0 + 66, 3, 20, 70.75, 78, M.slate);
+    // panel with notch
+    const a = d.g, b = d.g + d.PL, ns0 = a + d.n0, ns1 = a + d.n1, nt = PB + d.nh;
+    box(a, ns0, 0, T, PB, PT, M.ply, {edge: true});
+    box(ns1, b, 0, T, PB, PT, M.ply, {edge: true});
+    box(ns0, ns1, 0, T, nt, PT, M.ply, {edge: true});
+    for (let r = 0; r < ROWS; r++) {
+      const zb = PB + PITCH * r;
+      if (d.split.includes(r)) { ext(CLEAT, a, ns0, T, zb, [M.cap, M.cleat]); ext(CLEAT, ns1, b, T, zb, [M.cap, M.cleat]); }
+      else ext(CLEAT, a, b, T, zb, [M.cap, M.cleat]);
+    }
+    // ramp rack
+    const sb0 = d.sb0, sb1 = sb0 + d.BW;
+    if (d.bases.length > 1) { const j = d.bases[0] + 3; box(sb0, sb1, 0, T, d.bk0, j - 0.06, M.ply, {edge: true}); box(sb0, sb1, 0, T, j + 0.06, d.bk1, M.ply, {edge: true}); }
+    else box(sb0, sb1, 0, T, d.bk0, d.bk1, M.ply, {edge: true});
+    d.hang.forEach(([c, L]) => {
+      box(c - d.LW / 2, c + d.LW / 2, T, T + 5.5, L - 1.5, L, M.pine, {edge: true});
+      ramp(c, L);
+      box(c - 2, c + 2, T, 2 * T, L + 0.4, L + 1.9, M.hold, {edge: true});
+    });
+    // ---- rest of the side wall: cabinet and the back corner ----
+    const BD = BACK.D, BWd = BACK.W, cb0 = SB - (BACK.C - BD) - CABW, cb1 = SB - (BACK.C - BD);
+    box(SB, SB + BD + 6, BWd, YE, 0, CH, M.wall, {cast: false});
+    box(SB + BD, SB + BD + 6, -6, BWd, 0, CH, M.wall, {cast: false});
+    box(cb0, cb1, 0, 24, 0, 93.5, M.maple);
+    box(cb1 - 0.6, cb1, 0, 24, 0, 93.5, M.black);
+    [[38.5, 92], [2.5, 37.5]].forEach(([z0, z1]) => {
+      const a = cb0 + 1, b = cb1 - 1, y = 24;
+      box(a, a + 2.6, y, y + 0.8, z0, z1, M.maple, {edge: true}); box(b - 2.6, b, y, y + 0.8, z0, z1, M.maple, {edge: true});
+      box(a + 2.6, b - 2.6, y, y + 0.8, z0, z0 + 2.6, M.maple, {edge: true}); box(a + 2.6, b - 2.6, y, y + 0.8, z1 - 2.6, z1, M.maple, {edge: true});
+      box(a + 3.6, a + 4.2, y + 0.8, y + 1.6, z0 + 4, z0 + 15, M.black);
+    });
+    const LA = BACK.LA, LB = BACK.C - BD - 1;
+    [[0, 1.5], [BWd - 1.5, BWd]].forEach(([a, b]) => box(SB, SB + BD, a, b, PB, PT, M.pine));
+    [[PB, PB + 1.5], [PB + 23.25, PB + 24.75], [PT - 1.5, PT]].forEach(([z0, z1]) => box(SB, SB + BD, 1.5, BWd - 1.5, z0, z1, M.pine));
+    box(SB - T, SB, 0, LA, PB, PT, M.ply, {edge: true});
+    box(SB - T - LB, SB - T, 0, T, PB, PT, M.ply, {edge: true});
+    for (let r = 0; r < ROWS; r++) {
+      const zb = PB + PITCH * r;
+      extB(CLEAT, T, LA, SB - T, zb, [M.cap, M.cleat]);
+      ext(CLEAT, SB - T - LB, SB - 2 * T, T, zb, [M.cap, M.cleat]);
+    }
+    box(SB - 0.25, SB, BACK.O, BACK.O + 2.75, CH - 54.5, CH - 50, M.plate, {cast: false});
+    box(SB - 16, SB, 73.5, YE, CH - 6, CH, M.wall2, {cast: false});
+    box(SB - 35.6, SB - 32.4, 3, 73.5, CH - 1.3, CH, M.alu, {cast: false});
+    box(SB - 35.2, SB - 32.8, 3.3, 73.2, CH - 2.3, CH - 1.3, M.glow, {cast: false});
+    const t0 = BACK.O - 2, sy = (y0, y1) => [SB - y1, SB - y0];
+    box(...sy(0.6, 19.4), t0, t0 + 30, 3, 37, M.tb);
+    box(...sy(1.2, 17.8), t0 + 6, t0 + 30, 37, 50, M.tb);
+    box(...sy(1.6, 17.2), t0 + 6, t0 + 30, 50, 61, M.tb);
+    [[19.4, t0 + 0.8, [9, 15, 21, 27, 32]], [17.8, t0 + 6.8, [41.5, 45.5]], [17.2, t0 + 6.8, [54, 57.5]]].forEach(([y, a, zs]) => zs.forEach(z => box(SB - y - 0.15, SB - y, a, t0 + 29.2, z - 0.12, z + 0.12, M.black, {cast: false})));
+    box(...sy(3, 30), 3, 43, 34.5, 36, M.iron);
+    box(...sy(3, 30), 43, 64, 34.9, 36, M.black);
+    box(...sy(30, 32.6), 1, 69, 32.4, 35.4, M.dark);
+    box(...sy(1.4, 3), 1, 69, 34, 35.2, M.dark);
+    [[8, 7], [40, 7], [8, 27], [40, 27]].forEach(([x, y]) => box(SB - y - 1, SB - y + 1, x - 1, x + 1, 1.2, 34.5, M.black));
+    box(...sy(9, 25), 13, 34, 25, 34.5, M.dark);
+    box(...sy(9, 25), 20.5, 24.5, 35.98, 36.05, M.red, {cast: false});
+    box(...sy(2.2, 32.4), 46.5, 49.2, 36, 38.7, M.alu, {edge: true});
+    let zb2 = holderB(SB, 4, 22, 44, 9, 7, PB);
+    [[24, 29], [30.5, 35.5], [37, 42]].forEach(([a, b]) => box(SB - 3 * T - 5.4, SB - 3 * T - 0.4, a, b, zb2, zb2 + 4.2, M.bin, {}, HG));
+    zb2 = holderB(SB, 6, 46, 70, 4.5, 3.6, PB);
+    for (let i = 0; i < 5; i++) { const a = 49 + i * 4.4; box(SB - 4.8, SB - 3.6, a, a + 0.4, zb2 - 22, zb2 + 2, M.steel, {}, HG); box(SB - 6.2, SB - 3.2, a - 0.8, a + 1.4, zb2, zb2 + 2.4, M.black, {}, HG); box(SB - 7.4, SB - 4.2, a - 0.5, a + 1.1, zb2 - 17, zb2 - 12, M.black, {}, HG); }
+    zb2 = holder(3, SB - 32, SB - 16, 7, 6, PB);
+    [SB - 29, SB - 21].forEach(a => { box(a, a + 2, 2.6, 9.4, zb2 + 2.4, zb2 + 5.4, M.slate, {}, HG); box(a + 0.2, a + 1.8, 4.6, 6.6, zb2 - 4.5, zb2 + 2.4, M.slate, {}, HG); box(a - 0.3, a + 2.3, 3.6, 7.8, zb2 - 7.5, zb2 - 4.5, M.black, {}, HG); });
+    // holders
+    let zs = holder(4, 44, 66, 9, 7, PB);
+    [[46, 51], [52.5, 57.5], [59, 64]].forEach(([p, q]) => box(p, q, 3.2, 8.6, zs, zs + 4.2, M.bin, {}, HG));
+    zs = holder(6, 70, 92, 4.5, 3.6, PB);
+    for (let i = 0; i < 5; i++) { const p = 73 + i * 4.2; box(p, p + 0.4, 3.6, 4.8, zs - 22, zs + 2, M.steel, {}, HG); box(p - 0.8, p + 1.4, 3.2, 6.2, zs, zs + 2.4, M.black, {}, HG); box(p - 0.8, p + 1.4, 3.2, 6.6, zs - 12, zs - 9.5, M.dark, {}, HG); box(p - 0.5, p + 1.1, 4.2, 7.4, zs - 17, zs - 12, M.black, {}, HG); }
+    zs = holder(1, 46, 68, 6, 5.5, PB);
+    [[48, 56], [58, 66]].forEach(([p, q]) => box(p, q, 3.1, 7.6, zs, zs + 4.4, M.slate, {}, HG));
+    zs = holder(2, 3, 15, 3, 0, PB);
+    [5.5, 12].forEach(p => { box(p - 0.6, p + 0.6, 2.25, 5.5, zs + 0.5, zs + 1.6, M.dark, {}, HG); const coil = new THREE.Mesh(new THREE.TorusGeometry(3.2, 0.7, 10, 28), M.slate); coil.position.set(-p, zs - 2.5, 6.2); coil.castShadow = true; HG.add(coil); });
+    HG.visible = $('t-hold').checked;
+
+    lab('Panel · ' + fr(d.PL) + ' × 48″', [S * 0.6, 1.6, PT - 1.6]);
+    lab('Controller notch', [(CT.s0 + CT.s1) / 2, 4.5, CH - CT.v0 + 3.5]);
+    lab('Ramp rack', [sb0 + d.BW / 2, 14, d.bases[0] - 16]);
+    lab('Beam', [S + 8, 24, BB - 3]);
+    lab('Door track, 13-3/4″ out', [52, 14.5, CH - 9]);
+    lab('Opener, 5″ out + release cord', [7, 9, CH - 29], true);
+    lab('Door lock, 7″ out', [2, 8.5, CH - 53]);
+    lab('Storage rack, 77″ × 96″', [r0 + 38, 26, 84]);
+    lab('Cabinet', [cb0 + 12, 26, 70]);
+    lab('Back corner · 46″ + 72″ panels', [SB - 24, 3, PT - 1.6]);
+    lab('Indent, furred flush', [SB + 1, BACK.W / 2, PB - 7]);
+    req();
+  }
+
+  const VIEWS = {
+    wall: () => ({p: [60, 134, 60], t: [62, 6, 54]}),
+    notch: () => ({p: [34, 34, P.CH - 36], t: [25, 0, P.CH - 44]}),
+    ramps: () => { const d = dv(); return {p: [d.sb0 + d.BW / 2 - 30, 66, 58], t: [d.sb0 + d.BW / 2 + 2, 4, 44]}; },
+    door: () => ({p: [30, 44, P.CH - 26], t: [4, 3, P.CH - 30]}),
+    side: () => { const d = dv(), hh = Math.atan(Math.tan(cam.fov * Math.PI / 360) * cam.aspect), dist = Math.max(158, (d.SB / 2 + 10) / Math.tan(hh)); return {p: [d.SB / 2 + 6, dist, 62], t: [d.SB / 2 + 6, 0, 58]}; },
+    corner: () => { const d = dv(); return {p: [d.SB - 28, 24, d.PB + 47], t: [d.SB - 1, 1, d.PB + 38]}; },
+    indent: () => { const d = dv(); return {p: [d.SB - 44, BACK.W + 30, d.PB + 22], t: [d.SB + BACK.D / 2, BACK.W / 2, d.PB + 24]}; },
+    back: () => { const d = dv(); return {p: [d.SB - 104, 84, 76], t: [d.SB - 14, 22, 70]}; }
+  };
+  let cur = 'side', anim = 0;
+  const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  function go(name, instant) {
+    cur = name;
+    Object.keys(VIEWS).forEach(n => $('v-' + n).setAttribute('aria-pressed', n === name ? 'true' : 'false'));
+    if (name === 'indent' && !$('t-xray').checked) { $('t-xray').checked = true; setX(true); }
+    const v = VIEWS[name](), p1 = W3(v.p), t1 = W3(v.t);
+    sun.target.position.copy(t1); sun.position.copy(t1).add(new THREE.Vector3(name === 'back' ? 40 : 60, 190, 170)); sun.target.updateMatrixWorld();
+    cancelAnimationFrame(anim);
+    if (instant || reduce) { cam.position.copy(p1); ctl.target.copy(t1); ctl.update(); req(); return; }
+    const p0 = cam.position.clone(), t0 = ctl.target.clone(), st = performance.now();
+    const step = now => {
+      const k = Math.min(1, (now - st) / 700), e = k < 0.5 ? 2 * k * k : 1 - ((-2 * k + 2) ** 2) / 2;
+      cam.position.lerpVectors(p0, p1, e); ctl.target.lerpVectors(t0, t1, e); ctl.update(); draw();
+      if (k < 1) anim = requestAnimationFrame(step);
+    };
+    anim = requestAnimationFrame(step);
+  }
+  const tmp = new THREE.Vector3();
+  function draw() {
+    R3.render(scene, cam);
+    const w = view.clientWidth, h = view.clientHeight, small = w < 560;
+    labels.forEach((L, i) => {
+      tmp.copy(W3(L.p)).project(cam);
+      const hide = tmp.z > 1 || tmp.z < -1 || Math.abs(tmp.x) > 1.05 || Math.abs(tmp.y) > 1.05 || (small && [3, 4, 6, 7, 8, 10].includes(i));
+      L.e.style.display = hide ? 'none' : '';
+      if (!hide) { const ew = L.e.offsetWidth / 2 + 4, x = Math.min(w - ew, Math.max(ew, (tmp.x + 1) / 2 * w)); L.e.style.transform = 'translate(' + x.toFixed(1) + 'px,' + ((1 - tmp.y) / 2 * h).toFixed(1) + 'px) translate(-50%,-50%)'; }
+    });
+  }
+  function size() {
+    const w = view.clientWidth, h = view.clientHeight; if (!w || !h) return;
+    R3.setSize(w, h, false); cam.aspect = w / h;
+    cam.fov = Math.min(72, Math.max(46, 2 * Math.atan(Math.tan(36 * Math.PI / 180) / cam.aspect) * 180 / Math.PI));
+    cam.updateProjectionMatrix(); req();
+  }
+  const vro = new ResizeObserver(size); vro.observe(view);
+  Object.keys(VIEWS).forEach(n => $('v-' + n).addEventListener('click', () => go(n)));
+  $('t-hold').addEventListener('change', e => { if (HG) HG.visible = e.target.checked; req(); });
+  $('t-xray').addEventListener('change', e => setX(e.target.checked));
+  build(); size(); go('side', true);
+  window.__fcw = {go, draw};
+}
+try { init3D(); } catch (e) { $('fallback').style.display = 'grid'; $('c').style.display = 'none'; console.warn(e); }
+}
+
+</script>
+</body>
+</html>
