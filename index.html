@@ -182,6 +182,7 @@ svg text.st{font:600 15px Barlow,system-ui,sans-serif}
 .sw-ctl{display:flex;flex-wrap:wrap;gap:10px 18px;align-items:center;margin:8px 0 12px}
 .sw-legend{display:flex;flex-wrap:wrap;gap:6px 18px;font-size:14px;color:var(--mute);margin:10px 0}
 .sw-dot{display:inline-block;width:11px;height:11px;border-radius:50%;margin-right:6px;vertical-align:-1px;border:1.5px solid var(--ink)}
+.sw-slot{display:inline-block;width:20px;height:7px;border-radius:4px;margin-right:6px;vertical-align:1px;background:var(--ink);opacity:.7}
 .sw-id{display:inline-block;min-width:22px;text-align:center;font:700 13px/20px Barlow,sans-serif;background:var(--ink);color:var(--bg);border-radius:5px;padding:0 5px}
 .sw-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,290px),1fr));gap:14px;margin-top:12px}
 .sw-card{background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:12px 14px}
@@ -191,12 +192,14 @@ svg text.st{font:600 15px Barlow,system-ui,sans-serif}
 .sw-card svg{width:100%;height:auto;display:block}
 .sw-card ul{margin:6px 0 0;padding-left:18px;font-size:14.5px}
 .sw-card li{margin:3px 0}
-.sw-pc{fill:var(--pf);stroke:var(--edge);stroke-width:1.2}
+.sw-pc{fill:light-dark(#e6c39b,#a9784e);stroke:var(--edge);stroke-width:1.2}
 .sw-dz{fill:none;stroke:var(--mute);stroke-width:1;stroke-dasharray:4 3}
 .sw-dm{stroke:var(--mute);stroke-width:.8;fill:none}
 .sw-s{fill:var(--ink)}
 .sw-e{fill:var(--bg);stroke:var(--ink);stroke-width:1.3}
 .sw-w{fill:#e0702e}
+.sw-dw{fill:light-dark(#f3dfb4,#e9cf9a);stroke:var(--ink);stroke-width:1.6}
+.sw-pk{fill:var(--ink);opacity:.7}
 #saw-s svg text.sw-t{font-size:12px}
 #saw-s svg text.sm{font-size:11.5px}
 #saw-s ol.steps{margin-top:0}
@@ -403,12 +406,12 @@ svg text.st{font:600 15px Barlow,system-ui,sans-serif}
 <section class="band meas" id="saw-s">
  <div class="wrap">
   <span class="partno">Part 6 · Sawhorse holders</span>
-  <h2>Two holders that stand the four sawhorses on end, two to a holder</h2>
+  <h2>Two red oak holders that stand the four sawhorses on end, two to a holder</h2>
   <div class="two">
    <div>
     <p>Each holder takes two folded Bauer 32″ adjustable sawhorses (57807), 2-3/4″ × 5-3/4″ × 43″ folded, standing on end in their own 3-1/4″ slots. A <b>boot</b> on the bottom row holds the feet behind a 1-1/2″ lip, and a <b>keeper</b> on the 36″ row has a front bar that stops the tops from tipping out. Two holders let you take down one pair at a time.</p>
-    <p>Each holder is 8-3/4″ wide. The boot sticks out 8-1/2″ from the panel and the keeper 10″. The keeper is 1-1/2″ deeper than the boot so a sawhorse can tilt its bottom out over the lip as you lift it down. A stored sawhorse's top sits about 1″ above the keeper bar and about 6″ below the ceiling.</p>
-    <p>Stand each sawhorse with the handle and grip tape facing you, the Bauer label facing its neighbor, and all the knobs pointing the same way. The arms and bar are only 2″ tall and the boot sides are 4″, so the knobs, 6″ to 7″ from each end, pass clear when you lift a sawhorse out.</p>
+    <p>They're built from 3/4″ red oak scrap, exactly 0.75″ thick, so every size matches the original plan. No screws show: the joints are glued, the screws sit on faces that end up against the wall or under the boot, and the keeper's bar goes on with dowels. The only screw heads you'll see are the four lock screws inside the slots, behind the sawhorses.</p>
+    <p>Each holder is 8-3/4″ wide. The boot sticks out 8-1/2″ from the panel and the keeper 10″, 1-1/2″ deeper so a sawhorse can tilt its bottom out over the lip as you lift it down. A stored sawhorse's top sits about 1″ above the keeper bar and about 6″ below the ceiling.</p>
     <p class="note">If the mini-split's indoor unit goes on the cabinet wall, hang these at the free end of the toolbox wall instead, between the tool shelf and the outlet. They use the same rows, and the pair needs 17-3/4″ of wall.</p>
    </div>
    <div>
@@ -420,39 +423,40 @@ svg text.st{font:600 15px Barlow,system-ui,sans-serif}
      <tr><td>Lock screws</td><td>Two per boot and two per keeper, into the wall cleat behind</td></tr>
     </tbody></table></div>
     <div class="rec"><b>Cleat direction:</b> glue each holder cleat's <b>short</b> face (2-9/32″) to the backer, with the square edge flush with the top. The long face (3-1/32″) faces the wall, and the bevel's sharp edge points down on the wall side, so it hooks over the wall cleats.</div>
+    <div class="rec"><b>Solid wood moves.</b> Oak swells and shrinks across its grain with the seasons, about 1/16″ across the 7″ floor. The parts are laid out so their movement lines up, except in two spots: the floor against the sides, and the divider on the floor. So the floor meets the sides with pocket screws and no glue, and the divider is glued only along its back 2″.</div>
    </div>
   </div>
 
   <h3 class="sub">3D view</h3>
   <div class="sw-ctl">
    <div class="seg" role="group" aria-label="Sawhorse holder view"><button type="button" id="sw-vBoot" aria-pressed="true">Boot (bottom)</button><button type="button" id="sw-vKeep" aria-pressed="false">Keeper (top)</button><button type="button" id="sw-vWall" aria-pressed="false">Both on the wall</button></div>
-   <div class="seg" role="group" aria-label="Sawhorse holder display"><button type="button" id="sw-tEx" aria-pressed="false">Exploded</button><button type="button" id="sw-tX" aria-pressed="false">See screws</button><button type="button" id="sw-tSaw" aria-pressed="true" disabled>Sawhorses</button></div>
+   <div class="seg" role="group" aria-label="Sawhorse holder display"><button type="button" id="sw-tFlip" aria-pressed="false">From behind</button><button type="button" id="sw-tEx" aria-pressed="false">Exploded</button><button type="button" id="sw-tX" aria-pressed="false">See screws</button><button type="button" id="sw-tSaw" aria-pressed="true" disabled>Sawhorses</button></div>
   </div>
   <div class="sw-v3" id="sw-v3"><canvas id="sw-cv" aria-label="3D model of the sawhorse holder"></canvas><div class="sw-labs" id="sw-labs"></div><div class="sw-nogl">The 3D view needs WebGL, which this browser didn't start. The piece drawings below show every part.</div></div>
-  <div class="sw-legend v"><span><span class="sw-dot" style="background:#4a4f57;border-color:#4a4f57"></span>Screws you drive at the bench</span><span><span class="sw-dot" style="background:#e0702e;border-color:#e0702e"></span>Lock screws, driven after hanging</span><span>Letters match the cut list</span><span>Drag to turn, scroll or pinch to zoom</span></div>
+  <div class="sw-legend v"><span><span class="sw-dot" style="background:#4a4f57;border-color:#4a4f57"></span>Screws, all on hidden faces</span><span><span class="sw-slot"></span>Pocket holes; "From behind" shows them</span><span><span class="sw-dot" style="background:#e9cf9a"></span>Dowels</span><span><span class="sw-dot" style="background:#e0702e;border-color:#e0702e"></span>Lock screws, driven after hanging</span><span>Letters match the cut list</span><span>"See screws" makes the wood see-through</span></div>
 
   <h3 class="sub">Cut list for both holders</h3>
-  <p>Everything is ¾″ plywood: about 4 square feet, so a 2′ × 4′ project panel covers it.</p>
-  <div class="scroll"><table class="stack"><thead><tr><th>Part</th><th>Name</th><th>Size</th><th>Per holder</th><th>Both</th></tr></thead><tbody>
-   <tr><td colspan="5" class="phase" style="padding-top:12px">Boot, the bottom piece</td></tr>
-   <tr><td><span class="sw-id">A</span></td><td><b>Boot backer</b></td><td>7-1/4″ × 6-3/4″</td><td class="n">1</td><td class="n">2</td></tr>
-   <tr><td><span class="sw-id">B</span></td><td><b>Floor</b></td><td>7-1/4″ wide × 7″ deep</td><td class="n">1</td><td class="n">2</td></tr>
-   <tr><td><span class="sw-id">C</span></td><td><b>Lip</b></td><td>7-1/4″ × 1-1/2″</td><td class="n">1</td><td class="n">2</td></tr>
-   <tr><td><span class="sw-id">D</span></td><td><b>Divider</b></td><td>6-1/4″ long × 3″ tall</td><td class="n">1</td><td class="n">2</td></tr>
-   <tr><td><span class="sw-id">E</span></td><td><b>Side</b></td><td>7-3/4″ long; 4″ tall at the back, tapering to 2-1/4″ at the front</td><td class="n">2</td><td class="n">4</td></tr>
-   <tr><td><span class="sw-id">F</span></td><td><b>Boot cleat</b></td><td>7-1/4″, from the 45° cleat strip</td><td class="n">1</td><td class="n">2</td></tr>
-   <tr><td colspan="5" class="phase" style="padding-top:12px">Keeper, the top piece</td></tr>
-   <tr><td><span class="sw-id">G</span></td><td><b>Keeper backer</b></td><td>7-1/4″ × 6″</td><td class="n">1</td><td class="n">2</td></tr>
-   <tr><td><span class="sw-id">H</span></td><td><b>Center arm</b></td><td>7-3/4″ × 2″</td><td class="n">1</td><td class="n">2</td></tr>
-   <tr><td><span class="sw-id">J</span></td><td><b>Outer arm</b></td><td>8-1/2″ × 2″</td><td class="n">2</td><td class="n">4</td></tr>
-   <tr><td><span class="sw-id">K</span></td><td><b>Front bar</b></td><td>8-3/4″ × 2″</td><td class="n">1</td><td class="n">2</td></tr>
-   <tr><td><span class="sw-id">L</span></td><td><b>Keeper cleat</b></td><td>7-1/4″, from the 45° cleat strip</td><td class="n">1</td><td class="n">2</td></tr>
+  <p>Everything is 3/4″ red oak. Run the grain the way the table says, because that is what keeps the glue joints sound. Backers <span class="sw-id">A</span> and <span class="sw-id">G</span> and the floor <span class="sw-id">B</span> are cut across a board, so they need stock at least 6-3/4″, 6″ and 7″ wide; a 1×8 (7-1/4″) does all three. If your scraps are narrower, edge-glue two pieces first and let them cure.</p>
+  <div class="scroll"><table class="stack"><thead><tr><th>Part</th><th>Name</th><th>Size</th><th>Grain runs</th><th>Per holder</th><th>Both</th></tr></thead><tbody>
+   <tr><td colspan="6" class="phase" style="padding-top:12px">Boot, the bottom piece</td></tr>
+   <tr><td><span class="sw-id">A</span></td><td><b>Boot backer</b></td><td>7-1/4″ × 6-3/4″</td><td>Side to side, along the 7-1/4″</td><td class="n">1</td><td class="n">2</td></tr>
+   <tr><td><span class="sw-id">B</span></td><td><b>Floor</b></td><td>7-1/4″ wide × 7″ deep</td><td>Side to side, along the 7-1/4″</td><td class="n">1</td><td class="n">2</td></tr>
+   <tr><td><span class="sw-id">C</span></td><td><b>Lip</b></td><td>7-1/4″ × 1-1/2″</td><td>Along the length</td><td class="n">1</td><td class="n">2</td></tr>
+   <tr><td><span class="sw-id">D</span></td><td><b>Divider</b></td><td>6-1/4″ long × 3″ tall</td><td>Along the length, front to back</td><td class="n">1</td><td class="n">2</td></tr>
+   <tr><td><span class="sw-id">E</span></td><td><b>Side</b></td><td>7-3/4″ long; 4″ tall at the back, tapering to 2-1/4″ at the front</td><td>Along the length, front to back</td><td class="n">2</td><td class="n">4</td></tr>
+   <tr><td><span class="sw-id">F</span></td><td><b>Boot cleat</b></td><td>7-1/4″, from the 45° cleat strip</td><td>Along the length</td><td class="n">1</td><td class="n">2</td></tr>
+   <tr><td colspan="6" class="phase" style="padding-top:12px">Keeper, the top piece</td></tr>
+   <tr><td><span class="sw-id">G</span></td><td><b>Keeper backer</b></td><td>7-1/4″ × 6″</td><td>Side to side, along the 7-1/4″</td><td class="n">1</td><td class="n">2</td></tr>
+   <tr><td><span class="sw-id">H</span></td><td><b>Center arm</b></td><td>7-3/4″ × 2″</td><td>Along the length</td><td class="n">1</td><td class="n">2</td></tr>
+   <tr><td><span class="sw-id">J</span></td><td><b>Outer arm</b></td><td>8-1/2″ × 2″</td><td>Along the length</td><td class="n">2</td><td class="n">4</td></tr>
+   <tr><td><span class="sw-id">K</span></td><td><b>Front bar</b></td><td>8-3/4″ × 2″</td><td>Along the length</td><td class="n">1</td><td class="n">2</td></tr>
+   <tr><td><span class="sw-id">L</span></td><td><b>Keeper cleat</b></td><td>7-1/4″, from the 45° cleat strip</td><td>Along the length</td><td class="n">1</td><td class="n">2</td></tr>
   </tbody></table></div>
 
   <h3 class="sub">Cutting plan</h3>
-  <p>Rip these strips on the table saw, then crosscut them. The lengths leave room for the kerf.</p>
-  <div class="scroll"><table class="stack"><thead><tr><th>Rip a strip</th><th>Crosscut into</th></tr></thead><tbody>
-   <tr><td><b>7-1/4″ × about 41″</b></td><td><span class="sw-id">A</span> 6-3/4″ × 2, <span class="sw-id">B</span> 7″ × 2, <span class="sw-id">G</span> 6″ × 2</td></tr>
+  <p>The lengths leave room for the kerf.</p>
+  <div class="scroll"><table class="stack"><thead><tr><th>Start with</th><th>Cut into</th></tr></thead><tbody>
+   <tr><td><b>1×8, about 45″</b></td><td>Crosscut six 7-1/4″ pieces, then rip them to width: <span class="sw-id">A</span> 6-3/4″ × 2, <span class="sw-id">B</span> 7″ × 2, <span class="sw-id">G</span> 6″ × 2. Cutting them this way puts their grain side to side.</td></tr>
    <tr><td><b>2″ × about 68″</b></td><td>For each holder: <span class="sw-id">H</span> 7-3/4″, <span class="sw-id">J</span> 8-1/2″ × 2, <span class="sw-id">K</span> 8-3/4″. Two 34″ strips work too.</td></tr>
    <tr><td><b>6-1/4″ × 16″</b></td><td>Two 7-3/4″ blanks. On each, draw a line from 4″ up on one end to 2-1/4″ up on the other and cut on it: two identical sides <span class="sw-id">E</span> per blank.</td></tr>
    <tr><td><b>3″ × 13″</b></td><td><span class="sw-id">D</span> 6-1/4″ × 2</td></tr>
@@ -461,54 +465,57 @@ svg text.st{font:600 15px Barlow,system-ui,sans-serif}
   </tbody></table></div>
 
   <h3 class="sub">What each piece looks like</h3>
-  <div class="sw-legend"><span><span class="sw-dot" style="background:var(--ink)"></span>Screw driven through this face</span><span><span class="sw-dot" style="background:var(--bg)"></span>A screw from another part lands here</span><span><span class="sw-dot" style="background:#e0702e;border-color:#e0702e"></span>Lock screw, after hanging</span><span><svg width="26" height="8" aria-hidden="true" style="vertical-align:middle"><line x1="0" y1="4" x2="26" y2="4" class="sw-dz"/></svg> Where another part sits</span></div>
+  <div class="sw-legend"><span><span class="sw-dot" style="background:var(--ink)"></span>Screw driven through this face</span><span><span class="sw-dot" style="background:var(--bg)"></span>A screw from another part lands here</span><span><span class="sw-slot"></span>Pocket hole</span><span><span class="sw-dot" style="background:#f3dfb4"></span>Dowel hole</span><span><span class="sw-dot" style="background:#e0702e;border-color:#e0702e"></span>Lock screw, after hanging</span><span><svg width="26" height="8" aria-hidden="true" style="vertical-align:middle"><line x1="0" y1="4" x2="26" y2="4" class="sw-dz"/></svg> Where another part sits</span></div>
   <div class="sw-grid" id="sw-grid"></div>
 
-  <h3 class="sub">Fasteners: where and how</h3>
-  <p>Glue every joint with Titebond III, tack parts with a couple of 18-gauge brads if it helps, then drive the screws. Pre-drill and countersink each one, because plywood edges split easily.</p>
-  <div class="scroll"><table class="stack"><thead><tr><th>Joint</th><th>Screw</th><th>Qty</th><th>Where</th><th>Drive from</th></tr></thead><tbody>
-   <tr><td colspan="5" class="phase" style="padding-top:12px">Boot</td></tr>
-   <tr><td>Cleat <span class="sw-id">F</span> to backer <span class="sw-id">A</span></td><td>1-1/4″</td><td class="n">3</td><td>1-1/8″ below the top edge; 3/4″ from each end and one centered</td><td>Wall side of the cleat, countersunk flush</td></tr>
-   <tr><td>Backer <span class="sw-id">A</span> to floor <span class="sw-id">B</span></td><td>2″</td><td class="n">2</td><td>3/8″ up from the bottom edge, 3/4″ in from each end</td><td>Back of the backer</td></tr>
-   <tr><td>Backer <span class="sw-id">A</span> to divider <span class="sw-id">D</span></td><td>2″</td><td class="n">1</td><td>2-1/4″ up from the bottom edge, centered</td><td>Back of the backer</td></tr>
-   <tr><td>Floor <span class="sw-id">B</span> to divider <span class="sw-id">D</span></td><td>2″</td><td class="n">2</td><td>Centered on the divider, 1-1/2″ and 4-3/4″ from the floor's back edge</td><td>Underneath</td></tr>
-   <tr><td>Floor <span class="sw-id">B</span> to lip <span class="sw-id">C</span></td><td>2″</td><td class="n">2</td><td>3/8″ from the front edge, 3/4″ in from each end</td><td>Underneath</td></tr>
-   <tr><td>Sides <span class="sw-id">E</span> to <span class="sw-id">A</span>, <span class="sw-id">B</span> and <span class="sw-id">C</span></td><td>2″</td><td class="n">10</td><td>Five per side. Backer edge: 3/8″ from the back, 1-1/4″ and 2-3/4″ up. Floor edge: 3/8″ up, 2-3/4″ and 5-3/4″ from the back. Lip: 3/8″ from the front, 1-1/2″ up.</td><td>Outside of each side</td></tr>
-   <tr><td colspan="5" class="phase" style="padding-top:12px">Keeper</td></tr>
-   <tr><td>Backer <span class="sw-id">G</span> to center arm <span class="sw-id">H</span></td><td>2″</td><td class="n">2</td><td>Centered, 5/8″ and 1-3/8″ below the top edge</td><td>Back of the backer, <b>before</b> the cleat goes on</td></tr>
-   <tr><td>Cleat <span class="sw-id">L</span> to backer <span class="sw-id">G</span></td><td>1-1/4″</td><td class="n">2</td><td>1″ below the top edge, 3/4″ from each end</td><td>Wall side of the cleat, countersunk flush</td></tr>
-   <tr><td>Outer arms <span class="sw-id">J</span> to backer <span class="sw-id">G</span></td><td>2″</td><td class="n">4</td><td>Two per arm, 3/8″ from its back end, 1/2″ and 1-1/2″ below the top</td><td>Outside of each arm, into the backer's end edge</td></tr>
-   <tr><td>Bar <span class="sw-id">K</span> to arms <span class="sw-id">H</span> and <span class="sw-id">J</span></td><td>2″</td><td class="n">6</td><td>Two into each arm end: 3/8″ in from each end of the bar and at the center, 5/8″ and 1-3/8″ below the top</td><td>Front of the bar</td></tr>
-   <tr><td colspan="5" class="phase" style="padding-top:12px">Hanging</td></tr>
-   <tr><td>Boot to the bottom-row cleat</td><td>1-1/4″</td><td class="n">2</td><td>3-1/4″ up from the backer's bottom edge (2-1/2″ above the floor), centered in each slot</td><td>Front, with a 6″ bit extension</td></tr>
-   <tr><td>Keeper to the 36″-row cleat</td><td>1-1/4″</td><td class="n">2</td><td>2″ up from the backer's bottom edge, centered in each slot, below the arms</td><td>Front</td></tr>
+  <h3 class="sub">Joints and fasteners</h3>
+  <p>Oak splits and snaps screws, so drill a clearance hole through the first piece and a 1/8″ pilot into the second for every #8 screw, and rub a little wax on the threads. Use fine-thread pocket screws, which are made for hardwood, with the pocket-hole jig set for 3/4″ stock. Glue is Titebond III.</p>
+  <div class="scroll"><table class="stack"><thead><tr><th>Joint</th><th>How</th><th>Where</th><th>Hidden by</th></tr></thead><tbody>
+   <tr><td colspan="4" class="phase" style="padding-top:12px">Boot</td></tr>
+   <tr><td>Cleat <span class="sw-id">F</span> to backer <span class="sw-id">A</span></td><td>Glue and clamp; 3 optional 1-1/4″ screws</td><td>1-1/8″ below the top edge; 3/4″ from each end and one centered</td><td>The wall: they go in from the cleat's wall side</td></tr>
+   <tr><td>Backer <span class="sw-id">A</span> to floor <span class="sw-id">B</span></td><td>Glue, plus 2 × 2″ screws</td><td>3/8″ up from the bottom edge, 3/4″ in from each end</td><td>The wall: driven from the back of the backer</td></tr>
+   <tr><td>Backer <span class="sw-id">A</span> to divider <span class="sw-id">D</span></td><td>1 × 2″ screw; glue the divider's back 2″ to the floor</td><td>2-1/4″ up from the bottom edge, centered</td><td>The wall</td></tr>
+   <tr><td>Lip <span class="sw-id">C</span> to floor <span class="sw-id">B</span></td><td>Glue and clamp</td><td>Along the floor's front edge</td><td>No fasteners</td></tr>
+   <tr><td>Backer <span class="sw-id">A</span> to sides <span class="sw-id">E</span></td><td>Glue, plus 4 × 1-1/4″ pocket screws</td><td>Two pocket holes at each end, 1″ and 2-3/4″ up</td><td>The wall: pockets on the back of the backer</td></tr>
+   <tr><td>Floor <span class="sw-id">B</span> to sides <span class="sw-id">E</span></td><td>4 × 1-1/4″ pocket screws, no glue</td><td>Two pocket holes at each end, 2″ and 5″ from the back edge</td><td>The underside of the boot</td></tr>
+   <tr><td colspan="4" class="phase" style="padding-top:12px">Keeper</td></tr>
+   <tr><td>Backer <span class="sw-id">G</span> to center arm <span class="sw-id">H</span></td><td>Glue, plus 2 × 2″ screws</td><td>Centered, 5/8″ and 1-3/8″ below the top edge</td><td>The cleat, which goes on over them</td></tr>
+   <tr><td>Backer <span class="sw-id">G</span> to outer arms <span class="sw-id">J</span></td><td>Glue, plus 2 × 1-1/4″ pocket screws</td><td>One pocket hole at each end, 1″ below the top</td><td>The cleat</td></tr>
+   <tr><td>Cleat <span class="sw-id">L</span> to backer <span class="sw-id">G</span></td><td>Glue and clamp; 2 optional 1-1/4″ screws</td><td>1″ below the top edge, 2-1/4″ in from each end</td><td>The wall</td></tr>
+   <tr><td>Bar <span class="sw-id">K</span> to arms <span class="sw-id">H</span> and <span class="sw-id">J</span></td><td>Glue, plus 6 dowels, 3/8″ × 1-1/4″</td><td>Two per arm end, 5/8″ and 1-3/8″ below the top: 3/4″ deep in the arm, 1/2″ in the bar</td><td>Inside the joint</td></tr>
+   <tr><td colspan="4" class="phase" style="padding-top:12px">Hanging</td></tr>
+   <tr><td>Boot to the bottom-row cleat</td><td>2 × 1-1/4″ lock screws</td><td>3-1/4″ up from the backer's bottom edge (2-1/2″ above the floor), centered in each slot; drive with a 6″ bit extension</td><td>The sawhorses, when they're stored</td></tr>
+   <tr><td>Keeper to the 36″-row cleat</td><td>2 × 1-1/4″ lock screws</td><td>2″ up from the backer's bottom edge, centered in each slot, below the arms</td><td>The sawhorses</td></tr>
   </tbody></table></div>
-  <p class="note">Per holder that's 29 of the 2″ screws and 9 of the 1-1/4″ (four of them lock screws). Lock screws pin a holder to its wall cleat so a foot catching the lip can't lift it off; back them out to move it. If one stops hard, it has hit a brad, so move over 1/2″.</p>
+  <p class="note">Per holder: 5 screws at 2″, 10 fine-thread pocket screws at 1-1/4″, 6 dowels, 4 lock screws at 1-1/4″, and up to 5 optional cleat screws at 1-1/4″. Black or bronze trim-head screws make the lock screws nearly disappear. A lock screw pins its holder to the wall cleat, so a foot catching the lip can't lift it off; back them out to move it. If one stops hard, it has hit a brad, so move over 1/2″.</p>
 
   <h3 class="sub">Build the boots (make two)</h3>
   <ol class="steps">
-   <li><h3>Cleat on the backer</h3><p>Glue cleat <span class="sw-id">F</span>'s short face to the back of backer <span class="sw-id">A</span>, flush with the top. Drive three 1-1/4″ screws from the cleat's wall side, countersunk flush.</p></li>
-   <li><h3>Floor</h3><p>Glue floor <span class="sw-id">B</span>'s back edge and butt it against the front face of <span class="sw-id">A</span>, bottoms flush. Drive two 2″ screws through the back of <span class="sw-id">A</span>, 3/8″ up.</p></li>
-   <li><h3>Lip</h3><p>Glue lip <span class="sw-id">C</span> onto the floor's front edge, front faces flush, and drive two 2″ screws up through the floor.</p></li>
-   <li><h3>Divider</h3><p>Glue divider <span class="sw-id">D</span> onto the floor, centered with 3-1/4″ on each side, running from the backer to the lip. Drive one screw through the back of <span class="sw-id">A</span> and two up through the floor.</p></li>
-   <li><h3>Sides</h3><p>Glue the end edges of <span class="sw-id">A</span>, <span class="sw-id">B</span> and <span class="sw-id">C</span>. Set each side <span class="sw-id">E</span> flush with the backer's back face and the floor's bottom, tall end at the back, and drive five 2″ screws per side.</p></li>
-   <li><h3>Check</h3><p>Each slot should be 3-1/4″ wide and 6-1/4″ deep. A scrap of rubber mat in each slot keeps the steel quiet.</p></li>
+   <li><h3>Drill first</h3><p>On the back of backer <span class="sw-id">A</span>, drill four pocket holes, two at each end, 1″ and 2-3/4″ up, aimed out toward the ends. On the underside of floor <span class="sw-id">B</span>, drill four more, two at each end, 2″ and 5″ from the back edge. Then drill and countersink <span class="sw-id">A</span>'s three screw holes: two 3/8″ up for the floor and one 2-1/4″ up for the divider.</p></li>
+   <li><h3>Cleat on the backer</h3><p>Glue cleat <span class="sw-id">F</span>'s short face to the back of <span class="sw-id">A</span>, flush with the top, and clamp it. Add the three optional screws from the cleat's wall side if you want them.</p></li>
+   <li><h3>Floor</h3><p>Glue floor <span class="sw-id">B</span>'s back edge and butt it against the front face of <span class="sw-id">A</span>, bottoms flush, pocket holes down. Drive the two 2″ screws through the back of <span class="sw-id">A</span>.</p></li>
+   <li><h3>Lip</h3><p>Glue lip <span class="sw-id">C</span> onto the floor's front edge, front faces flush, and clamp it.</p></li>
+   <li><h3>Divider</h3><p>Put glue on only the back 2″ of divider <span class="sw-id">D</span>'s bottom edge. Set it on the floor, centered with 3-1/4″ on each side, and drive the screw through the back of <span class="sw-id">A</span>.</p></li>
+   <li><h3>Sides</h3><p>Glue only the end edges of <span class="sw-id">A</span>, not the floor or lip. Clamp each side <span class="sw-id">E</span> flush with the backer's back face and the floor's bottom, tall end at the back, and drive two pocket screws from the back of <span class="sw-id">A</span> and two from under the floor.</p></li>
+   <li><h3>Check</h3><p>Each slot should be 3-1/4″ wide and 6-1/4″ deep. Ease the edges; a scrap of rubber mat in each slot keeps the steel quiet.</p></li>
   </ol>
 
   <h3 class="sub">Build the keepers (make two)</h3>
   <ol class="steps">
-   <li><h3>Center arm</h3><p>Glue center arm <span class="sw-id">H</span>'s back end to the front of backer <span class="sw-id">G</span>, centered and flush with the top. Drive two 2″ screws through <span class="sw-id">G</span> from the back, countersunk flush.</p></li>
-   <li><h3>Cleat</h3><p>Glue cleat <span class="sw-id">L</span>'s short face to the back of <span class="sw-id">G</span>, flush with the top, covering the arm screws. Drive two 1-1/4″ screws from the cleat's wall side, 3/4″ from each end.</p></li>
-   <li><h3>Outer arms</h3><p>Glue outer arms <span class="sw-id">J</span> over <span class="sw-id">G</span>'s end edges, flush with its top and back face, and drive two 2″ screws per arm.</p></li>
-   <li><h3>Bar</h3><p>Glue the front ends of all three arms, set bar <span class="sw-id">K</span> across them flush with their tops and the outer arms' outside faces, and drive six 2″ screws. Check that it's square before the glue sets.</p></li>
-   <li><h3>Check</h3><p>Each slot should be 3-1/4″ wide, and the bar's back face should sit 7-3/4″ in front of the backer. Sand off the sharp edges and give the glue a day before loading.</p></li>
+   <li><h3>Drill first</h3><p>On the back of backer <span class="sw-id">G</span>, drill a pocket hole at each end, 1″ below the top, aimed out toward the ends, and drill and countersink the two center-arm screw holes. Drill two 3/8″ dowel holes, 3/4″ deep, in the front end of each arm, 5/8″ and 1-3/8″ below the top and centered in the thickness. Mark the bar's back face from the arm ends with dowel centers and drill those six holes 1/2″ deep; a dowel jig does the same job.</p></li>
+   <li><h3>Center arm</h3><p>Glue center arm <span class="sw-id">H</span>'s back end to the front of <span class="sw-id">G</span>, centered and flush with the top, and drive the two 2″ screws from the back of <span class="sw-id">G</span>.</p></li>
+   <li><h3>Outer arms</h3><p>Glue the outer arms <span class="sw-id">J</span> over <span class="sw-id">G</span>'s end edges, flush with its top and back face, and drive one pocket screw into each from the back of <span class="sw-id">G</span>.</p></li>
+   <li><h3>Cleat</h3><p>Glue cleat <span class="sw-id">L</span>'s short face to the back of <span class="sw-id">G</span>, flush with the top, covering the pocket and arm screws, and clamp it. Add its two optional screws if you want them.</p></li>
+   <li><h3>Bar</h3><p>Glue the dowels into the arm ends, spread glue on the arm ends, press bar <span class="sw-id">K</span> on, flush with the arms' tops and the outer arms' outside faces, and clamp. Check that it's square before the glue sets.</p></li>
+   <li><h3>Check</h3><p>Each slot should be 3-1/4″ wide, and the bar's back face should sit 7-3/4″ in front of the backer. Give the glue a day before loading.</p></li>
   </ol>
+  <p class="note">To finish the oak, wipe on oil-based poly or Danish oil after glue-up and before hanging.</p>
 
   <h3 class="sub">Hang and load them</h3>
   <ol class="steps">
    <li><h3>Hang holder 1</h3><p>Hook its boot on the bottom row with the near end 2-1/2″ from the corner and drive its two lock screws. Hook the keeper on the 36″ row, hold a level against the outer arm and the boot side so it sits straight above, and drive its two lock screws.</p></li>
    <li><h3>Hang holder 2</h3><p>Same rows, 1/4″ past holder 1, so its near end lands 11-1/2″ from the corner.</p></li>
-   <li><h3>Put a sawhorse in</h3><p>Fold it at its lowest height with the pins locked and the 2×4 arms folded in. Tilt the top toward the wall and slip it up under the keeper, behind the bar. Push it up until the feet clear the lip, swing the bottom in, and set it down.</p></li>
+   <li><h3>Put a sawhorse in</h3><p>Fold it at its lowest height with the pins locked and the 2×4 arms folded in. Stand it with the handle and grip tape facing you, the Bauer label toward its neighbor, and all the knobs pointing the same way. Tilt the top toward the wall and slip it up under the keeper, behind the bar. Push it up until the feet clear the lip, swing the bottom in, and set it down.</p></li>
    <li><h3>Take one out</h3><p>Lift it about 2″ by the handle, swing the bottom toward you over the lip, then lower it so the top drops out under the bar. Its top stays at least 3-1/2″ below the ceiling the whole way.</p></li>
   </ol>
  </div>
@@ -621,14 +628,14 @@ svg text.st{font:600 15px Barlow,system-ui,sans-serif}
    <tr><td><b>Reel backers</b></td><td class="n">2</td><td>16″ × 20″ and 14″ × 16″</td><td>Sheet 5</td></tr>
    <tr><td><b>Cord arm</b></td><td class="n">1</td><td>Two 12″ × 4″ layers, a 1-1/2″ × 1-1/2″ × 2″ tip, an 8″ × 5″ brace, a 6″ × 10″ plate</td><td>Sheet 5</td></tr>
    <tr><td><b>Holder cleats</b></td><td class="n">5</td><td>24″, 21″, 16″, 14″ and 6″</td><td>Cleat offcuts</td></tr>
-   <tr><td colspan="4" class="phase" style="padding-top:18px">Sawhorse holders, both (<a href="#saw-s">Part 6</a> has the drawings)</td></tr>
-   <tr><td><b>Boot backers</b></td><td class="n">2</td><td>7-1/4″ × 6-3/4″</td><td>2′ × 4′ panel</td></tr>
-   <tr><td><b>Floors</b></td><td class="n">2</td><td>7-1/4″ × 7″</td><td>2′ × 4′ panel</td></tr>
-   <tr><td><b>Lips and dividers</b></td><td class="n">2 + 2</td><td>7-1/4″ × 1-1/2″; 6-1/4″ × 3″</td><td>2′ × 4′ panel</td></tr>
-   <tr><td><b>Boot sides</b></td><td class="n">4</td><td>7-3/4″ long, 4″ tapering to 2-1/4″; two from each 7-3/4″ × 6-1/4″ blank</td><td>2′ × 4′ panel</td></tr>
-   <tr><td><b>Keeper backers</b></td><td class="n">2</td><td>7-1/4″ × 6″</td><td>2′ × 4′ panel</td></tr>
-   <tr><td><b>Keeper arms and bars</b></td><td class="n">2 + 4 + 2</td><td>Center 7-3/4″, outer 8-1/2″, bar 8-3/4″, all 2″ tall</td><td>2′ × 4′ panel</td></tr>
-   <tr><td><b>Holder cleats</b></td><td class="n">4</td><td>7-1/4″, from one 5-1/2″ × 15″ strip</td><td>2′ × 4′ panel</td></tr>
+   <tr><td colspan="4" class="phase" style="padding-top:18px">Sawhorse holders, both (<a href="#saw-s">Part 6</a> has the grain directions and drawings)</td></tr>
+   <tr><td><b>Boot backers</b></td><td class="n">2</td><td>7-1/4″ × 6-3/4″</td><td>Red oak, 1×8</td></tr>
+   <tr><td><b>Floors</b></td><td class="n">2</td><td>7-1/4″ × 7″</td><td>Red oak, 1×8</td></tr>
+   <tr><td><b>Lips and dividers</b></td><td class="n">2 + 2</td><td>7-1/4″ × 1-1/2″; 6-1/4″ × 3″</td><td>Red oak scrap</td></tr>
+   <tr><td><b>Boot sides</b></td><td class="n">4</td><td>7-3/4″ long, 4″ tapering to 2-1/4″; two from each 7-3/4″ × 6-1/4″ blank</td><td>Red oak scrap</td></tr>
+   <tr><td><b>Keeper backers</b></td><td class="n">2</td><td>7-1/4″ × 6″</td><td>Red oak, 1×8</td></tr>
+   <tr><td><b>Keeper arms and bars</b></td><td class="n">2 + 4 + 2</td><td>Center 7-3/4″, outer 8-1/2″, bar 8-3/4″, all 2″ tall</td><td>Red oak scrap</td></tr>
+   <tr><td><b>Holder cleats</b></td><td class="n">4</td><td>7-1/4″, from one 5-1/2″ × 15″ strip</td><td>Red oak scrap</td></tr>
   </tbody></table></div>
  </div>
 </section>
@@ -646,10 +653,12 @@ svg text.st{font:600 15px Barlow,system-ui,sans-serif}
    <tr><td><label><input type="checkbox" id="b15"><span>3/8″ hardwood dowel, 36″<small>Peg for the track-rail hanger; you'll use 3-3/4″</small></span></label></td><td class="n">1</td><td>—</td><td>1</td><td>—</td></tr>
    <tr><td><label><input type="checkbox" id="b16"><span>¾″ plywood, 4×8, one more for the tool holders<small>Sheet 5: the tool shelf, compressor shelf, reel backers, cord arm and the half sheet's cleats, with about 9 sq ft left</small></span></label></td><td class="n">1</td><td>Tool shelf</td><td>The rest</td><td>—</td></tr>
    <tr><td><label><input type="checkbox" id="b20"><span>¾″ plywood, 4×4 half sheet<small>The half-sheet panel under the front panel's beam end</small></span></label></td><td class="n">1</td><td>—</td><td>1</td><td>—</td></tr>
-   <tr><td><label><input type="checkbox" id="b22"><span>¾″ plywood, 2′ × 4′ project panel<small>The two sawhorse holders, about 4 sq ft</small></span></label></td><td class="n">1</td><td>1</td><td>—</td><td>—</td></tr>
+   <tr><td><label><input type="checkbox" id="b24"><span>¾″ red oak, from your scraps<small>The sawhorse holders: about 45″ of 1×8 for the wide parts, plus narrower strips</small></span></label></td><td class="n">Scrap</td><td>Sawhorse holders</td><td>—</td><td>—</td></tr>
+   <tr><td><label><input type="checkbox" id="b22"><span>3/8″ fluted dowel pins<small>Keeper bars to arms, 12 cut to 1-1/4″; or a 3/8″ dowel rod</small></span></label></td><td class="n">12</td><td>12</td><td>—</td><td>—</td></tr>
+   <tr><td><label><input type="checkbox" id="b23"><span>1-1/4″ fine-thread pocket-hole screws<small>For hardwood; sawhorse holder sides and keeper arms</small></span></label></td><td class="n">20</td><td>20</td><td>—</td><td>—</td></tr>
    <tr><td><label><input type="checkbox" id="b17"><span>5/16″ × 1-1/2″ carriage bolts, washers and nuts<small>Reel brackets to their backers; match your reels' holes</small></span></label></td><td class="n">8</td><td>—</td><td>8</td><td>—</td></tr>
    <tr><td><label><input type="checkbox" id="b18"><span>Rubber anti-vibration pads<small>Under the compressor's feet</small></span></label></td><td class="n">4</td><td>—</td><td>4</td><td>—</td></tr>
-   <tr><td><label><input type="checkbox" id="b19"><span>#8 × 2″ wood screws<small>Holder plates to decks, arms and braces, and the sawhorse holders' joints (58)</small></span></label></td><td class="n">~100</td><td>70</td><td>28</td><td>—</td></tr>
+   <tr><td><label><input type="checkbox" id="b19"><span>#8 × 2″ wood screws<small>Holder plates to decks, arms and braces, and 10 hidden screws in the sawhorse holders</small></span></label></td><td class="n">~50</td><td>22</td><td>28</td><td>—</td></tr>
    <tr><td><label><input type="checkbox" id="b6"><span>4″ construction screws<small>Furring into the framing</small></span></label></td><td class="n">~12</td><td>12</td><td>—</td><td>—</td></tr>
    <tr><td><label><input type="checkbox" id="b7"><span>#8 × 1-1/4″ wood screws<small>Holder cleats, lock screws, and the hidden screws behind the station; 18 for the sawhorse holders</small></span></label></td><td class="n">~70</td><td>28</td><td>40</td><td>—</td></tr>
    <tr><td><label><input type="checkbox" id="b21"><span>1-1/4″ 18-gauge brads<small>Cleats to panels, with glue; about 350 used</small></span></label></td><td class="n">1 box</td><td>Shared</td><td>Shared</td><td>—</td></tr>
@@ -667,6 +676,7 @@ svg text.st{font:600 15px Barlow,system-ui,sans-serif}
    <li>Jigsaw and a 3/8″ bit, for the notch</li>
    <li>Drill and impact driver, with a countersink and 1/2″ and 5/16″ bits</li>
    <li>18-gauge brad nailer, for the cleats</li>
+   <li>Pocket-hole jig and 3/8″ dowel centers or a dowel jig, for the sawhorse holders</li>
    <li>3/8″ step bit or a sharp twist bit, and a deburring tool, for the rail holes</li>
    <li>4′ level, or a laser level</li>
    <li>Stud finder with AC detection</li>
@@ -1514,56 +1524,59 @@ try { init3D(); } catch (e) { $('fallback').style.display = 'grid'; $('c').style
 (function(){
 const R=(w,h)=>[[0,0],[w,0],[w,h],[0,h]];
 const P=[
-{id:'A',name:'Boot backer',size:'7-1/4″ × 6-3/4″ · 1 per holder, 2 total',view:'Back face (the side toward the wall)',w:7.25,h:6.75,
+{id:'A',name:'Boot backer',size:'7-1/4″ × 6-3/4″ · grain side to side · 1 per holder, 2 total',view:'Back face (the side toward the wall)',w:7.25,h:6.75,
  dz:[[0,4.463,7.25,6.75],[3.25,0.75,4,3.75],[0,0,7.25,0.75]],
  tx:[[3.625,6.3,'cleat F glues here','middle','sm']],
+ pk:[[0.65,1,1.95],[6.6,1,5.3],[0.65,2.75,1.95],[6.6,2.75,5.3]],
  dots:[[0.75,0.375,'s'],[6.5,0.375,'s'],[3.625,2.25,'s'],[0.75,5.6,'e'],[3.625,5.6,'e'],[6.5,5.6,'e'],[1.625,3.25,'w'],[5.625,3.25,'w']],
  dh:[[0,7.25,'7-1/4″']],dv:[[0,6.75,'6-3/4″']],
- notes:['Floor screws: 2, 3/8″ up from the bottom edge, 3/4″ in from each end.','Divider screw: 1, 2-1/4″ up, centered.','Cleat F covers the top 2‑9/32″. Its 3 screws come in from the cleat side.','Lock screws: 2, from the front after hanging, 3-1/4″ up and 1-5/8″ in from each end.','The floor and divider sit against the other (front) face.']},
-{id:'B',name:'Floor',size:'7-1/4″ wide × 7″ deep · 1 per holder, 2 total',view:'Top face (back edge at the top)',w:7.25,h:7,
+ notes:['Pocket holes: 2 at each end, centered 1″ and 2-3/4″ up, pointing out into the sides.','Floor screws: 2, 3/8″ up, 3/4″ in from each end. Divider screw: 1, 2-1/4″ up, centered.','Everything on this face ends up against the wall. Cleat F covers the top 2-9/32″.','Lock screws (orange): 2, from the front after hanging, 3-1/4″ up and 1-5/8″ in from each end.']},
+{id:'B',name:'Floor',size:'7-1/4″ wide × 7″ deep · grain side to side · 1 per holder, 2 total',view:'Top face (back edge at the top); the pocket holes are on the underside',w:7.25,h:7,
  dz:[[0,0,7.25,0.75],[3.25,0.75,4,7]],
- tx:[[3.625,0.375,'lip C','middle','sm'],[4.25,4.0,'divider D','start','sm'],[3.625,7,'back edge, against A','middle','sm',-14]],
- dots:[[3.625,5.5,'s'],[3.625,2.25,'s'],[0.75,0.375,'s'],[6.5,0.375,'s'],[0.75,7,'e'],[6.5,7,'e']],
+ pk:[[0.65,5,1.95],[6.6,5,5.3],[0.65,2,1.95],[6.6,2,5.3]],
+ tx:[[3.625,0.375,'lip C','middle','sm'],[4.25,3.5,'divider D','start','sm'],[3.625,7,'back edge, against A','middle','sm',-14]],
+ dots:[[0.75,7,'e'],[6.5,7,'e']],
  dh:[[0,7.25,'7-1/4″']],dv:[[0,7,'7″']],
- notes:['Drive the 4 screws from underneath: 2 into the divider (centered, 1-1/2″ and 4-3/4″ from the back edge) and 2 into the lip (3/8″ from the front, 3/4″ in from each end).','The back edge butts against backer A, and A\u2019s 2 screws land here.','Each side edge takes 2 side screws.']},
-{id:'C',name:'Lip',size:'7-1/4″ × 1-1/2″ · 1 per holder, 2 total',view:'Front face',w:7.25,h:1.5,
- dots:[[0.75,0,'e'],[6.5,0,'e'],[0,0.75,'e'],[7.25,0.75,'e']],
+ notes:['Pocket holes on the underside: 2 at each end, 2″ and 5″ from the back edge, pointing out into the sides. No glue on the ends, so the floor can move with the seasons.','Glue the back edge to backer A, whose 2 screws land here, and glue the lip along the front edge.','Glue only the back 2″ of the divider.']},
+{id:'C',name:'Lip',size:'7-1/4″ × 1-1/2″ · grain along the length · 1 per holder, 2 total',view:'Front face',w:7.25,h:1.5,
  dh:[[0,7.25,'7-1/4″']],dv:[[0,1.5,'1-1/2″']],
- notes:['Sits on the front edge of the floor, with the front faces flush.','Bottom edge: 2 screws come up through the floor.','Each end: 1 side screw.']},
-{id:'D',name:'Divider',size:'6-1/4″ long × 3″ tall · 1 per holder, 2 total',view:'Side face (back end at the left)',w:6.25,h:3,
- dots:[[0,1.5,'e'],[1.5,0,'e'],[4.75,0,'e']],
- tx:[[0,3,'back end','start','sm',-8]],
+ notes:['Glued along its bottom edge to the front of the floor, front faces flush, and clamped. No screws.','Its grain runs the same way as the floor\u2019s, so the glue joint is long grain to long grain.']},
+{id:'D',name:'Divider',size:'6-1/4″ long × 3″ tall · grain along the length · 1 per holder, 2 total',view:'Side face (back end at the left)',w:6.25,h:3,
+ dz:[[0,0,2,0.35]],
+ dots:[[0,1.5,'e']],
+ tx:[[0,3,'back end','start','sm',-8],[2.15,0.2,'glue','start','sm']],
  dh:[[0,6.25,'6-1/4″']],dv:[[0,3,'3″']],
- notes:['Stands on the floor, centered, with 3-1/4″ to each side.','Back end: 1 screw through backer A, 1-1/2″ up from the divider\u2019s bottom.','Bottom edge: 2 screws up through the floor, 1-1/2″ and 4-3/4″ from the back end.','The front end touches the lip.']},
-{id:'E',name:'Side',size:'7-3/4″ long, 4″ → 2-1/4″ tall · 2 per holder, 4 total',view:'Outside face of the left side (wall at the left)',w:7.75,h:4,
+ notes:['Stands on the floor, centered, with 3-1/4″ to each side.','Back end: 1 screw through backer A, 1-1/2″ up from the divider\u2019s bottom.','Glue only the back 2″ of its bottom edge (dashed). Its grain crosses the floor\u2019s, and the floor needs room to move.','The front end touches the lip.']},
+{id:'E',name:'Side',size:'7-3/4″ long, 4″ → 2-1/4″ tall · grain along the length · 2 per holder, 4 total',view:'Seen from outside (wall at the left); the screws land in the inside face',w:7.75,h:4,
  out:[[0,0],[7.75,0],[7.75,2.25],[0,4]],
  dl:[[[0.75,0],[0.75,3.83]],[[0.75,0.75],[7.75,0.75]],[[7,0.75],[7,2.25],[7.75,2.25]]],
- dots:[[0.375,1.25,'s'],[0.375,2.75,'s'],[2.75,0.375,'s'],[5.75,0.375,'s'],[7.375,1.5,'s']],
+ dots:[[0.375,1,'e'],[0.375,2.75,'e'],[2.75,0.375,'e'],[5.75,0.375,'e']],
  dh:[[0,7.75,'7-3/4″']],dv:[[0,2.25,'2-1/4″']],dvl:[[0,4,'4″']],
- notes:['Cut two from a 7-3/4″ × 6-1/4″ blank: draw a line from 4″ up on one end to 2-1/4″ up on the other and cut on it.','5 screws per side: 2 into the backer edge (3/8″ from the back, 1-1/4″ and 2-3/4″ up), 2 into the floor edge (3/8″ up, 2-3/4″ and 5-3/4″ from the back), and 1 into the lip (3/8″ from the front, 1-1/2″ up).','Keep the back and bottom flush with the backer and floor.','The right side is the same piece turned around.']},
-{id:'F',name:'Boot cleat',size:'7-1/4″ long · 1 per holder, 2 total',cleat:{scr:1.15},
- notes:['Cut from the 45° cleat strip.','Glue the short face to the back of backer A, with the square edge flush with A\u2019s top.','3 × 1-1/4″ screws through the long face, 1-1/8″ below the top edge: 3/4″ from each end and one centered.','Countersink flush, because this face sits against the wall.']},
-{id:'G',name:'Keeper backer',size:'7-1/4″ × 6″ · 1 per holder, 2 total',view:'Back face (the side toward the wall)',w:7.25,h:6,
+ notes:['Cut two from a 7-3/4″ × 6-1/4″ blank with the grain running the long way: draw a line from 4″ up on one end to 2-1/4″ up on the other and cut on it.','Nothing shows on the outside. Four pocket screws land in the inside face: 2 from the backer (3/8″ from the back edge, 1″ and 2-3/4″ up) and 2 from the floor (3/8″ up, 2-3/4″ and 5-3/4″ from the back).','Glue it to the backer\u2019s end edge only, not to the floor or the lip.','The right side is the same piece turned around.']},
+{id:'F',name:'Boot cleat',size:'7-1/4″ long · grain along the length · 1 per holder, 2 total',cleat:{scr:1.15},
+ notes:['Bevel-ripped from 5-1/2″ oak, like the wall cleats.','Glue the short face to the back of backer A, square edge flush with A\u2019s top, and clamp it. Oak to oak along the grain holds on its own.','3 optional 1-1/4″ screws through the long face, 1-1/8″ below the top: 3/4″ from each end and one centered. They face the wall, so they never show. Countersink flush.']},
+{id:'G',name:'Keeper backer',size:'7-1/4″ × 6″ · grain side to side · 1 per holder, 2 total',view:'Back face (the side toward the wall)',w:7.25,h:6,
  dz:[[0,3.713,7.25,6],[3.25,4,4,6]],
- dots:[[3.625,4.6,'s'],[3.625,5.4,'s'],[0.75,5,'e'],[6.5,5,'e'],[0,4.5,'e'],[0,5.5,'e'],[7.25,4.5,'e'],[7.25,5.5,'e'],[1.625,2,'w'],[5.625,2,'w']],
+ pk:[[0.65,5,1.95],[6.6,5,5.3]],
+ dots:[[3.625,4.6,'s'],[3.625,5.4,'s'],[2.25,5,'e'],[5,5,'e'],[1.625,2,'w'],[5.625,2,'w']],
  dh:[[0,7.25,'7-1/4″']],dv:[[0,6,'6″']],
- notes:['Center-arm screws: 2, centered, 5/8″ and 1-3/8″ below the top. Drive them before the cleat goes on, because the cleat covers them.','Cleat L covers the top 2‑9/32″, and its 2 screws come in from the cleat side.','The outer arms screw into both end edges, 1/2″ and 1-1/2″ below the top.','Lock screws: 2, from the front after hanging, 2″ up and 1-5/8″ in from each end.']},
-{id:'H',name:'Center arm',size:'7-3/4″ × 2″ · 1 per holder, 2 total',view:'Side face (back end at the left)',w:7.75,h:2,
- dots:[[0,0.6,'e'],[0,1.4,'e'],[7.75,0.6,'e'],[7.75,1.4,'e']],
+ notes:['Pocket holes: 1 at each end, centered 1″ below the top, pointing out into the outer arms.','Center-arm screws: 2, centered, 5/8″ and 1-3/8″ below the top.','Drive the pocket screws and the center-arm screws before the cleat goes on; cleat L then covers the top 2-9/32″ and hides them all. Its 2 optional screws land 1″ below the top, 2-1/4″ in from each end.','Lock screws (orange): 2, from the front after hanging, 2″ up and 1-5/8″ in from each end.']},
+{id:'H',name:'Center arm',size:'7-3/4″ × 2″ · grain along the length · 1 per holder, 2 total',view:'Side face (back end at the left)',w:7.75,h:2,
+ dots:[[0,0.6,'e'],[0,1.4,'e'],[7.75,0.6,'d'],[7.75,1.4,'d']],
  dh:[[0,7.75,'7-3/4″']],dv:[[0,2,'2″']],
- notes:['Glue the back end to the front of backer G, centered and flush with the top.','Back end: 2 screws come through G. Front end: 2 screws come through the bar.']},
-{id:'J',name:'Outer arm',size:'8-1/2″ × 2″ · 2 per holder, 4 total',view:'Outside face (back end at the left)',w:8.5,h:2,
+ notes:['Back end: glued to the front of backer G, centered and flush with the top, with 2 screws from the back of G.','Front end: 2 dowel holes, 5/8″ and 1-3/8″ below the top, centered in the thickness, 3/4″ deep.']},
+{id:'J',name:'Outer arm',size:'8-1/2″ × 2″ · grain along the length · 2 per holder, 4 total',view:'Side view (back end at the left)',w:8.5,h:2,
  dz:[[0,0,0.75,2]],
- dots:[[0.375,0.5,'s'],[0.375,1.5,'s'],[8.5,0.6,'e'],[8.5,1.4,'e']],
+ dots:[[0.375,1,'e'],[8.5,0.6,'d'],[8.5,1.4,'d']],
  dh:[[0,8.5,'8-1/2″']],dv:[[0,2,'2″']],
- notes:['Covers backer G\u2019s end edge (dashed), flush with G\u2019s top and back face.','2 screws into G\u2019s end edge, 3/8″ from the back end, 1/2″ and 1-1/2″ below the top.','Front end: 2 screws come through the bar.','Make the other one the same, turned around.']},
-{id:'K',name:'Front bar',size:'8-3/4″ × 2″ · 1 per holder, 2 total',view:'Front face',w:8.75,h:2,
+ notes:['Covers backer G\u2019s end edge (dashed), flush with G\u2019s top and back face. Glue it there; G\u2019s pocket screw lands in its inside face, 1″ below the top.','Front end: 2 dowel holes, 5/8″ and 1-3/8″ below the top, 3/4″ deep.','Nothing shows on the outside face. Make the other one the same, turned around.']},
+{id:'K',name:'Front bar',size:'8-3/4″ × 2″ · grain along the length · 1 per holder, 2 total',view:'Back face (the side against the arms)',w:8.75,h:2,
  dz:[[0,0,0.75,2],[4,0,4.75,2],[8,0,8.75,2]],
- dots:[[0.375,0.6,'s'],[0.375,1.4,'s'],[4.375,0.6,'s'],[4.375,1.4,'s'],[8.375,0.6,'s'],[8.375,1.4,'s']],
+ dots:[[0.375,0.6,'d'],[0.375,1.4,'d'],[4.375,0.6,'d'],[4.375,1.4,'d'],[8.375,0.6,'d'],[8.375,1.4,'d']],
  dh:[[0,8.75,'8-3/4″']],dv:[[0,2,'2″']],
- notes:['Spans the front ends of all three arms (dashed). Its ends sit flush with the outer arms\u2019 outside faces, and its top is flush with the arms.','6 screws, 2 into each arm end: 3/8″ in from each end plus the center, 5/8″ and 1-3/8″ below the top. Countersink.']},
-{id:'L',name:'Keeper cleat',size:'7-1/4″ long · 1 per holder, 2 total',cleat:{scr:1.0},
- notes:['Cut from the 45° cleat strip.','Glue the short face to the back of backer G, flush with the top, after the center-arm screws are in.','2 × 1-1/4″ screws through the long face, 1″ below the top edge, 3/4″ from each end.','Countersink flush.']}
+ notes:['6 dowel holes in the back face, 1/2″ deep, lined up with the arm ends (dashed): 3/8″ in from each end and at the center, 5/8″ and 1-3/8″ below the top.','The front face stays clean. The ends sit flush with the outer arms\u2019 outside faces, and the top is flush with the arms.']},
+{id:'L',name:'Keeper cleat',size:'7-1/4″ long · grain along the length · 1 per holder, 2 total',cleat:{scr:1.0},
+ notes:['Bevel-ripped from 5-1/2″ oak, like the wall cleats.','Glue the short face to the back of backer G, flush with the top, after the pocket screws and center-arm screws are in. Clamp it.','2 optional 1-1/4″ screws through the long face, 1″ below the top, 2-1/4″ in from each end. Countersink flush.']}
 ];
 const f=n=>(+n).toFixed(1);
 function draw(p){
@@ -1581,7 +1594,8 @@ function draw(p){
  (p.dv||[]).forEach(d=>vd(d,xr,16,'start'));
  (p.dvl||[]).forEach(d=>vd(d,0,-14,'end'));
  (p.tx||[]).forEach(t=>s+=`<text class="${t[4]}" x="${f(X(t[0]))}" y="${f(Y(t[1])+4+(t[5]||0))}" text-anchor="${t[3]}">${t[2]}</text>`);
- (p.dots||[]).forEach(d=>s+=`<circle class="${d[2]==='s'?'sw-s':d[2]==='w'?'sw-w':'sw-e'}" cx="${f(X(d[0]))}" cy="${f(Y(d[1]))}" r="4"/>`);
+ (p.pk||[]).forEach(q=>{const a=Math.min(X(q[0]),X(q[2])),w=Math.abs(X(q[2])-X(q[0])),h=Math.max(6,0.38*k);s+=`<rect class="sw-pk" x="${f(a)}" y="${f(Y(q[1])-h/2)}" width="${f(w)}" height="${f(h)}" rx="${f(h/2)}"/>`;});
+ (p.dots||[]).forEach(d=>s+=`<circle class="${d[2]==='s'?'sw-s':d[2]==='w'?'sw-w':d[2]==='d'?'sw-dw':'sw-e'}" cx="${f(X(d[0]))}" cy="${f(Y(d[1]))}" r="4"/>`);
  return s+'</svg>';
 }
 function cleat(p){
@@ -1619,6 +1633,7 @@ function wood(c){const m=new THREE.MeshStandardMaterial({color:c,roughness:.85,m
 const edgeM=new THREE.LineBasicMaterial({color:0x3d3226,transparent:true,opacity:.45});
 const screwM=new THREE.MeshStandardMaterial({color:0x4a4f57,roughness:.4,metalness:.6});
 const lockM=new THREE.MeshStandardMaterial({color:0xd9622b,roughness:.5,metalness:.2});
+const dowelM=new THREE.MeshStandardMaterial({color:0xe9cf9a,roughness:.8});
 function geo(p){
  if(p.box){const[b0,b1,c0,c1,e0,e1]=p.box;const g=new THREE.BoxGeometry(b1-b0,c1-c0,e1-e0);g.translate((b0+b1)/2,(c0+c1)/2,(e0+e1)/2);return g;}
  const s=new THREE.Shape();p.pr.pts.forEach((q,i)=>i?s.lineTo(q[0],q[1]):s.moveTo(q[0],q[1]));
@@ -1627,51 +1642,69 @@ function geo(p){
 }
 function meshOf(g,m){const o=new THREE.Group();o.add(new THREE.Mesh(g,m));o.add(new THREE.LineSegments(new THREE.EdgesGeometry(g,20),edgeM));return o;}
 function screw(s){
- const g=new THREE.Group(),m=s.w?lockM:screwM;
- const sh=new THREE.Mesh(new THREE.CylinderGeometry(0.085,0.05,s.L,10),m);sh.position.y=-s.L/2;g.add(sh);
- const hd=new THREE.Mesh(new THREE.CylinderGeometry(0.19,0.19,0.08,16),m);hd.position.y=-0.03;g.add(hd);
+ const g=new THREE.Group(),m=s.w?lockM:s.dw?dowelM:screwM;
+ const sh=new THREE.Mesh(s.dw?new THREE.CylinderGeometry(0.1875,0.1875,s.L,14):new THREE.CylinderGeometry(0.085,0.05,s.L,10),m);sh.position.y=-s.L/2;g.add(sh);
+ if(!s.dw){const hd=new THREE.Mesh(new THREE.CylinderGeometry(0.19,0.19,0.08,16),m);hd.position.y=-0.03;g.add(hd);}
  g.position.set(s.p[0],s.p[1],s.p[2]);g.quaternion.setFromUnitVectors(V(0,-1,0),V(s.d[0],s.d[1],s.d[2]).normalize());
+ return g;
+}
+const pocketM=new THREE.MeshStandardMaterial({color:0x24180f,roughness:1,side:THREE.DoubleSide,polygonOffset:true,polygonOffsetFactor:-4,polygonOffsetUnits:-4});
+const holeM=new THREE.MeshStandardMaterial({color:0x0c0805,roughness:1,side:THREE.DoubleSide,polygonOffset:true,polygonOffsetFactor:-6,polygonOffsetUnits:-6});
+function pocket(c,a,n){
+ const L=1.3,W=0.38,r=W/2,sh=new THREE.Shape();
+ sh.moveTo(-L/2+r,-r);sh.lineTo(L/2-r,-r);sh.absarc(L/2-r,0,r,-Math.PI/2,Math.PI/2,false);sh.lineTo(-L/2+r,r);sh.absarc(-L/2+r,0,r,Math.PI/2,3*Math.PI/2,false);
+ const g=new THREE.Group(),m=new THREE.Mesh(new THREE.ShapeGeometry(sh,12),pocketM);g.add(m);
+ const ax=V(a[0],a[1],a[2]).normalize(),hole=new THREE.Mesh(new THREE.CircleGeometry(0.1,14),holeM);hole.position.set(0.42,0,0.002);g.add(hole);
+ const X=ax,Z=V(n[0],n[1],n[2]).normalize(),Y=new THREE.Vector3().crossVectors(Z,X);
+ g.quaternion.setFromRotationMatrix(new THREE.Matrix4().makeBasis(X,Y,Z));
+ g.position.set(c[0],c[1],c[2]).addScaledVector(Z,0.006);
  return g;
 }
 const sideP=[[0,0],[7.75,0],[7.75,2.25],[0,4]];
 const BOOT=[
- {id:'A',box:[0.75,8,0,6.75,0,0.75],c:0xd8b787,ex:[0,0,-3]},
- {id:'B',box:[0.75,8,0,0.75,0.75,7.75],c:0xe6c99d,ex:[0,-3,0]},
- {id:'C',box:[0.75,8,0.75,2.25,7,7.75],c:0xd2ae7c,ex:[0,1,3.5]},
- {id:'D',box:[4,4.75,0.75,3.75,0.75,7],c:0xc9a271,ex:[0,4,0]},
- {id:'E',pr:{x:[0,0.75],pts:sideP},c:0xdfc193,ex:[-3.5,0,0]},
- {id:'E',pr:{x:[8,8.75],pts:sideP},c:0xdfc193,ex:[3.5,0,0]},
- {id:'F',pr:{x:[0.75,8],pts:[[0,6.75],[0,4.463],[-0.75,3.713],[-0.75,6.75]]},c:0xb48f60,ex:[0,0,-6.5]}
+ {id:'A',box:[0.75,8,0,6.75,0,0.75],c:0xc28f63,ex:[0,0,-3]},
+ {id:'B',box:[0.75,8,0,0.75,0.75,7.75],c:0xcd9c6e,ex:[0,-3,0]},
+ {id:'C',box:[0.75,8,0.75,2.25,7,7.75],c:0xb98659,ex:[0,1,3.5]},
+ {id:'D',box:[4,4.75,0.75,3.75,0.75,7],c:0xb07c52,ex:[0,4,0]},
+ {id:'E',pr:{x:[0,0.75],pts:sideP},c:0xc89769,ex:[-3.5,0,0]},
+ {id:'E',pr:{x:[8,8.75],pts:sideP},c:0xc89769,ex:[3.5,0,0]},
+ {id:'F',pr:{x:[0.75,8],pts:[[0,6.75],[0,4.463],[-0.75,3.713],[-0.75,6.75]]},c:0xa0704a,ex:[0,4.5,-4.5]}
 ];
+const c15=0.966,s15=0.259,PK=(t,d,L)=>({p:[t[0]-d[0]*L,t[1]-d[1]*L,t[2]-d[2]*L],d:d,L:L});
 const BS=[
  [6,{p:[1.5,5.6,-0.75],d:[0,0,1],L:1.25}],[6,{p:[4.375,5.6,-0.75],d:[0,0,1],L:1.25}],[6,{p:[7.25,5.6,-0.75],d:[0,0,1],L:1.25}],
  [0,{p:[1.5,0.375,0],d:[0,0,1],L:2}],[0,{p:[7.25,0.375,0],d:[0,0,1],L:2}],[0,{p:[4.375,2.25,0],d:[0,0,1],L:2}],
- [1,{p:[4.375,0,2.25],d:[0,1,0],L:2}],[1,{p:[4.375,0,5.5],d:[0,1,0],L:2}],[1,{p:[1.5,0,7.375],d:[0,1,0],L:2}],[1,{p:[7.25,0,7.375],d:[0,1,0],L:2}],
  [0,{p:[2.375,3.25,0.75],d:[0,0,-1],L:1.25,w:1}],[0,{p:[6.375,3.25,0.75],d:[0,0,-1],L:1.25,w:1}]
 ];
-[[1.25,0.375],[2.75,0.375],[0.375,2.75],[0.375,5.75],[1.5,7.375]].forEach(q=>{BS.push([4,{p:[0,q[0],q[1]],d:[1,0,0],L:2}]);BS.push([5,{p:[8.75,q[0],q[1]],d:[-1,0,0],L:2}]);});
+[1,2.75].forEach(y=>{BS.push([0,PK([0.2,y,0.55],[-c15,0,s15],1.25)]);BS.push([0,PK([8.55,y,0.55],[c15,0,s15],1.25)]);});
+[2.75,5.75].forEach(z=>{BS.push([1,PK([0.2,0.55,z],[-c15,s15,0],1.25)]);BS.push([1,PK([8.55,0.55,z],[c15,s15,0],1.25)]);});
 const KEEP=[
- {id:'G',box:[0.75,8,0,6,0,0.75],c:0xd8b787,ex:[0,0,-3]},
- {id:'H',box:[4,4.75,4,6,0.75,8.5],c:0xc9a271,ex:[0,2.6,0]},
- {id:'J',box:[0,0.75,4,6,0,8.5],c:0xdfc193,ex:[-3.5,0,0]},
- {id:'J',box:[8,8.75,4,6,0,8.5],c:0xdfc193,ex:[3.5,0,0]},
- {id:'K',box:[0,8.75,4,6,8.5,9.25],c:0xe6c99d,ex:[0,0,3.8]},
- {id:'L',pr:{x:[0.75,8],pts:[[0,6],[0,3.713],[-0.75,2.963],[-0.75,6]]},c:0xb48f60,ex:[0,0,-6.5]}
+ {id:'G',box:[0.75,8,0,6,0,0.75],c:0xc28f63,ex:[0,0,-3]},
+ {id:'H',box:[4,4.75,4,6,0.75,8.5],c:0xb07c52,ex:[0,2.6,0]},
+ {id:'J',box:[0,0.75,4,6,0,8.5],c:0xc89769,ex:[-3.5,0,0]},
+ {id:'J',box:[8,8.75,4,6,0,8.5],c:0xc89769,ex:[3.5,0,0]},
+ {id:'K',box:[0,8.75,4,6,8.5,9.25],c:0xcd9c6e,ex:[0,0,3.8]},
+ {id:'L',pr:{x:[0.75,8],pts:[[0,6],[0,3.713],[-0.75,2.963],[-0.75,6]]},c:0xa0704a,ex:[0,4.5,-4.5]}
 ];
 const KS=[
  [0,{p:[4.375,4.6,0],d:[0,0,1],L:2}],[0,{p:[4.375,5.4,0],d:[0,0,1],L:2}],
- [5,{p:[1.5,5,-0.75],d:[0,0,1],L:1.25}],[5,{p:[7.25,5,-0.75],d:[0,0,1],L:1.25}],
- [2,{p:[0,4.5,0.375],d:[1,0,0],L:2}],[2,{p:[0,5.5,0.375],d:[1,0,0],L:2}],[3,{p:[8.75,4.5,0.375],d:[-1,0,0],L:2}],[3,{p:[8.75,5.5,0.375],d:[-1,0,0],L:2}],
+ [5,{p:[3,5,-0.75],d:[0,0,1],L:1.25}],[5,{p:[5.75,5,-0.75],d:[0,0,1],L:1.25}],
+ [0,PK([0.2,5,0.55],[-c15,0,s15],1.25)],[0,PK([8.55,5,0.55],[c15,0,s15],1.25)],
  [0,{p:[2.375,2,0.75],d:[0,0,-1],L:1.25,w:1}],[0,{p:[6.375,2,0.75],d:[0,0,-1],L:1.25,w:1}]
 ];
-[0.375,4.375,8.375].forEach(x=>[4.6,5.4].forEach(y=>KS.push([4,{p:[x,y,9.25],d:[0,0,-1],L:2}])));
-function unit(defs,scr){
+[0.375,4.375,8.375].forEach(x=>[4.6,5.4].forEach(y=>KS.push([4,{p:[x,y,9],d:[0,0,-1],L:1.25,dw:1}])));
+const BP=[];
+[1,2.75].forEach(y=>{BP.push([0,[2.05,y,0],[-1,0,0],[0,0,-1]]);BP.push([0,[6.7,y,0],[1,0,0],[0,0,-1]]);});
+[2.75,5.75].forEach(z=>{BP.push([1,[2.05,0,z],[-1,0,0],[0,-1,0]]);BP.push([1,[6.7,0,z],[1,0,0],[0,-1,0]]);});
+const KP=[[0,[2.05,5,0],[-1,0,0],[0,0,-1]],[0,[6.7,5,0],[1,0,0],[0,0,-1]]];
+function unit(defs,scr,pk){
  const root=new THREE.Group(),parts=[];
  defs.forEach(p=>{const g=geo(p);const grp=meshOf(g,wood(p.c));const wrapG=new THREE.Group();wrapG.add(grp);g.computeBoundingBox();const c=new THREE.Vector3();g.boundingBox.getCenter(c);parts.push({g:wrapG,ex:V(...p.ex),c,id:p.id});root.add(wrapG);});
  scr.forEach(([i,s])=>parts[i].g.add(screw(s)));
+ (pk||[]).forEach(([i,c,a,n])=>parts[i].g.add(pocket(c,a,n)));
  return {root,parts};
 }
-const boot=unit(BOOT,BS),keep=unit(KEEP,KS);
+const boot=unit(BOOT,BS,BP),keep=unit(KEEP,KS,KP);
 scene.add(boot.root);scene.add(keep.root);
 /* wall scene */
 const wall=new THREE.Group();scene.add(wall);
@@ -1687,8 +1720,8 @@ const gripM=new THREE.MeshStandardMaterial({color:0x2b2b2b,roughness:1});
 const saws=new THREE.Group();wall.add(saws);
 for(let h=0;h<2;h++){
  const s0=2.5+9*h;
- const b=unit(BOOT,BS);b.root.position.set(s0,-1.43,0.75);wall.add(b.root);
- const k=unit(KEEP,KS);k.root.position.set(s0,35.32,0.75);wall.add(k.root);
+ const b=unit(BOOT,BS,BP);b.root.position.set(s0,-1.43,0.75);wall.add(b.root);
+ const k=unit(KEEP,KS,KP);k.root.position.set(s0,35.32,0.75);wall.add(k.root);
  [1,5].forEach(off=>{const x=s0+off;
   saws.add(meshOf(geo({box:[x,x+2.75,0.57,41.07,1.75,7.5]}),redM));
   saws.add(meshOf(geo({box:[x,x+2.75,-0.68,0.57,1.75,7.5]}),blkM));
@@ -1705,13 +1738,15 @@ const wl=[{v:V(11.4,-5.5,10),el:mkLab('Boots · bottom row','w')},{v:V(11.4,45.5
 /* state */
 let view='boot',ex=0,exT=0,xr=false;
 const btn=id=>document.getElementById(id);
-const VIEWS={boot:{t:V(4.375,2.6,3.6),o:V(-11.5,12.5,21.5)},keep:{t:V(4.375,3.4,4.2),o:V(-11.5,11,22.5)},wall:{t:V(13,21,4),o:V(40,9,80)}};
+const VIEWS={boot:{t:V(4.375,2.6,3.6),o:V(-11.5,12.5,21.5)},keep:{t:V(4.375,3.4,4.2),o:V(-11.5,11,22.5)},wall:{t:V(13,21,4),o:V(40,9,80)},bootB:{t:V(4.375,2.4,3.6),o:V(12,-11,-20)},keepB:{t:V(4.375,3.6,3),o:V(12,5,-24)}};
+let flip=false;
 function setView(v){
  view=v;boot.root.visible=v==='boot';keep.root.visible=v==='keep';wall.visible=v==='wall';
  ['sw-vBoot','sw-vKeep','sw-vWall'].forEach((id,i)=>btn(id).setAttribute('aria-pressed',['boot','keep','wall'][i]===v));
- btn('sw-tEx').disabled=v==='wall';btn('sw-tSaw').disabled=v!=='wall';
- const P=VIEWS[v];ctl.target.copy(P.t);cam.position.copy(P.t).add(P.o);ctl.update();
+ btn('sw-tEx').disabled=v==='wall';btn('sw-tSaw').disabled=v!=='wall';btn('sw-tFlip').disabled=v==='wall';
+ const P=VIEWS[v+(flip&&v!=='wall'?'B':'')];ctl.target.copy(P.t);cam.position.copy(P.t).add(P.o);ctl.update();
 }
+btn('sw-tFlip').onclick=()=>{flip=!flip;btn('sw-tFlip').setAttribute('aria-pressed',flip);setView(view);};
 btn('sw-vBoot').onclick=()=>setView('boot');btn('sw-vKeep').onclick=()=>setView('keep');btn('sw-vWall').onclick=()=>setView('wall');
 btn('sw-tEx').onclick=()=>{exT=exT?0:1;btn('sw-tEx').setAttribute('aria-pressed',!!exT);if(RM)ex=exT;};
 btn('sw-tX').onclick=()=>{xr=!xr;btn('sw-tX').setAttribute('aria-pressed',xr);woodMats.forEach(m=>{m.transparent=xr;m.opacity=xr?.28:1;m.depthWrite=!xr;m.needsUpdate=true;});};
@@ -1730,7 +1765,7 @@ function frame(){
 }
 let need=true,vis=true;
 ctl.addEventListener('change',()=>{need=true;});
-['sw-vBoot','sw-vKeep','sw-vWall','sw-tEx','sw-tX','sw-tSaw'].forEach(id=>btn(id).addEventListener('click',()=>{need=true;}));
+['sw-vBoot','sw-vKeep','sw-vWall','sw-tEx','sw-tX','sw-tSaw','sw-tFlip'].forEach(id=>btn(id).addEventListener('click',()=>{need=true;}));
 new ResizeObserver(()=>{need=true;}).observe(wrap);
 if('IntersectionObserver' in window)new IntersectionObserver(es=>{vis=es[0].isIntersecting;if(vis)need=true;}).observe(wrap);
 function loop(){requestAnimationFrame(loop);if(!vis)return;const moving=ctl.update()||Math.abs(exT-ex)>0.001;if(moving||need){need=false;frame();if(Math.abs(exT-ex)>0.001)need=true;}}
