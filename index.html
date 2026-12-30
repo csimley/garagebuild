@@ -96,6 +96,12 @@ svg text.halo{paint-order:stroke;stroke:var(--bg);stroke-width:4px;stroke-linejo
 .cl{fill:var(--cf);stroke:var(--edge);stroke-width:1}
 .ho{fill:var(--hf);stroke:var(--edge);stroke-width:1}
 .fu{fill:var(--pine);stroke:var(--edge);stroke-width:1}
+.reel{fill:light-dark(#c9ced4,#4b525a);stroke:var(--ink);stroke-width:1}
+.comp{fill:light-dark(#d9dbde,#3b3e42);stroke:var(--ink);stroke-width:1}
+.tool{fill:light-dark(#d9403a,#b8372e);stroke:var(--ink);stroke-width:.8}
+.toolk{fill:light-dark(#3b3e42,#1d1f22);stroke:var(--ink);stroke-width:.8}
+.coil{fill:none;stroke:#e07a1f;stroke-width:3}
+.coilS{fill:#e07a1f;stroke:var(--ink);stroke-width:.8}
 .bk{fill:none;stroke:var(--edge);stroke-width:1;stroke-dasharray:4 3}
 .dm{stroke:var(--ink);stroke-width:1;fill:none}
 .ext{stroke:var(--mute);stroke-width:.6;stroke-dasharray:2 3}
@@ -138,9 +144,12 @@ td.n{font:700 20px/1.1 "Barlow Condensed",sans-serif;white-space:nowrap}
 @media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important}}
 
 #notch{min-width:420px}#ramp{min-width:300px;max-width:460px;margin:0 auto}
+#rails{min-width:260px;max-width:330px;margin:0 auto}
 .ctl{fill:light-dark(#e9eaec,#c9ccd0);stroke:var(--ink)}
 .red{fill:light-dark(#f2c9c6,#8a3a36);stroke:var(--red);stroke-width:1.2}
 .keep{fill:light-dark(rgba(200,38,45,.08),rgba(255,103,107,.12));stroke:var(--red);stroke-dasharray:5 4}
+.pipe{fill:light-dark(rgba(40,110,200,.12),rgba(120,170,255,.16));stroke:light-dark(#2a6fc0,#8db8ff);stroke-width:1.2;stroke-dasharray:4 3}
+.rail{fill:light-dark(#dcdfe3,#5d636b);stroke:var(--ink);stroke-width:1}
 svg text.rt{fill:var(--red)}
 .sh{fill:none;stroke:var(--ink);stroke-width:1.5}
 .spare{fill:light-dark(#faf6ee,#2a261f);stroke:var(--edge);stroke-dasharray:4 3}
@@ -159,6 +168,39 @@ svg text.st{font:600 15px Barlow,system-ui,sans-serif}
 .buy input{width:22px;height:22px;accent-color:var(--red);margin:2px 0 0;flex:none}
 .buy input:checked+span{text-decoration:line-through;color:var(--mute)}
 .buy small{display:block;color:var(--mute);font-size:13.5px}
+#saw-s .rec{background:var(--bg)}
+#saw-s .seg button:disabled{opacity:.35;cursor:default}
+#saw-s h3.sub{margin-top:34px}
+.sw-v3{position:relative;height:clamp(320px,56vh,540px);border:1px solid var(--line);border-radius:12px;overflow:hidden;background:var(--bg);touch-action:none}
+#sw-cv{width:100%;height:100%;display:block;cursor:grab;outline:none}
+#sw-cv:active{cursor:grabbing}
+.sw-labs{position:absolute;inset:0;pointer-events:none;overflow:hidden}
+.sw-lb{position:absolute;left:0;top:0;transform:translate(-50%,-50%);background:#17181a;color:#fff;font:600 12px/1 Barlow,system-ui,sans-serif;padding:4px 6px;border-radius:5px;white-space:nowrap}
+.sw-lb.w{background:rgba(255,255,255,.92);color:#17181a;border:1px solid #d6cfc3;font-weight:500}
+.sw-nogl{display:none;position:absolute;inset:0;align-items:center;justify-content:center;padding:20px;text-align:center;color:var(--mute)}
+.sw-v3.off .sw-nogl{display:flex}
+.sw-ctl{display:flex;flex-wrap:wrap;gap:10px 18px;align-items:center;margin:8px 0 12px}
+.sw-legend{display:flex;flex-wrap:wrap;gap:6px 18px;font-size:14px;color:var(--mute);margin:10px 0}
+.sw-dot{display:inline-block;width:11px;height:11px;border-radius:50%;margin-right:6px;vertical-align:-1px;border:1.5px solid var(--ink)}
+.sw-id{display:inline-block;min-width:22px;text-align:center;font:700 13px/20px Barlow,sans-serif;background:var(--ink);color:var(--bg);border-radius:5px;padding:0 5px}
+.sw-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,290px),1fr));gap:14px;margin-top:12px}
+.sw-card{background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:12px 14px}
+.sw-card h4{margin:0;display:flex;gap:8px;align-items:center;font:700 21px/1.1 "Barlow Condensed",Barlow,sans-serif}
+.sw-sz{color:var(--mute);font-size:14px;margin:3px 0 4px}
+.sw-vw{font-size:13px;color:var(--mute)}
+.sw-card svg{width:100%;height:auto;display:block}
+.sw-card ul{margin:6px 0 0;padding-left:18px;font-size:14.5px}
+.sw-card li{margin:3px 0}
+.sw-pc{fill:var(--pf);stroke:var(--edge);stroke-width:1.2}
+.sw-dz{fill:none;stroke:var(--mute);stroke-width:1;stroke-dasharray:4 3}
+.sw-dm{stroke:var(--mute);stroke-width:.8;fill:none}
+.sw-s{fill:var(--ink)}
+.sw-e{fill:var(--bg);stroke:var(--ink);stroke-width:1.3}
+.sw-w{fill:#e0702e}
+#saw-s svg text.sw-t{font-size:12px}
+#saw-s svg text.sm{font-size:11.5px}
+#saw-s ol.steps{margin-top:0}
+@media print{.sw-v3,.sw-ctl,.sw-legend.v{display:none}}
 @media print{.stage,nav.scroll,.vbar{display:none}.band{padding:14px 0}body{font-size:12pt}.draw{border:0}#planA,#elevA,#elevB,#notch{min-width:0}}
 </style>
 <script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
@@ -168,15 +210,15 @@ svg text.st{font:600 15px Barlow,system-ui,sans-serif}
 <header class="band">
  <div class="wrap">
   <h1>Garage French cleat walls</h1>
-  <p class="lede">Three French cleat walls and a ramp rack along one side of the garage, all built from the same 3″ plywood cleats at 6″ on center. In the back corner, a 72″ panel on the toolbox wall runs into the corner over a furred-out indent, and a 46″ panel on the cabinet wall butts into it. By the garage door, a full 95-3/4″ panel is notched around the irrigation controller. Under the beam, two car ramps hang wide end up, one above the other. Everything comes out of four sheets of plywood.</p>
+  <p class="lede">Three French cleat walls and a ramp rack along one side of the garage, all built from the same 3″ plywood cleats at 6″ on center. In the back corner, a 72″ panel on the toolbox wall runs into the corner over a furred-out indent, and a 46″ panel on the cabinet wall butts into it. By the garage door, a full 95-3/4″ panel is notched around the irrigation controller, with a 48″ half sheet under its beam end. Under the beam, two car ramps hang wide end up, one above the other, and two track-saw rails hang beside them on one dowel. A shelf on the toolbox wall holds the cordless tools, and a compressor shelf, two reels and a cord arm make a power and air station by the door. Everything comes out of four sheets of plywood.</p>
   <div class="figs">
-   <div><b>213-3/4″</b><span>of cleat wall, 48″ tall</span></div>
-   <div><b>24 rows</b><span>3″ cleats, 6″ on center</span></div>
+   <div><b>261-3/4″</b><span>of cleat panel, 48″ tall</span></div>
+   <div><b>32 rows</b><span>3″ cleats, 6″ on center</span></div>
    <div><b>4 sheets</b><span>¾″ plywood, plus 2×4s</span></div>
    <div><b>2 ramps</b><span>hung under the beam</span></div>
   </div>
   <nav class="scroll" aria-label="Sections">
-   <a href="#render">Model</a><a href="#measure">Measurements</a><a href="#back">Back corner</a><a href="#front">Front wall</a><a href="#ramps">Ramp rack</a><a href="#cleats">Cleats</a><a href="#steps">Build steps</a><a href="#sheets">Sheet plan</a><a href="#cuts">Cut list</a><a href="#buy">Shopping list</a>
+   <a href="#render">Model</a><a href="#measure">Measurements</a><a href="#back">Back corner</a><a href="#front">Front wall</a><a href="#ramps">Ramp rack</a><a href="#rails-s">Track rails</a><a href="#holders-s">Tool holders</a><a href="#saw-s">Sawhorses</a><a href="#cleats">Cleats</a><a href="#steps">Build steps</a><a href="#sheets">Sheet plan</a><a href="#cuts">Cut list</a><a href="#buy">Shopping list</a>
   </nav>
  </div>
 </header>
@@ -196,12 +238,14 @@ svg text.st{font:600 15px Barlow,system-ui,sans-serif}
    <button id="v-wall" type="button" aria-pressed="false">Front wall</button>
    <button id="v-notch" type="button" aria-pressed="false">Controller</button>
    <button id="v-ramps" type="button" aria-pressed="false">Ramps</button>
+   <button id="v-rails" type="button" aria-pressed="false">Track rails</button>
+   <button id="v-station" type="button" aria-pressed="false">Power and air</button>
    <button id="v-door" type="button" aria-pressed="false">Door end</button>
   </div>
   <label class="tog"><input type="checkbox" id="t-hold" checked> Sample holders</label>
   <label class="tog"><input type="checkbox" id="t-xray"> See through panels</label>
  </div>
- <p class="cap">Drag to orbit, scroll or pinch to zoom, right-drag or two-finger drag to pan. The cleat walls, notch and ramp rack are drawn to your measurements. The saw, toolbox, light, bulkhead and door hardware are placed from photos and are approximate. Holders are examples for scale.</p>
+ <p class="cap">Drag to orbit, scroll or pinch to zoom, right-drag or two-finger drag to pan. The cleat walls, notch, ramp rack and rail hanger are drawn to your measurements. The saw, toolbox, light, bulkhead and door hardware are placed from photos and are approximate. Holders are examples for scale.</p>
 </section>
 
 <section class="band meas" id="measure">
@@ -221,6 +265,7 @@ svg text.st{font:600 15px Barlow,system-ui,sans-serif}
    <tr><td>Door hardware</td><td>Track 13-3/4″ off the wall; opener 5″; automatic lock 7″</td></tr>
    <tr><td>Car ramps</td><td>36″ long, 10″ high, 11″ wide</td></tr>
    <tr><td>Storage rack</td><td>77″ long, 96″ high, 24″ deep</td></tr>
+   <tr><td>Track rails</td><td>Two Kreg rails, 55″ × 7-1/4″, with no hanging holes</td></tr>
   </tbody></table></div>
 
   <h3 style="margin-top:26px">Check these before you cut</h3>
@@ -231,6 +276,7 @@ svg text.st{font:600 15px Barlow,system-ui,sans-serif}
    <div><b>Front wall: the sloping floor</b><p>The floor drops 1/2″ toward the door. Set every panel from a level line measured down from the ceiling, never up from the floor.</p></div>
    <div><b>Front wall: opener and release cord</b><p>The opener sits 5″ out over the panel's top corner at the door end, so the cleats fit behind it. Keep the first 12″ of the top half free so the red emergency-release handle stays reachable.</p></div>
    <div><b>Front wall: lock and controller</b><p>The door lock is 7″ out: no notch, but keep holders near the bottom door-end corner under 5″ deep. The controller's lid swings toward the beam, so keep 10″ beside it clear on the bottom two rows.</p></div>
+   <div><b>Ramp rack: the pipe under the beam</b><p>Before the drywall went up, there was no post under the beam, only a plastic pipe running from the beam to the floor about 3-1/2″ from the rack. Find it with the stud finder (it reads like a stud), mark it with tape near the floor, and keep every fastener at least 2″ from it.</p></div>
   </div>
  </div>
 </section>
@@ -272,11 +318,12 @@ svg text.st{font:600 15px Barlow,system-ui,sans-serif}
     <p>The controller's bottom is only ¾″ above the panel's bottom edge. A closed cutout would leave a sliver that snaps and would trap the conduit and the power cord, so cut a <b>10″ × 9-1/2″</b> notch open through the bottom edge. On the panel itself, the notch runs from 19-5/8″ to 29-5/8″ from the door-end edge, giving 1/2″ of clearance on the top and both sides. Drill a 3/8″ hole at each inside corner, then cut between them.</p>
     <p>The notch splits the bottom two cleat rows into a 19-5/8″ piece and a 66-1/8″ piece each. The other six rows run full length. The door track is 13-3/4″ off the wall, so every row is usable, including the top one.</p>
     <p>To hang the panel, set its bottom edge on the ledger with the top tipped out, then lean it in. The open notch straddles the box as it goes.</p>
+    <p>Under its beam end, a 48″ × 48″ half sheet doubles the cleat space where nothing else needs the wall. Its rows carry the same 6″ spacing down to about 4″ off the floor, and the compressor shelf hangs low on it (Part 5).</p>
    </div>
   </div>
   <figure style="margin-top:28px">
    <div class="draw"><svg id="elevB" role="img" aria-label="Elevation of the front wall from the garage door to the storage rack, with the panel, notch, cleats and ramp rack"></svg></div>
-   <figcaption>Elevation of the front section, with the garage door on the right. Panel heights are measured from the ceiling; ramp rack heights from the floor. The dashed red areas are where holders shouldn't go.</figcaption>
+   <figcaption>Elevation of the front section, with the garage door on the right. Panel heights are measured from the ceiling; ramp rack heights from the floor. The dashed red areas are where holders shouldn't go. The dashed blue strip under the beam is the pipe in the wall.</figcaption>
   </figure>
  </div>
 </section>
@@ -288,18 +335,186 @@ svg text.st{font:600 15px Barlow,system-ui,sans-serif}
   <div class="two">
    <figure>
     <div class="draw"><svg id="ramp" role="img" aria-label="Side section of a ramp hanging wide end up from a 2x6 ledge block that fits inside it"></svg></div>
-    <figcaption>Side section through the lower ramp, with the wall on the left. The upper one is identical, 40″ higher.</figcaption>
+    <figcaption>Side section through the lower ramp, with the wall on the left. The upper one is identical, 40″ higher. Snap toggles hold each board to the drywall.</figcaption>
    </figure>
    <div>
     <p>The 13-1/2″ under the beam fits one ramp's 11″ width but not two, so the ramps hang one above the other. Each ramp hangs upside down, open underside to the wall and end plate across the top. A 2×6 block, about 8″ wide and 5-1/2″ deep, slips up inside it between the side braces, and the end plate rests on the block. The weight sits over the block and the toe leans on the board, so the ramp can't swing out unless you lift it. A wooden turn button just above each end plate keeps it from getting bumped off.</p>
-    <p>Each ramp gets its own 13″ × 40″ board, cut from sheet 2's offcut. The lower board runs from 3″ to 43″ off the floor and the upper one from 43″ to 83″, both screwed into the beam's post. Each ledge top sits 37″ up from its board's bottom edge, which puts the ledges at 40″ and 80″ off the floor. The lower ramp's toe hangs to 4″ off the floor. The upper ramp's end plate stays 7″ under the beam, so you can lift it on, but a step stool helps.</p>
+    <p>Each ramp gets its own 13″ × 40″ board, cut from sheet 2's offcut. The lower board runs from 3″ to 43″ off the floor and the upper one from 43″ to 83″, both held to the drywall with snap toggles. There's no stud inside the 13-1/2″ gap, so the toggles do the work, and four per board are plenty for a ramp. Each ledge top sits 37″ up from its board's bottom edge, which puts the ledges at 40″ and 80″ off the floor. The lower ramp's toe hangs to 4″ off the floor. The upper ramp's end plate stays 7″ under the beam, so you can lift it on, but a step stool helps.</p>
     <p class="note">Before cutting the blocks, turn a ramp over and measure the clear width between its side braces, just under the end plate. Cut the blocks 1″ narrower than that. To take a ramp down, swing the button aside, lift an inch, and pull it off.</p>
    </div>
   </div>
  </div>
 </section>
 
-<section class="band meas" id="cleats">
+<section class="band meas" id="rails-s">
+ <div class="wrap">
+  <span class="partno">Part 4 · Track rail hanger</span>
+  <h2>Both track rails hang on one dowel at the beam end</h2>
+  <div class="two">
+   <figure>
+    <div class="draw"><svg id="rails" role="img" aria-label="Side section of two track rails hanging back to back on a tilted dowel from a small hanger on the second cleat row from the top, with a keeper on the second row from the bottom"></svg></div>
+    <figcaption>Side section through the rails, with the wall on the left. The keeper's fingers sit either side of the rails, so they're drawn dashed.</figcaption>
+   </figure>
+   <div>
+    <p>The two 55″ Kreg rails hang back to back on one 3/8″ hardwood dowel at the beam end of the front panel, 1″ in from its end. Together they take a strip of wall about 9″ wide and 2″ deep. They're longer than the panel is tall, so the bottom 15″ or so runs past its lower edge against bare wall, ending about 37″ off the floor. The tops sit about 8″ under the ceiling, plenty of room to lift them off.</p>
+    <p>The hanger is an 8″ × 10″ plywood plate with a holder cleat across the top of its back, hung on the second row from the top. The dowel goes in 2″ below its top edge, tilted up about 10° so the rails slide back against the plate, and sticks out 2-1/2″. A 9-1/4″ × 10″ keeper on the second row from the bottom carries two small fingers, 7-3/4″ apart, that stop the rails swinging when they're bumped. The 1/4″ of play on each side keeps the fingers off the anti-chip strip.</p>
+    <p class="note">Your rails have no hanging hole, so each gets a 3/8″ hole about 1″ from one end, through plain flat aluminum: clear of the saw's guide rib, the anti-chip strip, the glide and grip strips, and the channels underneath where connectors and clamps slide. Check that both rails fit on the 2-1/2″ of dowel before you glue it in. To take a rail down, swing its bottom out from between the fingers and lift it about 1″ off the dowel.</p>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="band" id="holders-s">
+ <div class="wrap">
+  <span class="partno">Part 5 · Tool holders</span>
+  <h2>A shelf for the cordless tools, and a power and air station by the door</h2>
+  <figure>
+   <div class="draw"><svg id="holders" data-panels="shelf,comp,reel,cords" data-minw="640" data-maxw="840" style="max-width:840px;margin:0 auto" role="img" aria-label="Side sections of the power-tool shelf, the compressor shelf, a reel backer and the extension-cord arm, each hung on the cleats"></svg></div>
+   <figcaption>Side sections of the four holders at one scale, wall on the left. The wall drawings in Parts 1 and 2 show where each one hangs.</figcaption>
+  </figure>
+  <div class="two" style="margin-top:26px">
+   <div>
+    <h3>Back wall: one shelf for all four tools</h3>
+    <p>On the toolbox wall, one 24″ × 9-1/2″ shelf holds the drill, impact driver, multi-tool and jig saw, all without batteries. It hangs on the 24″ row, 16″ to 40″ from the corner, so its top sits about 72″ off the floor, above the saw. The drill, impact driver and multi-tool slide their grips into notches cut 2-1/2″ deep into the front edge, so their heads rest on the shelf and the empty battery mounts hang below. The jig saw sits on its shoe beside them with its blade down through a closed slot, so it can't slide off.</p>
+    <h3>Front wall: power, air and cords</h3>
+    <p>By the door, everything that needs the outlet stays close to it. The retractable cord reel hangs above the controller, 24″ to 38″ from the door end, where its lead-in reaches the outlet. The compressor sits low, on a 48″ × 48″ half-sheet panel under the main one at the beam end, with the air hose reel right above it so its 3′ leader hose reaches. The extension cords hang from one 12″ arm at 73″ to 79″, and the track rails come next, at the beam end.</p>
+    <p>The half sheet runs under the main panel from 47-7/8″ to 95-7/8″ from the door end, flush with its beam end, with its top 1/8″ below the main panel's bottom edge and its bottom about 4″ off the floor. Its eight rows carry the 6″ spacing straight down, so a holder can even hook across the seam. The compressor uses its lower half; the rest is open, and the track rails hang in front of its top corner.</p>
+    <p>The compressor shelf is sized for a Makita MAC210Q, 17-3/8″ × 16-7/8″ × 13-5/8″ and 45 lb, so a 2-gallon Fortress of about that size fits. It hangs on the half sheet's 18″ row, 48-1/2″ to 69-1/2″ from the door end, so the deck sits about 16″ off the floor, chair height for lifting, and the whole unit stays under 30″. Its back plate is only 21″ × 12″ and bears on the row below. Low sides and a front lip keep the compressor from walking, rubber pads go under its feet, and two screws through the plate into the 12″ row's cleat stop vibration from lifting the shelf off.</p>
+   </div>
+   <div>
+    <div class="scroll"><table class="stack mtab"><thead><tr><th>Holder</th><th>Where it hangs</th></tr></thead><tbody>
+     <tr><td>Power-tool shelf</td><td>Toolbox wall, 16″ to 40″ from the corner, on the 24″ row; top about 72″ up</td></tr>
+     <tr><td>Cord reel</td><td>Front wall, 24″ to 38″ from the door end, on the 36″ row</td></tr>
+     <tr><td>Half-sheet panel</td><td>Front wall, under the main panel, 47-7/8″ to 95-7/8″ from the door end; 48″ × 48″</td></tr>
+     <tr><td>Compressor shelf</td><td>Half sheet, 48-1/2″ to 69-1/2″, on its 18″ row; deck about 16″ up</td></tr>
+     <tr><td>Air hose reel</td><td>Front wall, 51″ to 67″, on the 24″ row, above the compressor</td></tr>
+     <tr><td>Extension cords</td><td>Front wall, 73″ to 79″, on the 30″ row</td></tr>
+     <tr><td>Track rails</td><td>Front wall, 86-3/8″ to 95-3/8″, at the beam end</td></tr>
+    </tbody></table></div>
+    <p>Each reel bolts to a plywood backer. The cord reel's hangs on the 36″ row, its top about 93″ off the floor, under the door track. The air reel's hangs on the 24″ row, so the reel's bottom sits about 62″ up and a standard 3′ leader hose reaches the compressor. The backers assume typical 50′ reels, about 16″ × 18″ for air and 14″ × 15″ for cord. Bolt the reel's swivel bracket through with 5/16″ carriage bolts, heads counterbored into the back, and screw each backer to the cleat below so a hard pull can't lift it.</p>
+    <p>The extension cords coil over one arm: two layers of plywood, 12″ long and 4″ tall, with a 2″ upturned tip and a brace under it. Four or five 50′ cords hang one behind the other from a strip of wall 6″ wide.</p>
+    <p class="note">Plug the compressor straight into the outlet and the cord reel into the other half. They share a circuit, so don't run the compressor and a big tool on the reel at the same time. The compressor shelf sticks out about 21″, so check that a car door clears it, and that the compressor's own cord reaches the outlet near the door, about 4′ to 5′ away; Fortress's manual warns against running it on an extension cord. Fortress's 4-gallon manual asks for 12″ of open space around a running compressor; this shelf leaves the top, front and sides open, but the back sits under an inch from the plate, so check your compressor's manual too.</p>
+    <p class="note">The holders and the half sheet's cleats come from a fifth sheet, with about 9 square feet left over. The half-sheet panel itself is a 4×4 half sheet.</p>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="band meas" id="saw-s">
+ <div class="wrap">
+  <span class="partno">Part 6 · Sawhorse holders</span>
+  <h2>Two holders that stand the four sawhorses on end, two to a holder</h2>
+  <div class="two">
+   <div>
+    <p>Each holder takes two folded Bauer 32″ adjustable sawhorses (57807), 2-3/4″ × 5-3/4″ × 43″ folded, standing on end in their own 3-1/4″ slots. A <b>boot</b> on the bottom row holds the feet behind a 1-1/2″ lip, and a <b>keeper</b> on the 36″ row has a front bar that stops the tops from tipping out. Two holders let you take down one pair at a time.</p>
+    <p>Each holder is 8-3/4″ wide. The boot sticks out 8-1/2″ from the panel and the keeper 10″. The keeper is 1-1/2″ deeper than the boot so a sawhorse can tilt its bottom out over the lip as you lift it down. A stored sawhorse's top sits about 1″ above the keeper bar and about 6″ below the ceiling.</p>
+    <p>Stand each sawhorse with the handle and grip tape facing you, the Bauer label facing its neighbor, and all the knobs pointing the same way. The arms and bar are only 2″ tall and the boot sides are 4″, so the knobs, 6″ to 7″ from each end, pass clear when you lift a sawhorse out.</p>
+    <p class="note">If the mini-split's indoor unit goes on the cabinet wall, hang these at the free end of the toolbox wall instead, between the tool shelf and the outlet. They use the same rows, and the pair needs 17-3/4″ of wall.</p>
+   </div>
+   <div>
+    <div class="scroll"><table class="stack mtab"><thead><tr><th>Piece</th><th>Where it hangs</th></tr></thead><tbody>
+     <tr><td>Holder 1</td><td>Cabinet wall, 2-1/2″ to 11-1/4″ from the corner, about 1″ clear of the toolbox-wall cleats</td></tr>
+     <tr><td>Holder 2</td><td>Cabinet wall, 11-1/2″ to 20-1/4″ from the corner, with a 1/4″ gap to holder 1</td></tr>
+     <tr><td>Boots</td><td>Bottom row; the floor ends up about 5/8″ below the panel's bottom edge</td></tr>
+     <tr><td>Keepers</td><td>36″ row, level and straight above each boot</td></tr>
+     <tr><td>Lock screws</td><td>Two per boot and two per keeper, into the wall cleat behind</td></tr>
+    </tbody></table></div>
+    <div class="rec"><b>Cleat direction:</b> glue each holder cleat's <b>short</b> face (2-9/32″) to the backer, with the square edge flush with the top. The long face (3-1/32″) faces the wall, and the bevel's sharp edge points down on the wall side, so it hooks over the wall cleats.</div>
+   </div>
+  </div>
+
+  <h3 class="sub">3D view</h3>
+  <div class="sw-ctl">
+   <div class="seg" role="group" aria-label="Sawhorse holder view"><button type="button" id="sw-vBoot" aria-pressed="true">Boot (bottom)</button><button type="button" id="sw-vKeep" aria-pressed="false">Keeper (top)</button><button type="button" id="sw-vWall" aria-pressed="false">Both on the wall</button></div>
+   <div class="seg" role="group" aria-label="Sawhorse holder display"><button type="button" id="sw-tEx" aria-pressed="false">Exploded</button><button type="button" id="sw-tX" aria-pressed="false">See screws</button><button type="button" id="sw-tSaw" aria-pressed="true" disabled>Sawhorses</button></div>
+  </div>
+  <div class="sw-v3" id="sw-v3"><canvas id="sw-cv" aria-label="3D model of the sawhorse holder"></canvas><div class="sw-labs" id="sw-labs"></div><div class="sw-nogl">The 3D view needs WebGL, which this browser didn't start. The piece drawings below show every part.</div></div>
+  <div class="sw-legend v"><span><span class="sw-dot" style="background:#4a4f57;border-color:#4a4f57"></span>Screws you drive at the bench</span><span><span class="sw-dot" style="background:#e0702e;border-color:#e0702e"></span>Lock screws, driven after hanging</span><span>Letters match the cut list</span><span>Drag to turn, scroll or pinch to zoom</span></div>
+
+  <h3 class="sub">Cut list for both holders</h3>
+  <p>Everything is ¾″ plywood: about 4 square feet, so a 2′ × 4′ project panel covers it.</p>
+  <div class="scroll"><table class="stack"><thead><tr><th>Part</th><th>Name</th><th>Size</th><th>Per holder</th><th>Both</th></tr></thead><tbody>
+   <tr><td colspan="5" class="phase" style="padding-top:12px">Boot, the bottom piece</td></tr>
+   <tr><td><span class="sw-id">A</span></td><td><b>Boot backer</b></td><td>7-1/4″ × 6-3/4″</td><td class="n">1</td><td class="n">2</td></tr>
+   <tr><td><span class="sw-id">B</span></td><td><b>Floor</b></td><td>7-1/4″ wide × 7″ deep</td><td class="n">1</td><td class="n">2</td></tr>
+   <tr><td><span class="sw-id">C</span></td><td><b>Lip</b></td><td>7-1/4″ × 1-1/2″</td><td class="n">1</td><td class="n">2</td></tr>
+   <tr><td><span class="sw-id">D</span></td><td><b>Divider</b></td><td>6-1/4″ long × 3″ tall</td><td class="n">1</td><td class="n">2</td></tr>
+   <tr><td><span class="sw-id">E</span></td><td><b>Side</b></td><td>7-3/4″ long; 4″ tall at the back, tapering to 2-1/4″ at the front</td><td class="n">2</td><td class="n">4</td></tr>
+   <tr><td><span class="sw-id">F</span></td><td><b>Boot cleat</b></td><td>7-1/4″, from the 45° cleat strip</td><td class="n">1</td><td class="n">2</td></tr>
+   <tr><td colspan="5" class="phase" style="padding-top:12px">Keeper, the top piece</td></tr>
+   <tr><td><span class="sw-id">G</span></td><td><b>Keeper backer</b></td><td>7-1/4″ × 6″</td><td class="n">1</td><td class="n">2</td></tr>
+   <tr><td><span class="sw-id">H</span></td><td><b>Center arm</b></td><td>7-3/4″ × 2″</td><td class="n">1</td><td class="n">2</td></tr>
+   <tr><td><span class="sw-id">J</span></td><td><b>Outer arm</b></td><td>8-1/2″ × 2″</td><td class="n">2</td><td class="n">4</td></tr>
+   <tr><td><span class="sw-id">K</span></td><td><b>Front bar</b></td><td>8-3/4″ × 2″</td><td class="n">1</td><td class="n">2</td></tr>
+   <tr><td><span class="sw-id">L</span></td><td><b>Keeper cleat</b></td><td>7-1/4″, from the 45° cleat strip</td><td class="n">1</td><td class="n">2</td></tr>
+  </tbody></table></div>
+
+  <h3 class="sub">Cutting plan</h3>
+  <p>Rip these strips on the table saw, then crosscut them. The lengths leave room for the kerf.</p>
+  <div class="scroll"><table class="stack"><thead><tr><th>Rip a strip</th><th>Crosscut into</th></tr></thead><tbody>
+   <tr><td><b>7-1/4″ × about 41″</b></td><td><span class="sw-id">A</span> 6-3/4″ × 2, <span class="sw-id">B</span> 7″ × 2, <span class="sw-id">G</span> 6″ × 2</td></tr>
+   <tr><td><b>2″ × about 68″</b></td><td>For each holder: <span class="sw-id">H</span> 7-3/4″, <span class="sw-id">J</span> 8-1/2″ × 2, <span class="sw-id">K</span> 8-3/4″. Two 34″ strips work too.</td></tr>
+   <tr><td><b>6-1/4″ × 16″</b></td><td>Two 7-3/4″ blanks. On each, draw a line from 4″ up on one end to 2-1/4″ up on the other and cut on it: two identical sides <span class="sw-id">E</span> per blank.</td></tr>
+   <tr><td><b>3″ × 13″</b></td><td><span class="sw-id">D</span> 6-1/4″ × 2</td></tr>
+   <tr><td><b>1-1/2″ × 15″</b></td><td><span class="sw-id">C</span> 7-1/4″ × 2</td></tr>
+   <tr><td><b>5-1/2″ × 15″</b></td><td>Bevel-rip down the middle like the wall cleats, then cut each half into two 7-1/4″ pieces: <span class="sw-id">F</span> × 2 and <span class="sw-id">L</span> × 2.</td></tr>
+  </tbody></table></div>
+
+  <h3 class="sub">What each piece looks like</h3>
+  <div class="sw-legend"><span><span class="sw-dot" style="background:var(--ink)"></span>Screw driven through this face</span><span><span class="sw-dot" style="background:var(--bg)"></span>A screw from another part lands here</span><span><span class="sw-dot" style="background:#e0702e;border-color:#e0702e"></span>Lock screw, after hanging</span><span><svg width="26" height="8" aria-hidden="true" style="vertical-align:middle"><line x1="0" y1="4" x2="26" y2="4" class="sw-dz"/></svg> Where another part sits</span></div>
+  <div class="sw-grid" id="sw-grid"></div>
+
+  <h3 class="sub">Fasteners: where and how</h3>
+  <p>Glue every joint with Titebond III, tack parts with a couple of 18-gauge brads if it helps, then drive the screws. Pre-drill and countersink each one, because plywood edges split easily.</p>
+  <div class="scroll"><table class="stack"><thead><tr><th>Joint</th><th>Screw</th><th>Qty</th><th>Where</th><th>Drive from</th></tr></thead><tbody>
+   <tr><td colspan="5" class="phase" style="padding-top:12px">Boot</td></tr>
+   <tr><td>Cleat <span class="sw-id">F</span> to backer <span class="sw-id">A</span></td><td>1-1/4″</td><td class="n">3</td><td>1-1/8″ below the top edge; 3/4″ from each end and one centered</td><td>Wall side of the cleat, countersunk flush</td></tr>
+   <tr><td>Backer <span class="sw-id">A</span> to floor <span class="sw-id">B</span></td><td>2″</td><td class="n">2</td><td>3/8″ up from the bottom edge, 3/4″ in from each end</td><td>Back of the backer</td></tr>
+   <tr><td>Backer <span class="sw-id">A</span> to divider <span class="sw-id">D</span></td><td>2″</td><td class="n">1</td><td>2-1/4″ up from the bottom edge, centered</td><td>Back of the backer</td></tr>
+   <tr><td>Floor <span class="sw-id">B</span> to divider <span class="sw-id">D</span></td><td>2″</td><td class="n">2</td><td>Centered on the divider, 1-1/2″ and 4-3/4″ from the floor's back edge</td><td>Underneath</td></tr>
+   <tr><td>Floor <span class="sw-id">B</span> to lip <span class="sw-id">C</span></td><td>2″</td><td class="n">2</td><td>3/8″ from the front edge, 3/4″ in from each end</td><td>Underneath</td></tr>
+   <tr><td>Sides <span class="sw-id">E</span> to <span class="sw-id">A</span>, <span class="sw-id">B</span> and <span class="sw-id">C</span></td><td>2″</td><td class="n">10</td><td>Five per side. Backer edge: 3/8″ from the back, 1-1/4″ and 2-3/4″ up. Floor edge: 3/8″ up, 2-3/4″ and 5-3/4″ from the back. Lip: 3/8″ from the front, 1-1/2″ up.</td><td>Outside of each side</td></tr>
+   <tr><td colspan="5" class="phase" style="padding-top:12px">Keeper</td></tr>
+   <tr><td>Backer <span class="sw-id">G</span> to center arm <span class="sw-id">H</span></td><td>2″</td><td class="n">2</td><td>Centered, 5/8″ and 1-3/8″ below the top edge</td><td>Back of the backer, <b>before</b> the cleat goes on</td></tr>
+   <tr><td>Cleat <span class="sw-id">L</span> to backer <span class="sw-id">G</span></td><td>1-1/4″</td><td class="n">2</td><td>1″ below the top edge, 3/4″ from each end</td><td>Wall side of the cleat, countersunk flush</td></tr>
+   <tr><td>Outer arms <span class="sw-id">J</span> to backer <span class="sw-id">G</span></td><td>2″</td><td class="n">4</td><td>Two per arm, 3/8″ from its back end, 1/2″ and 1-1/2″ below the top</td><td>Outside of each arm, into the backer's end edge</td></tr>
+   <tr><td>Bar <span class="sw-id">K</span> to arms <span class="sw-id">H</span> and <span class="sw-id">J</span></td><td>2″</td><td class="n">6</td><td>Two into each arm end: 3/8″ in from each end of the bar and at the center, 5/8″ and 1-3/8″ below the top</td><td>Front of the bar</td></tr>
+   <tr><td colspan="5" class="phase" style="padding-top:12px">Hanging</td></tr>
+   <tr><td>Boot to the bottom-row cleat</td><td>1-1/4″</td><td class="n">2</td><td>3-1/4″ up from the backer's bottom edge (2-1/2″ above the floor), centered in each slot</td><td>Front, with a 6″ bit extension</td></tr>
+   <tr><td>Keeper to the 36″-row cleat</td><td>1-1/4″</td><td class="n">2</td><td>2″ up from the backer's bottom edge, centered in each slot, below the arms</td><td>Front</td></tr>
+  </tbody></table></div>
+  <p class="note">Per holder that's 29 of the 2″ screws and 9 of the 1-1/4″ (four of them lock screws). Lock screws pin a holder to its wall cleat so a foot catching the lip can't lift it off; back them out to move it. If one stops hard, it has hit a brad, so move over 1/2″.</p>
+
+  <h3 class="sub">Build the boots (make two)</h3>
+  <ol class="steps">
+   <li><h3>Cleat on the backer</h3><p>Glue cleat <span class="sw-id">F</span>'s short face to the back of backer <span class="sw-id">A</span>, flush with the top. Drive three 1-1/4″ screws from the cleat's wall side, countersunk flush.</p></li>
+   <li><h3>Floor</h3><p>Glue floor <span class="sw-id">B</span>'s back edge and butt it against the front face of <span class="sw-id">A</span>, bottoms flush. Drive two 2″ screws through the back of <span class="sw-id">A</span>, 3/8″ up.</p></li>
+   <li><h3>Lip</h3><p>Glue lip <span class="sw-id">C</span> onto the floor's front edge, front faces flush, and drive two 2″ screws up through the floor.</p></li>
+   <li><h3>Divider</h3><p>Glue divider <span class="sw-id">D</span> onto the floor, centered with 3-1/4″ on each side, running from the backer to the lip. Drive one screw through the back of <span class="sw-id">A</span> and two up through the floor.</p></li>
+   <li><h3>Sides</h3><p>Glue the end edges of <span class="sw-id">A</span>, <span class="sw-id">B</span> and <span class="sw-id">C</span>. Set each side <span class="sw-id">E</span> flush with the backer's back face and the floor's bottom, tall end at the back, and drive five 2″ screws per side.</p></li>
+   <li><h3>Check</h3><p>Each slot should be 3-1/4″ wide and 6-1/4″ deep. A scrap of rubber mat in each slot keeps the steel quiet.</p></li>
+  </ol>
+
+  <h3 class="sub">Build the keepers (make two)</h3>
+  <ol class="steps">
+   <li><h3>Center arm</h3><p>Glue center arm <span class="sw-id">H</span>'s back end to the front of backer <span class="sw-id">G</span>, centered and flush with the top. Drive two 2″ screws through <span class="sw-id">G</span> from the back, countersunk flush.</p></li>
+   <li><h3>Cleat</h3><p>Glue cleat <span class="sw-id">L</span>'s short face to the back of <span class="sw-id">G</span>, flush with the top, covering the arm screws. Drive two 1-1/4″ screws from the cleat's wall side, 3/4″ from each end.</p></li>
+   <li><h3>Outer arms</h3><p>Glue outer arms <span class="sw-id">J</span> over <span class="sw-id">G</span>'s end edges, flush with its top and back face, and drive two 2″ screws per arm.</p></li>
+   <li><h3>Bar</h3><p>Glue the front ends of all three arms, set bar <span class="sw-id">K</span> across them flush with their tops and the outer arms' outside faces, and drive six 2″ screws. Check that it's square before the glue sets.</p></li>
+   <li><h3>Check</h3><p>Each slot should be 3-1/4″ wide, and the bar's back face should sit 7-3/4″ in front of the backer. Sand off the sharp edges and give the glue a day before loading.</p></li>
+  </ol>
+
+  <h3 class="sub">Hang and load them</h3>
+  <ol class="steps">
+   <li><h3>Hang holder 1</h3><p>Hook its boot on the bottom row with the near end 2-1/2″ from the corner and drive its two lock screws. Hook the keeper on the 36″ row, hold a level against the outer arm and the boot side so it sits straight above, and drive its two lock screws.</p></li>
+   <li><h3>Hang holder 2</h3><p>Same rows, 1/4″ past holder 1, so its near end lands 11-1/2″ from the corner.</p></li>
+   <li><h3>Put a sawhorse in</h3><p>Fold it at its lowest height with the pins locked and the 2×4 arms folded in. Tilt the top toward the wall and slip it up under the keeper, behind the bar. Push it up until the feet clear the lip, swing the bottom in, and set it down.</p></li>
+   <li><h3>Take one out</h3><p>Lift it about 2″ by the handle, swing the bottom toward you over the lip, then lower it so the top drops out under the bar. Its top stays at least 3-1/2″ below the ceiling the whole way.</p></li>
+  </ol>
+ </div>
+</section>
+
+<section class="band" id="cleats">
  <div class="wrap">
   <h2>Every wall uses the same 3″ cleats at 6″ on center</h2>
   <div class="two">
@@ -311,19 +526,19 @@ svg text.st{font:600 15px Barlow,system-ui,sans-serif}
     <p>Rip 5-1/2″ strips of ¾″ plywood, then tilt the blade to 45° and rip each one down its center. That gives two identical cleats with a 3″ long face and a 2-1/4″ short face. Mount them long face out, with the bevel on top sloping down toward the wall. Rows sit at 0, 6, 12, 18, 24, 30, 36 and 42″ up from each panel's bottom edge.</p>
     <p>At 6″ on center, a holder cleat cut from the same stock drops in with about ⅝″ to spare. One saw setup makes every wall cleat and every holder.</p>
     <p>The saw's blade tilts left, so keep the fence on the right: the blade leans away from the fence and the offcut can't get trapped. Use a push block that rides the fence. Rip one strip and test a scrap holder before you run the rest.</p>
-    <p>Fasten each cleat with wood glue and 1-1/4″ screws every 8″, keeping the screws about 2″ away from the panel screws.</p>
+    <p>Fasten each cleat with glue on its flat back and 1-1/4″ 18-gauge brads in a row about 1″ up from its bottom edge, every 6″ to 8″ and 1″ from each end. Keep the brads below 2″ up, where the cleat touches the panel, steer them clear of the panel screw heads, and wipe off the squeeze-out. The glue does the holding and the brads only clamp it while it dries, so give it a day before you hang anything heavy. Glue bare wood only and finish afterward. In a cold garage, use Titebond III, which is rated down to 47°F, and keep the space warm while it cures. Behind the compressor shelf and the two reel backers, add three or four 1-1/4″ screws to the cleat where the holder's plate will hide them.</p>
    </div>
   </div>
  </div>
 </section>
 
-<section class="band" id="steps">
+<section class="band meas" id="steps">
  <div class="wrap">
   <h2>Build steps</h2>
   <ol class="steps">
    <li class="phase">Prepare</li>
-   <li><h3>Clear both areas and run the checks</h3><p>Roll the saw out on its base. Pull the hooks by the cabinet, then move the ladder, hose and wire rack away from the front wall. Do the six checks under <a href="#measure">Measurements</a>.</p></li>
-   <li><h3>Mark every stud</h3><p>Use a stud finder on the toolbox wall, the cabinet wall and the front wall, from the ceiling down to about 50″, and under the beam from the floor up. Put tape on the ceiling above each one. Expect a stud inside the indent and a cluster of two or three under the beam.</p></li>
+   <li><h3>Clear both areas and run the checks</h3><p>Roll the saw out on its base. Pull the hooks by the cabinet, then move the ladder, hose and wire rack away from the front wall. Do the seven checks under <a href="#measure">Measurements</a>.</p></li>
+   <li><h3>Mark every stud</h3><p>Use a stud finder on the toolbox wall, the cabinet wall and the front wall, from the ceiling down to about 50″, and under the beam from the floor up. Put tape on the ceiling above each one. Expect a stud inside the indent. Under the beam, expect none in the gap itself: one stud sits under the front panel's end and the next just behind the rack. Mark the pipe there instead.</p></li>
    <li class="phase">Cut everything in one session</li>
    <li><h3>Break down the plywood</h3><p>Follow the <a href="#sheets">sheet plan</a>. From sheet 1, cut the toolbox-wall panel at 48″ × 72″, then rip four 5-1/2″ × 48″ strips from the offcut. From sheet 3, trim the front panel to 95-3/4″ and cut the notch. Rip all of sheet 4 into eight 5-1/2″ × 96″ strips. Leave sheet 2 whole for now.</p></li>
    <li><h3>Make all the cleats</h3><p>Tilt the blade to 45° and bevel-rip every strip down its center. That gives 16 long cleats at 96″ and 8 short ones at 48″. Break the sharp edges with 180-grit, and cut them to length later, in place.</p></li>
@@ -333,21 +548,32 @@ svg text.st{font:600 15px Barlow,system-ui,sans-serif}
    <li><h3>Install the furring</h3><p>Dry-fit the strips and blocks in the indent, check them flush with a level, and shim where needed. Glue them in, and screw the strips to the framing with 4″ screws.</p></li>
    <li><h3>Hang the toolbox-wall panel</h3><p>Set it on the ledger and slide it tight into the corner against the cabinet-wall drywall. Pre-drill and countersink, then drive 3″ screws into every stud and furring strip at 1-1/2″, 13-1/2″, 25-1/2″, 37-1/2″ and 46-1/2″ up from the bottom edge. The cleats will hide all but the top row of screws.</p></li>
    <li><h3>Cut and hang the cabinet-wall panel</h3><p>Measure from the face of the toolbox panel to the cabinet; expect 46-1/4″. Subtract 1/4″ and cut sheet 2 to 48″ × that width, saving the offcut for the ramp boards. Set the panel on the ledger, push it tight against the toolbox panel, and screw it off at the same heights.</p></li>
-   <li><h3>Back-corner cleats</h3><p>Mark the rows on both panels with a story stick. Cut eight toolbox-wall cleats, about 71-1/4″, from long cleats; save the 24-5/8″ offcuts. Fit them first, each tight to the cabinet-wall panel and the bottom one sitting on the ledger. Then cut eight cabinet-wall cleats, about 45-1/4″, from the 48″ short cleats, and butt each one into its toolbox twin.</p></li>
+   <li><h3>Back-corner cleats</h3><p>Mark the rows on both panels with a story stick. Cut eight toolbox-wall cleats, about 71-1/4″, from long cleats; save the 24-5/8″ offcuts. Fit them first, each tight to the cabinet-wall panel and the bottom one sitting on the ledger. Then cut eight cabinet-wall cleats, about 45-1/4″, from the 48″ short cleats, and butt each one into its toolbox twin. Glue and brad every cleat as described above.</p></li>
    <li class="phase">Front wall</li>
    <li><h3>Level line and short ledgers</h3><p>Mark 48-1/4″ below the ceiling and carry it level; don't measure from the sloping floor. Cut the back-corner ledgers down and reuse them: a long one (about 60″) on the beam side of the controller's conduit, and a short one near the door. Keep both clear of the outlet and the cords.</p></li>
    <li><h3>Hang the front panel</h3><p>Set it 1/8″ off the front corner and tip it in around the controller. Screw it to every stud at the same five heights, skipping any that land in the notch.</p></li>
-   <li><h3>Front-wall cleats</h3><p>Cut six long cleats at 95-3/4″ for rows three through eight. For the two notched rows, cut a 66-1/8″ piece from each of the last two long cleats and a 19-5/8″ piece from two of the 24-5/8″ offcuts, all flush to the notch.</p></li>
+   <li><h3>Front-wall cleats</h3><p>Cut six long cleats at 95-3/4″ for rows three through eight. For the two notched rows, cut a 66-1/8″ piece from each of the last two long cleats and a 19-5/8″ piece from two of the 24-5/8″ offcuts, all flush to the notch. Glue and brad them, and add the hidden screws where the station's holders will hang.</p></li>
+   <li><h3>Hang the half-sheet panel</h3><p>Cut the half sheet to 48″ × 48″. Stand it on scrap blocks under the main panel at the beam end, its end flush with the main panel's end and its top 1/8″ below the main panel's bottom edge; a couple of 1/8″ shims make the gap. Screw it to every stud at 1-1/2″, 13-1/2″, 25-1/2″, 37-1/2″ and 46-1/2″ up from its bottom edge.</p></li>
+   <li><h3>Half-sheet cleats</h3><p>Rip four 5-1/2″ × 48″ strips from the holders' sheet and bevel-rip them into eight cleats. Mark rows 6″ apart down from the main panel's bottom edge, at 6″, 12″ and so on to 48″, so the spacing carries across the seam. Fit the cleats full width, long face out and bevel up, with glue and brads like the others, plus three or four hidden screws in the 18″ row behind the compressor shelf.</p></li>
    <li class="phase">Ramp rack and finish</li>
-   <li><h3>Fasten the ledges to the boards</h3><p>From sheet 2's offcut, cut two boards at 13″ × 40″. On each, mark the ledge top 37″ up from the bottom edge, centered. Glue a block's back edge on the mark, then drive three 3″ screws through the board into it from behind.</p></li>
-   <li><h3>Mount the boards</h3><p>Hang the lower board under the beam, 1/4″ from the front panel's end, with its bottom 3″ off the floor. Put the upper board directly above it, from 43″ to 83″. Check both for plumb and screw them into the beam's post every 12″, keeping clear of the ledge screws.</p></li>
+   <li><h3>Fasten the ledges to the boards</h3><p>From sheet 2's offcut, cut two boards at 13″ × 40″. On each, mark the ledge top 37″ up from the bottom edge, centered. Glue a block's back edge on the mark, then drive three 3″ screws through the board into it from behind, countersunk so the board sits flat. Drill four 5/16″ holes in each board for the toggles: two 8″ up from the bottom edge and two 33″ up, each pair 3-1/2″ and 6-1/2″ in from the edge that will face the front panel.</p></li>
+   <li><h3>Mount the boards</h3><p>Hold the lower board under the beam, 1/4″ from the front panel's end, with its bottom 3″ off the floor. Check it for plumb, mark the drywall through its four holes, and take it down. If any mark is within 2″ of the pipe, move it toward the panel and re-drill that hole in the board to match. Drill 1/2″ holes at the marks and set a snap toggle in each, with its channel turned vertical. Bolt the board on with 2″ bolts and washers, snug but not cranked. Mount the upper board the same way, directly above, from 43″ to 83″.</p></li>
    <li><h3>Finish</h3><p>Pull the temporary ledgers and patch the holes. Give the plywood a coat of water-based poly or shellac so it stays clean, then roll the saw back.</p></li>
-   <li><h3>Hang the ramps</h3><p>Flip each ramp wide end up, open side to the board. Lift it just above its ledge, push it in so the block slides inside, and lower it until the end plate sits on the block. Screw a turn button just above each end plate, loose enough to swing aside.</p></li>
+   <li><h3>Hang the ramps</h3><p>Flip each ramp wide end up, open side to the board. Lift it just above its ledge, push it in so the block slides inside, and lower it until the end plate sits on the block. Screw a turn button just above each end plate with a #10 × 1-1/4″ screw, which stops inside the board. Leave it loose enough to swing aside.</p></li>
+   <li class="phase">Track rails</li>
+   <li><h3>Drill the rails</h3><p>Look at the cut end of a rail to see its profile. About 1″ from one end, mark a spot of plain flat aluminum, clear of the guide rib, the anti-chip strip, the glide and grip strips, and the channels underneath. Lay the rail flat on a scrap board, supported along its length, clamp it, and drill a 3/8″ hole slowly from the top face; a step bit leaves the cleanest hole. Deburr both sides. Then lay the drilled rail on the other one and mark its hole through, so the two holes line up on the dowel.</p></li>
+   <li><h3>Make the hanger and keeper</h3><p>From ¾″ offcuts, cut an 8″ × 10″ hanger plate, a 9-1/4″ × 10″ keeper plate and two fingers at 3/4″ × 2″ × 4″. Glue and screw a cleat offcut across the top of each plate's back, flush with its top edge, like any holder. On the hanger, drill a 3/8″ hole centered 2″ below the top edge, tilted up about 10° and 1-1/4″ deep so it reaches into the cleat, then glue in a 3-3/4″ dowel so 2-1/2″ sticks out. On the keeper, glue the fingers to the face 7-3/4″ apart on the inside, their tops 3″ below the plate's top, each with a countersunk 1-1/4″ screw from the back. Give both the same finish as the panel.</p></li>
+   <li><h3>Hang the rails</h3><p>Hang the hanger on the second row from the top with its dowel 5″ from the panel's beam end, and the keeper on the second row from the bottom, centered under it. Hang the rails back to back with their grip strips facing each other, then swing their bottoms in between the fingers.</p></li>
+   <li class="phase">Tool holders</li>
+   <li><h3>Build the power-tool shelf</h3><p>Cut a 24″ × 10″ plate, a 24″ × 9-1/2″ deck, and two braces from a 9-1/2″ × 6″ piece cut corner to corner. Measuring from the deck's corner-side end, jigsaw three notches 2-1/2″ deep into its front edge: 2″ wide centered at 3-1/2″ and 8-1/2″, and 2-1/4″ wide at 14″. Then cut a closed 3/8″ blade slot centered at 19-1/2″, from 1″ to 4-1/2″ back from the front edge. Try each tool in its spot, then glue and screw the deck to the bottom of the plate with 2″ screws, add a brace at each end, and screw a 24″ holder cleat across the top of the plate's back.</p></li>
+   <li><h3>Build the compressor shelf</h3><p>Cut a 21″ × 12″ plate, a 21″ × 19″ deck, two sides 19″ long that taper from 8″ to 2″, and a 19-1/2″ × 1-1/2″ lip. Screw the deck to the bottom of the plate with 2″ screws from behind, glue and screw the sides to both, then fit the lip across the front between them. Screw a 21″ holder cleat across the top of the plate's back. Stick four rubber pads where the compressor's feet will sit.</p></li>
+   <li><h3>Make the reel backers and the cord arm</h3><p>Cut backers at 16″ × 20″ and 14″ × 16″ and screw a holder cleat across the top of each. Hold each reel's bracket near the top of its backer, drill through for 5/16″ carriage bolts, counterbore the heads flush on the back, and bolt it on. For the cord arm, glue two 12″ × 4″ layers together and glue a 1-1/2″ × 1-1/2″ × 2″ block on top at the end. Fasten the arm to a 6″ × 10″ plate, 2″ below its top, with glue and 2″ screws from behind, then add an 8″ × 5″ brace under it and a 6″ holder cleat.</p></li>
+   <li><h3>Hang the holders</h3><p>Back wall: the tool shelf on the 24″ row, 16″ from the corner. Front wall: the cord reel backer on the 36″ row, 24″ from the door end; the compressor shelf on the half sheet's 18″ row at 48-1/2″; the air reel backer on the 24″ row at 51″; and the cord arm on the 30″ row at 73″. Lock the compressor shelf with two 1-1/4″ screws through the plate into the half sheet's 12″ row, and each reel backer the same way into the cleat below it. Set the compressor on its pads, run the air reel's leader hose to it, and plug both into the outlet.</p></li>
   </ol>
  </div>
 </section>
 
-<section class="band meas" id="sheets">
+<section class="band" id="sheets">
  <div class="wrap">
   <h2>Four sheets cover all three walls and the ramp rack</h2>
   <p>The offcut from the toolbox-wall panel's sheet makes all the cabinet-wall cleats, and sheet 2's offcut makes both ramp boards. That leaves one full sheet for all the long cleats.</p>
@@ -356,7 +582,7 @@ svg text.st{font:600 15px Barlow,system-ui,sans-serif}
  </div>
 </section>
 
-<section class="band" id="cuts">
+<section class="band meas" id="cuts">
  <div class="wrap">
   <h2>Cut list</h2>
   <div class="scroll"><table class="stack"><thead><tr><th>Part</th><th>Qty</th><th>Size</th><th>From</th></tr></thead><tbody>
@@ -375,15 +601,39 @@ svg text.st{font:600 15px Barlow,system-ui,sans-serif}
    <tr><td><b>Panel</b></td><td class="n">1</td><td>48″ × 95-3/4″, notch 10″ × 9-1/2″</td><td>Sheet 3</td></tr>
    <tr><td><b>Full-row cleats</b></td><td class="n">6</td><td>95-3/4″</td><td>Long cleats</td></tr>
    <tr><td><b>Split-row cleats</b></td><td class="n">2 + 2</td><td>66-1/8″ and 19-5/8″</td><td>Long cleats; toolbox-cleat offcuts</td></tr>
+   <tr><td><b>Half-sheet panel</b></td><td class="n">1</td><td>48″ × 48″</td><td>4×4 half sheet</td></tr>
+   <tr><td><b>Half-sheet cleats</b></td><td class="n">8</td><td>48″, from four 5-1/2″ × 48″ strips</td><td>Sheet 5</td></tr>
    <tr><td colspan="4" class="phase" style="padding-top:18px">Ramp rack</td></tr>
    <tr><td><b>Ramp boards</b></td><td class="n">2</td><td>13″ × 40″</td><td>Sheet 2 offcut</td></tr>
    <tr><td><b>Ledge blocks</b></td><td class="n">2</td><td>About 8″ × 5-1/2″, fit to your ramp</td><td>2×6, laid flat</td></tr>
    <tr><td><b>Turn buttons</b></td><td class="n">2</td><td>1-1/2″ × 4″</td><td>¾″ plywood scrap</td></tr>
+   <tr><td colspan="4" class="phase" style="padding-top:18px">Track rails</td></tr>
+   <tr><td><b>Hanger plate</b></td><td class="n">1</td><td>8″ × 10″</td><td>¾″ plywood offcut</td></tr>
+   <tr><td><b>Keeper plate</b></td><td class="n">1</td><td>9-1/4″ × 10″</td><td>¾″ plywood offcut</td></tr>
+   <tr><td><b>Holder cleats</b></td><td class="n">2</td><td>8″ and 9-1/4″</td><td>Cleat offcuts</td></tr>
+   <tr><td><b>Keeper fingers</b></td><td class="n">2</td><td>3/4″ × 2″ × 4″</td><td>¾″ plywood scrap</td></tr>
+   <tr><td><b>Dowel</b></td><td class="n">1</td><td>3/8″ × 3-3/4″</td><td>Hardwood dowel</td></tr>
+   <tr><td colspan="4" class="phase" style="padding-top:18px">Tool holders</td></tr>
+   <tr><td><b>Tool shelf plate and deck</b></td><td class="n">2</td><td>24″ × 10″ and 24″ × 9-1/2″, three notches and a blade slot</td><td>Sheet 5</td></tr>
+   <tr><td><b>Tool shelf braces</b></td><td class="n">2</td><td>9-1/2″ × 6″, cut corner to corner</td><td>Sheet 5</td></tr>
+   <tr><td><b>Compressor plate and deck</b></td><td class="n">2</td><td>21″ × 12″ and 21″ × 19″</td><td>Sheet 5</td></tr>
+   <tr><td><b>Compressor sides and lip</b></td><td class="n">2 + 1</td><td>19″ long, 8″ tapering to 2″; lip 19-1/2″ × 1-1/2″</td><td>Sheet 5</td></tr>
+   <tr><td><b>Reel backers</b></td><td class="n">2</td><td>16″ × 20″ and 14″ × 16″</td><td>Sheet 5</td></tr>
+   <tr><td><b>Cord arm</b></td><td class="n">1</td><td>Two 12″ × 4″ layers, a 1-1/2″ × 1-1/2″ × 2″ tip, an 8″ × 5″ brace, a 6″ × 10″ plate</td><td>Sheet 5</td></tr>
+   <tr><td><b>Holder cleats</b></td><td class="n">5</td><td>24″, 21″, 16″, 14″ and 6″</td><td>Cleat offcuts</td></tr>
+   <tr><td colspan="4" class="phase" style="padding-top:18px">Sawhorse holders, both (<a href="#saw-s">Part 6</a> has the drawings)</td></tr>
+   <tr><td><b>Boot backers</b></td><td class="n">2</td><td>7-1/4″ × 6-3/4″</td><td>2′ × 4′ panel</td></tr>
+   <tr><td><b>Floors</b></td><td class="n">2</td><td>7-1/4″ × 7″</td><td>2′ × 4′ panel</td></tr>
+   <tr><td><b>Lips and dividers</b></td><td class="n">2 + 2</td><td>7-1/4″ × 1-1/2″; 6-1/4″ × 3″</td><td>2′ × 4′ panel</td></tr>
+   <tr><td><b>Boot sides</b></td><td class="n">4</td><td>7-3/4″ long, 4″ tapering to 2-1/4″; two from each 7-3/4″ × 6-1/4″ blank</td><td>2′ × 4′ panel</td></tr>
+   <tr><td><b>Keeper backers</b></td><td class="n">2</td><td>7-1/4″ × 6″</td><td>2′ × 4′ panel</td></tr>
+   <tr><td><b>Keeper arms and bars</b></td><td class="n">2 + 4 + 2</td><td>Center 7-3/4″, outer 8-1/2″, bar 8-3/4″, all 2″ tall</td><td>2′ × 4′ panel</td></tr>
+   <tr><td><b>Holder cleats</b></td><td class="n">4</td><td>7-1/4″, from one 5-1/2″ × 15″ strip</td><td>2′ × 4′ panel</td></tr>
   </tbody></table></div>
  </div>
 </section>
 
-<section class="band meas" id="buy">
+<section class="band" id="buy">
  <div class="wrap">
   <h2>Shopping list for the whole project</h2>
   <p>Totals for everything, with each part's share beside them. Tick items off as you buy them; this browser remembers the ticks.</p>
@@ -391,12 +641,21 @@ svg text.st{font:600 15px Barlow,system-ui,sans-serif}
    <tr><td><label><input type="checkbox" id="b1"><span>¾″ plywood, 4×8<small>Birch for sheets 1 and 4, which also make cleats; sanded pine is fine for 2 and 3. Sheet 4 is all long cleats, shared by both walls.</small></span></label></td><td class="n">4</td><td>Sheets 1, 2 and half of 4</td><td>Sheet 3 and half of 4</td><td>Sheet 2 offcut</td></tr>
    <tr><td><label><input type="checkbox" id="b3"><span>2×4 × 8′, straight and dry<small>Two ripped for furring; two as temporary ledgers, reused on both walls</small></span></label></td><td class="n">4</td><td>4</td><td>Reused</td><td>—</td></tr>
    <tr><td><label><input type="checkbox" id="b4"><span>2×6, about 2′<small>An offcut is fine</small></span></label></td><td class="n">1</td><td>—</td><td>—</td><td>1</td></tr>
-   <tr><td><label><input type="checkbox" id="b5"><span>3″ construction screws, #9 or #10 star drive<small>Panels and ramp boards to studs, ledge blocks, ledgers</small></span></label></td><td class="n">~140</td><td>75</td><td>45</td><td>20</td></tr>
+   <tr><td><label><input type="checkbox" id="b5"><span>3″ construction screws, #9 or #10 star drive<small>Panels to studs, ledge blocks, ledgers</small></span></label></td><td class="n">~145</td><td>75</td><td>65</td><td>6</td></tr>
+   <tr><td><label><input type="checkbox" id="b14"><span>¼-20 snap toggles, for ½″ drywall<small>Ramp boards to the wall. Add eight ¼-20 × 2″ bolts if the pack has none, and eight washers</small></span></label></td><td class="n">8</td><td>—</td><td>—</td><td>8</td></tr>
+   <tr><td><label><input type="checkbox" id="b15"><span>3/8″ hardwood dowel, 36″<small>Peg for the track-rail hanger; you'll use 3-3/4″</small></span></label></td><td class="n">1</td><td>—</td><td>1</td><td>—</td></tr>
+   <tr><td><label><input type="checkbox" id="b16"><span>¾″ plywood, 4×8, one more for the tool holders<small>Sheet 5: the tool shelf, compressor shelf, reel backers, cord arm and the half sheet's cleats, with about 9 sq ft left</small></span></label></td><td class="n">1</td><td>Tool shelf</td><td>The rest</td><td>—</td></tr>
+   <tr><td><label><input type="checkbox" id="b20"><span>¾″ plywood, 4×4 half sheet<small>The half-sheet panel under the front panel's beam end</small></span></label></td><td class="n">1</td><td>—</td><td>1</td><td>—</td></tr>
+   <tr><td><label><input type="checkbox" id="b22"><span>¾″ plywood, 2′ × 4′ project panel<small>The two sawhorse holders, about 4 sq ft</small></span></label></td><td class="n">1</td><td>1</td><td>—</td><td>—</td></tr>
+   <tr><td><label><input type="checkbox" id="b17"><span>5/16″ × 1-1/2″ carriage bolts, washers and nuts<small>Reel brackets to their backers; match your reels' holes</small></span></label></td><td class="n">8</td><td>—</td><td>8</td><td>—</td></tr>
+   <tr><td><label><input type="checkbox" id="b18"><span>Rubber anti-vibration pads<small>Under the compressor's feet</small></span></label></td><td class="n">4</td><td>—</td><td>4</td><td>—</td></tr>
+   <tr><td><label><input type="checkbox" id="b19"><span>#8 × 2″ wood screws<small>Holder plates to decks, arms and braces, and the sawhorse holders' joints (58)</small></span></label></td><td class="n">~100</td><td>70</td><td>28</td><td>—</td></tr>
    <tr><td><label><input type="checkbox" id="b6"><span>4″ construction screws<small>Furring into the framing</small></span></label></td><td class="n">~12</td><td>12</td><td>—</td><td>—</td></tr>
-   <tr><td><label><input type="checkbox" id="b7"><span>#8 × 1-1/4″ wood screws<small>Cleats to panels; about two 1 lb boxes</small></span></label></td><td class="n">~250</td><td>140</td><td>110</td><td>—</td></tr>
-   <tr><td><label><input type="checkbox" id="b8"><span>#10 × 2″ screws with washers<small>Turn buttons</small></span></label></td><td class="n">2</td><td>—</td><td>—</td><td>2</td></tr>
+   <tr><td><label><input type="checkbox" id="b7"><span>#8 × 1-1/4″ wood screws<small>Holder cleats, lock screws, and the hidden screws behind the station; 18 for the sawhorse holders</small></span></label></td><td class="n">~70</td><td>28</td><td>40</td><td>—</td></tr>
+   <tr><td><label><input type="checkbox" id="b21"><span>1-1/4″ 18-gauge brads<small>Cleats to panels, with glue; about 350 used</small></span></label></td><td class="n">1 box</td><td>Shared</td><td>Shared</td><td>—</td></tr>
+   <tr><td><label><input type="checkbox" id="b8"><span>#10 × 1-1/4″ screws with washers<small>Turn buttons; short enough to stop inside the board</small></span></label></td><td class="n">2</td><td>—</td><td>—</td><td>2</td></tr>
    <tr><td><label><input type="checkbox" id="b9"><span>Construction adhesive<small>Furring and blocks</small></span></label></td><td class="n">1 tube</td><td>1</td><td>—</td><td>—</td></tr>
-   <tr><td><label><input type="checkbox" id="b10"><span>Wood glue, 16 oz<small>Cleats and ledge blocks</small></span></label></td><td class="n">1</td><td>Shared</td><td>Shared</td><td>Shared</td></tr>
+   <tr><td><label><input type="checkbox" id="b10"><span>Titebond III wood glue, 32 oz<small>Cleats and ledge blocks; rated down to 47°F for a cold garage</small></span></label></td><td class="n">1</td><td>Shared</td><td>Shared</td><td>Shared</td></tr>
    <tr><td><label><input type="checkbox" id="b11"><span>Composite shims<small>Leveling the furring</small></span></label></td><td class="n">1 pack</td><td>1</td><td>—</td><td>—</td></tr>
    <tr><td><label><input type="checkbox" id="b12"><span>180-grit sandpaper, painter's tape<small>Easing edges, marking studs</small></span></label></td><td class="n">—</td><td>Shared</td><td>Shared</td><td>—</td></tr>
    <tr><td><label><input type="checkbox" id="b13"><span>Finish (optional)<small>Water-based poly or shellac, about a quart</small></span></label></td><td class="n">1 qt</td><td>Shared</td><td>Shared</td><td>Shared</td></tr>
@@ -406,7 +665,9 @@ svg text.st{font:600 15px Barlow,system-ui,sans-serif}
    <li>Table saw, for the rips and bevel rips</li>
    <li>Track saw or circular saw, to break down sheets</li>
    <li>Jigsaw and a 3/8″ bit, for the notch</li>
-   <li>Drill and impact driver, with a countersink</li>
+   <li>Drill and impact driver, with a countersink and 1/2″ and 5/16″ bits</li>
+   <li>18-gauge brad nailer, for the cleats</li>
+   <li>3/8″ step bit or a sharp twist bit, and a deburring tool, for the rail holes</li>
    <li>4′ level, or a laser level</li>
    <li>Stud finder with AC detection</li>
    <li>Tape, speed square, pencil, story stick</li>
@@ -429,6 +690,26 @@ svg text.st{font:600 15px Barlow,system-ui,sans-serif}
 {
 const $ = id => document.getElementById(id);
 const T = 0.75, FF = 3.037, BF = 2.287, PITCH = 6, ROWS = 8, H = 48, GAP = 0.25, CLR = 0.5;
+
+// tool holders: the back wall's power-tool shelf (a0 = inches from the corner) and the
+// front wall's power-and-air station (s0 = inches from the door-end corner)
+const TH = {
+  shelf: {a0: 16, w: 24, row: 4, ph: 10, dep: 9.5, tools: [['drill', 3.5], ['impact', 8.5], ['multi', 14], ['jig', 19.5]]},
+  cordReel: {s0: 24, w: 14, row: 6, ph: 16, rw: 14, rh: 15, rd: 9},
+  airReel: {s0: 51, w: 16, row: 4, ph: 20, rw: 16, rh: 18, rd: 10},
+  // the compressor hangs on the lower half-sheet panel: row -5 = 30" below the main panel's bottom edge
+  comp: {s0: 48.5, w: 21, row: -5, ph: 12, dep: 19, cl: 17.375, cw: 16.875, ch: 13.625},
+  cords: {s0: 73, w: 6, row: 5, ph: 10, arm: 12, R: 6.5},
+  low: {w: 48, h: 48}
+};
+const thTop = (PB, row) => PB + PITCH * row + BF + FF;
+// bare tools as boxes: [u0, u1 from the shelf's front edge, width, z0, z1 from the shelf top, colour]
+const THPARTS = {
+  drill: [[-6.2, -0.4, 2.2, 0, 2.6, 'red'], [-7.4, -6.2, 1.4, 0.6, 2, 'blk'], [-2.2, -0.4, 1.6, -4.75, 0, 'blk'], [-3.8, 0.2, 2.8, -5.95, -4.75, 'blk']],
+  impact: [[-5, -0.4, 2.1, 0, 2.7, 'red'], [-6, -5, 0.9, 1, 1.9, 'stl'], [-2.2, -0.4, 1.6, -4.75, 0, 'blk'], [-3.8, 0.2, 2.8, -5.95, -4.75, 'blk']],
+  multi: [[-3, -0.2, 3.2, 0, 3.2, 'red'], [-2.3, -0.2, 2.2, -9, 0, 'blk']],
+  jig: [[-6.8, -0.3, 3.2, 0, 0.4, 'stl'], [-7, -1, 2.8, 0.4, 5.5, 'red'], [-2.6, -1.4, 1.4, 5.5, 7.1, 'blk'], [-8.6, -1.4, 1.5, 7.1, 8.6, 'blk'], [-1.25, -1, 0.06, -2.75, 0.4, 'stl']]
+};
 const fr = v => {
   const neg = v < 0; v = Math.abs(v);
   const n = Math.round(v * 16); const w = Math.floor(n / 16); let r = n % 16, d = 16;
@@ -542,6 +823,15 @@ function drawElev() {
   o += L(ul, 0, ur, 0, 'ceil') + Tx(ul + 0.5, -1.2, 'ceiling', 'start', 'sm');
   // corner
   o += L(LA, -6, LA, vb, 'dash') + Tx(LA, -6.6, 'corner', 'middle', 'sm');
+  // power-tool shelf
+  {
+    const ts = TH.shelf, vv = h => GAP + H - h, tzt = PITCH * ts.row + BF + FF, tzs = tzt - ts.ph, top = tzs + T;
+    const u0 = LA - ts.a0 - ts.w, u1 = LA - ts.a0;
+    o += R(u0, u1, vv(tzt), vv(tzs), 'ho');
+    ts.tools.forEach(([kind, c]) => THPARTS[kind].forEach(([a, b, w, z0, z1, m]) => { const uc = LA - ts.a0 - c; o += R(uc - w / 2, uc + w / 2, vv(top + z1), vv(top + z0), m === 'red' ? 'tool' : 'toolk'); }));
+    o += R(u0, u1, vv(top), vv(tzs), 'pa');
+    o += Tx((u0 + u1) / 2, vv(tzs) + 11.5, 'power-tool shelf', 'middle', 'sm halo');
+  }
   // outlet
   const ou0 = LA - P.O - 2.75, ou1 = LA - P.O;
   o += R(ou0, ou1, 50, 54.5, 'plate') + Tx((ou0 + ou1) / 2, 58, 'outlet', 'middle', 'sm');
@@ -574,6 +864,7 @@ function drawElev() {
 /* ---------- Parts 2 and 3: front wall and ramps ---------- */
 const CT = {s0: 20.25, s1: 29.25, v0: 39.25, v1: 47.5};
 const RL = 36, RH = 10, BEAMW = 13.5, RACKW = 77, RACKD = 24, RACKH = 96, CABW = 24;
+const PIPE = 3.5; // pipe in the wall under the beam: its center, this far from the rack
 const BACK = {D: 2, W: 19, O: 72.5, C: 49, LA: 72};
 const OUT = {s0: 12.4, s1: 15.15};
 const P = {S: 96, G: 13.5, R: 11, CH: 100, BB: 87.5};
@@ -599,6 +890,15 @@ function dv() {
   const hang = lay === 'side' ? [[0.25, bases[0]], [0.75, bases[0]]] : [[0.5, bases[0]], [0.5, bases[1]]];
   const sb0 = P.S + Math.max(0.25, (P.G - BW) / 2);
   return {g, PL, PB, PT, n0, n1, nh, split, cF: n0, cBk: PL - n1, lay, BW, LW, bases, hang: hang.map(([f, L]) => [sb0 + f * BW, L]), bk0, bk1, BH: bk1 - bk0, fitsH, sb0, beamGap: P.S - PL - g, SB: P.S + P.G + RACKW + CABW + BACK.C - BACK.D};
+}
+
+// track-rail hanger: two 55" rails nested on one dowel at the panel's beam end
+const RAIL = {L: 55, W: 7.25, t: 0.55, hw: 8, kw: 9.25, ph: 10, rowH: 6, rowK: 1, inset: 1};
+function railGeo(d) {
+  const rc = d.g + d.PL - RAIL.inset - RAIL.hw / 2;
+  const hz = d.PB + PITCH * RAIL.rowH + BF + FF, kz = d.PB + PITCH * RAIL.rowK + BF + FF;
+  const dz = hz - 2, rt = dz + 1;
+  return {rc, hz, kz, dz, rt, rbot: rt - RAIL.L};
 }
 
 /* ---- svg helpers ---- */
@@ -681,11 +981,133 @@ function drawElevB() {
     o += f.R(c - 2, c + 2, v(L + 1.9), v(L + 0.4), 'ho');
   });
   o += f.Tx(d.sb0 + d.BW / 2, v(d.bk1) - 1.4, 'ramps', 'middle');
+  const px = S + G - PIPE;
+  o += f.R(px - 0.75, px + 0.75, bb, CH, 'pipe') + f.Tx(px, CH + 4.5, 'pipe', 'middle', 'sm');
+  // lower half-sheet panel at the beam end
+  { const L1 = d.g + d.PL, L0 = L1 - TH.low.w;
+    o += f.R(L0, L1, v(d.PB - 0.125), v(d.PB - TH.low.h - 0.125), 'pa');
+    for (let r = 1; r <= ROWS; r++) o += f.R(L0, L1, v(d.PB - PITCH * r + FF), v(d.PB - PITCH * r), 'cl');
+    o += f.Tx(L0 + 30, v(d.PB - 44) + 1, 'half sheet, 48″ × 48″', 'middle', 'sm halo'); }
+  // track rails
+  const rg = railGeo(d);
+  o += f.R(rg.rc - RAIL.hw / 2, rg.rc + RAIL.hw / 2, v(rg.hz), v(rg.hz - RAIL.ph), 'ho');
+  o += f.R(rg.rc - RAIL.kw / 2, rg.rc + RAIL.kw / 2, v(rg.kz), v(rg.kz - RAIL.ph), 'ho');
+  o += f.R(rg.rc - RAIL.W / 2, rg.rc + RAIL.W / 2, v(rg.rt), v(rg.rbot), 'rail');
+  o += f.R(rg.rc - 0.25, rg.rc + 0.25, v(rg.dz + 0.25), v(rg.dz - 0.25), 'fu');
+  [-1, 1].forEach(sg => { const x = rg.rc + sg * (RAIL.kw / 2 - 0.375); o += f.R(x - 0.375, x + 0.375, v(rg.kz - 3), v(rg.kz - 7), 'ho'); });
+  o += f.Tx(rg.rc, v(rg.rbot) + 3.4, 'track rails', 'middle', 'sm halo');
+  // power-and-air station and cord arm
+  [[TH.cordReel, 'cord reel'], [TH.airReel, 'air hose reel']].forEach(([r, name]) => {
+    const zt = thTop(d.PB, r.row), c = r.s0 + r.w / 2;
+    o += f.R(r.s0, r.s0 + r.w, v(zt), v(zt - r.ph), 'ho') + f.R(c - r.rw / 2, c + r.rw / 2, v(zt - 1), v(zt - 1 - r.rh), 'reel');
+    o += f.Tx(c, v(zt - 1 - r.rh / 2) + 1, name, 'middle', 'sm halo');
+  });
+  const cp = TH.comp, czt = thTop(d.PB, cp.row), cz0 = czt - cp.ph, cdk = cz0 + T, cc = cp.s0 + cp.w / 2;
+  o += f.R(cp.s0, cp.s0 + cp.w, v(czt), v(cz0), 'ho');
+  o += f.R(cc - cp.cl / 2, cc + cp.cl / 2, v(cdk + 0.4 + cp.ch), v(cdk + 0.4), 'comp');
+  o += f.R(cp.s0, cp.s0 + cp.w, v(cdk), v(cz0), 'pa') + f.R(cp.s0 + T, cp.s0 + cp.w - T, v(cdk + 1.5), v(cdk), 'pa');
+  o += f.Tx(cc, v(cdk + cp.ch / 2) + 1, 'compressor', 'middle', 'sm halo');
+  const cd = TH.cords, kzt = thTop(d.PB, cd.row), kc = cd.s0 + cd.w / 2;
+  o += f.R(cd.s0, cd.s0 + cd.w, v(kzt), v(kzt - cd.ph), 'ho');
+  o += '<circle cx="' + f.X(kc) + '" cy="' + f.Y(v(kzt - 2 - cd.R)) + '" r="' + (cd.R * f.k).toFixed(1) + '" class="coil"/>';
+  o += f.R(kc - 0.75, kc + 0.75, v(kzt - 2), v(kzt - 6), 'pa');
+  o += f.Tx(kc, v(kzt - 2 - 2 * cd.R) + 3.4, 'cords', 'middle', 'sm');
   // dims
   o += f.dimH(d.g, d.g + d.PL, -5, fr(d.PL) + ' panel (span ' + fr(S) + ')');
   o += f.dimV(-3, GAP, GAP + H, '48″', 'l');
   d.bases.forEach((L, i) => { o += f.L(d.sb0 + d.BW + 0.5, v(L), d.sb0 + d.BW + 3.5, v(L), 'ext') + f.Tx(d.sb0 + d.BW + 3.8, v(L) + 1.2, fr(L) + ' up', 'end', 'sm'); });
   o += f.Tx(S + G + 2, bb + 4, 'beam bottom ' + fr(P.BB) + ' up', 'end', 'sm');
+  svg.innerHTML = o;
+}
+
+function drawRails() {
+  const svg = $('rails'); if (!svg) return;
+  const d = dv(), rg = railGeo(d), CH = P.CH;
+  const top = CH + 1.5, bot = d.PB - 4;
+  const f = mk(svg, -4, 20, 0, top - bot, 260, false, 330);
+  const Y = h => top - h;
+  const poly = (pts, c) => '<polygon points="' + pts.map(p => f.X(p[0]) + ',' + f.Y(Y(p[1]))).join(' ') + '" class="' + c + '"/>';
+  let o = hatchDef('hrl');
+  o += f.R(-4, 0, Y(top), Y(bot), 'wl', 'fill:url(#hrl)');
+  o += f.L(-4, Y(CH), 20, Y(CH), 'ceil') + f.Tx(19.6, Y(CH) - 0.7, 'ceiling', 'end', 'sm');
+  o += f.R(0, T, Y(d.PT), Y(d.PB), 'pa');
+  for (let r = 0; r < ROWS; r++) { const zb = d.PB + PITCH * r; o += poly([[T, zb], [2 * T, zb], [2 * T, zb + FF], [T, zb + BF]], 'cl'); }
+  [[RAIL.rowH, rg.hz], [RAIL.rowK, rg.kz]].forEach(([row, zt]) => {
+    const zb = d.PB + PITCH * row + BF;
+    o += poly([[T, zb], [2 * T, zb + T], [2 * T, zb + FF], [T, zb + FF]], 'ho');
+    o += f.R(2 * T, 3 * T, Y(zt), Y(zt - RAIL.ph), 'ho');
+  });
+  o += f.R(3 * T, 3 * T + 2, Y(rg.kz - 3), Y(rg.kz - 7), 'bk');
+  const x0 = 3 * T, x1 = x0 + RAIL.t + 0.05;
+  o += f.R(x0, x0 + RAIL.t, Y(rg.rt), Y(bot), 'rail') + f.R(x1, x1 + RAIL.t, Y(rg.rt), Y(bot), 'rail');
+  const tn = Math.tan(Math.PI / 18), rr = 0.1875, xa = 2 * T - 0.5, xb = 3 * T + 2.5;
+  const za = rg.dz + (xa - 3 * T) * tn, zc = rg.dz + (xb - 3 * T) * tn;
+  o += poly([[xa, za - rr], [xb, zc - rr], [xb, zc + rr], [xa, za + rr]], 'fu');
+  const lx = 3 * T + 3.1, lab = (h, t) => f.Tx(lx, Y(h) + 4 / f.k, t, 'start', 'sm');
+  o += lab(rg.dz + 2.2, '3/8″ dowel, tilted up 10°');
+  o += lab(rg.hz - 6, 'hanger on the 36″ row');
+  o += lab((rg.hz + rg.kz) / 2 - 2, 'two rails, back to back');
+  o += lab(rg.kz - 5, 'keeper on the 6″ row;') + f.Tx(lx, Y(rg.kz - 5) + 19 / f.k, 'fingers either side', 'start', 'sm');
+  o += lab(d.PB - 1.3, 'rails run on to about ' + fr(Math.round(rg.rbot)) + ' up');
+  svg.innerHTML = o;
+}
+
+function drawHolders() {
+  const svg = $('holders'); if (!svg) return;
+  const keys = (svg.dataset.panels || 'shelf,comp,reel,cords').split(',');
+  const PN = {
+    shelf: {name: 'Power-tool shelf', sub: 'back wall, 24″ row', w: 13, zt: 49.5},
+    comp: {name: 'Compressor shelf', sub: 'half sheet, 18″ row', w: 23, zt: 1.5},
+    reel: {name: 'Hose or cord reel', sub: 'front wall, 24″ or 36″ row', w: 13.5, zt: 49.5},
+    cords: {name: 'Extension cords', sub: 'front wall, 30″ row', w: 16, zt: 49.5}
+  };
+  const wallW = 2.5, gap = 3.5, WH = 51.5, capH = 6.5;
+  let tot = gap / 2;
+  const pl = keys.map(k => { const p = Object.assign({k}, PN[k]); p.x0 = tot + wallW; tot += wallW + p.w + gap; return p; });
+  const cw = Math.min(+(svg.dataset.maxw || 820), Math.max(svg.parentElement.clientWidth - 16, +(svg.dataset.minw || 640)));
+  const k = cw / tot;
+  const X = x => +(x * k).toFixed(1);
+  let o = '<defs><pattern id="hhd" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="7" class="hl"/></pattern></defs>';
+  pl.forEach(p => {
+    const x0 = p.x0, F = 3 * T, Y = z => +((p.zt - z) * k).toFixed(1);
+    const r = (a, b, z0, z1, c) => '<rect x="' + X(x0 + Math.min(a, b)) + '" y="' + Y(Math.max(z0, z1)) + '" width="' + (Math.abs(b - a) * k).toFixed(1) + '" height="' + (Math.abs(z1 - z0) * k).toFixed(1) + '" class="' + c + '"/>';
+    const pg = (pts, c) => '<polygon points="' + pts.map(([x, z]) => X(x0 + x) + ',' + Y(z)).join(' ') + '" class="' + c + '"/>';
+    const tx = (x, z, t, a, c) => '<text x="' + X(x0 + x) + '" y="' + Y(z) + '" text-anchor="' + (a || 'middle') + '" class="' + (c || '') + '">' + t + '</text>';
+    const ln = (xa, za, xb, zb, c) => '<line x1="' + X(x0 + xa) + '" y1="' + Y(za) + '" x2="' + X(x0 + xb) + '" y2="' + Y(zb) + '" class="' + c + '"/>';
+    const cleat = zb => pg([[T, zb], [2 * T, zb], [2 * T, zb + FF], [T, zb + BF]], 'cl');
+    const hold = (row, ph) => { const zb = PITCH * row + BF, zt = zb + FF; o += pg([[T, zb], [2 * T, zb + T], [2 * T, zt], [T, zt]], 'ho') + r(2 * T, F, zt - ph, zt, 'ho'); return zt; };
+    o += '<rect x="' + X(x0 - wallW) + '" y="0" width="' + (wallW * k).toFixed(1) + '" height="' + (WH * k).toFixed(1) + '" class="wl" style="fill:url(#hhd)"/>';
+    if (p.zt >= H + GAP) o += ln(-wallW, H + GAP, p.w, H + GAP, 'ceil');
+    o += r(0, T, Math.max(0, p.zt - WH), Math.min(H, p.zt), 'pa');
+    for (let i = 0; i < ROWS; i++) { const zb = PITCH * i; if (zb < p.zt) o += cleat(zb); }
+    if (p.k === 'shelf') {
+      const s = TH.shelf, zt = hold(s.row, s.ph), zs = zt - s.ph, top = zs + T;
+      o += pg([[F, top], [F + s.dep - 1, top], [F, top + 6]], 'ho');
+      THPARTS.drill.forEach(([u0, u1, w, z0, z1, m]) => { o += r(F + s.dep + u0, F + s.dep + u1, top + z0, top + z1, m === 'red' ? 'tool' : 'toolk'); });
+      o += r(F, F + s.dep - 2.5, zs, top, 'pa');
+    } else if (p.k === 'comp') {
+      const c = TH.comp;
+      o += r(0, T, -TH.low.h - 0.125, -0.125, 'pa');
+      for (let i = 1; i <= ROWS; i++) o += cleat(-PITCH * i);
+      const zt = hold(c.row, c.ph), z0 = zt - c.ph, top = z0 + T;
+      o += pg([[F, top], [F + c.dep, top], [F + c.dep, top + 2], [F, top + 8]], 'ho');
+      o += r(F + 0.6, F + 0.6 + c.cw, top + 0.4, top + 0.4 + c.ch, 'comp') + tx(F + 0.6 + c.cw / 2, top + c.ch / 2, 'compressor', 'middle', 'sm');
+      o += r(F, F + c.dep, z0, top, 'pa') + r(F + c.dep - T, F + c.dep, top, top + 1.5, 'pa');
+      o += ln(2 * T - 0.5, PITCH * (c.row - 1) + 1.6, F + 0.3, PITCH * (c.row - 1) + 1.6, 'dm');
+      o += tx(F + 1, -0.9, 'main panel', 'start', 'sm') + tx(F + 1, -TH.low.h + 2, 'half-sheet panel', 'start', 'sm');
+    } else if (p.k === 'reel') {
+      const c = TH.airReel, zt = hold(c.row, c.ph);
+      o += r(F + 0.3, F + 0.3 + c.rd, zt - 1 - c.rh, zt - 1, 'reel') + tx(F + 0.3 + c.rd / 2, zt - 1 - c.rh / 2, 'reel', 'middle', 'sm');
+      [zt - 3, zt - 8].forEach(z => { o += ln(2 * T + 0.1, z, F + 0.8, z, 'dm'); });
+    } else if (p.k === 'cords') {
+      const c = TH.cords, zt = hold(c.row, c.ph);
+      o += pg([[F, zt - 6], [F + 7, zt - 6], [F, zt - 11]], 'ho');
+      [3, 6.5, 10].forEach(y => { o += r(F + y - 0.6, F + y + 0.6, zt - 2 - 2 * c.R, zt - 2, 'coilS'); });
+      o += r(F, F + c.arm, zt - 6, zt - 2, 'pa') + r(F + c.arm - 1.5, F + c.arm, zt - 2, zt, 'pa');
+    }
+    o += tx(p.w / 2 - wallW / 2, p.zt - WH - 2.4, p.name) + tx(p.w / 2 - wallW / 2, p.zt - WH - 4.9, p.sub, 'middle', 'sm');
+  });
+  svg.setAttribute('viewBox', '0 0 ' + Math.round(tot * k) + ' ' + Math.round((WH + capH) * k));
   svg.innerHTML = o;
 }
 
@@ -698,13 +1120,17 @@ function drawRamp() {
   o += f.R(-5, 0, Y(top), Y(bot), 'wl', 'fill:url(#hpr)');
   if (bot <= 0) o += f.L(-5, Y(0), 26, Y(0), 'ceil') + f.Tx(25.5, Y(0) - 0.7, 'floor', 'end', 'sm');
   o += f.R(0, T, Y(top), Y(Math.max(bot, d.bk0)), 'pa');
-  if (d.bases.length > 1) o += f.L(0, Y(d.bases[0] + 3), T, Y(d.bases[0] + 3), 'dm') + f.Tx(-0.6, Y(d.bases[0] + 3) + 1.2, 'board joint', 'end', 'sm');
+  if (d.bases.length > 1) o += f.L(0, Y(d.bases[0] + 3), T, Y(d.bases[0] + 3), 'dm') + f.Tx(-0.6, Y(d.bases[0] + 3) + 1.2, 'joint', 'end', 'sm');
   const pts = [[T + 0.2, L + 0.25], [T + 10.2, L + 0.25], [T + 0.4, L - RL]];
   o += '<polygon points="' + pts.map(p => f.X(p[0]) + ',' + f.Y(Y(p[1]))).join(' ') + '" class="red"/>';
   o += f.R(T + 0.2, T + 10.2, Y(L + 0.3), Y(L), 'red');
   o += f.R(T, T + 5.5, Y(L), Y(L - 1.5), 'fu');
   o += f.R(T, 2 * T, Y(L + 1.9), Y(L + 0.4), 'ho');
   o += f.L(T + 0.3, Y(L), T + 0.3, Y(L - RL), 'ld');
+  [L - 4, L - 29].forEach(h => {
+    o += f.L(T + 0.15, Y(h), -1.15, Y(h), 'dm') + f.R(T, T + 0.22, Y(h + 0.45), Y(h - 0.45), 'plate') + f.R(-0.9, -0.62, Y(h + 1.15), Y(h - 1.15), 'plate');
+  });
+  o += f.Tx(T + 3, Y(L - 29) + 4 / f.k, 'snap toggle', 'start', 'sm');
   o += f.Tx(2 * T + 0.4, Y(L + 1.15) + 4 / f.k, 'turn button', 'start', 'sm');
   o += f.Tx(T + 10.8, Y(L + 2.6), 'end plate rests', 'start') + f.Tx(T + 10.8, Y(L + 2.6) + 16 / f.k, 'on the ledge', 'start');
   o += f.Tx(T + 6, Y(L - 0.75) + 4.5 / f.k, '2×6 block inside', 'start', 'sm halo');
@@ -713,13 +1139,13 @@ function drawRamp() {
   o += f.Tx(T + 6.4, Y(L - 15), 'open side', 'start', 'sm halo') + f.Tx(T + 6.4, Y(L - 15) + 16 / f.k, 'faces the board', 'start', 'sm halo');
   o += f.L(T + 10.6, Y(L), 25, Y(L), 'ext') + f.Tx(25.5, Y(L) - 5 / f.k, fr(L) + ' up', 'end', 'sm');
   if (d.bases.length > 1) o += f.Tx(T + 1, Y(top) + 2.2, 'Upper ledge: identical, at ' + fr(d.bases[1]) + ' up', 'start', 'sm');
-  o += f.Tx(-0.6, Y(top) + 5, 'board', 'end', 'sm');
+  o += f.Tx(-0.6, Y(top) + 2.2, 'board', 'end', 'sm');
   svg.innerHTML = o;
 }
 
 
 
-const drawAll = () => { A.drawPlan(); A.drawElev(); drawNotch(); drawElevB(); drawRamp(); };
+const drawAll = () => { A.drawPlan(); A.drawElev(); drawNotch(); drawElevB(); drawRamp(); drawRails(); drawHolders(); };
 drawAll();
 const ro = new ResizeObserver(drawAll);
 ['planA', 'elevA', 'notch', 'elevB', 'ramp'].forEach(id => ro.observe($(id).parentElement));
@@ -903,6 +1329,66 @@ function init3D() {
       ramp(c, L);
       box(c - 2, c + 2, T, 2 * T, L + 0.4, L + 1.9, M.hold, {edge: true});
     });
+    // lower half-sheet panel at the beam end
+    { const L1 = d.g + d.PL, L0 = L1 - TH.low.w;
+      box(L0, L1, 0, T, PB - TH.low.h - 0.125, PB - 0.125, M.ply, {edge: true});
+      for (let r = 1; r <= ROWS; r++) ext(CLEAT, L0, L1, T, PB - PITCH * r, [M.cap, M.cleat]);
+      lab('Half-sheet panel · 48″ × 48″', [L0 + 33, 1.6, PB - 40]); }
+    // track rails on their hanger at the panel's beam end
+    const tr = railGeo(d), th0 = tr.rc - RAIL.hw / 2, th1 = tr.rc + RAIL.hw / 2, tk0 = tr.rc - RAIL.kw / 2, tk1 = tr.rc + RAIL.kw / 2;
+    ext(HOLD, th0, th1, T, PB + PITCH * RAIL.rowH + BF, [M.cap, M.hold]);
+    box(th0, th1, 2 * T, 3 * T, tr.hz - RAIL.ph, tr.hz, M.hold, {edge: true});
+    ext(HOLD, tk0, tk1, T, PB + PITCH * RAIL.rowK + BF, [M.cap, M.hold]);
+    box(tk0, tk1, 2 * T, 3 * T, tr.kz - RAIL.ph, tr.kz, M.hold, {edge: true});
+    [tk0, tk1 - 0.75].forEach(x => box(x, x + 0.75, 3 * T, 3 * T + 2, tr.kz - 7, tr.kz - 3, M.hold, {edge: true}));
+    const ttn = Math.tan(Math.PI / 18);
+    bar([tr.rc, 3 * T - 0.5, tr.dz - 0.5 * ttn], [tr.rc, 3 * T + 2.5, tr.dz + 2.5 * ttn], 0.375, 0.375, M.wood);
+    const railM = S_(0xc3c7cb, {roughness: 0.45, metalness: 0.2});
+    [0, 1].forEach(i => { const y0 = 3 * T + i * (RAIL.t + 0.05); box(tr.rc - RAIL.W / 2, tr.rc + RAIL.W / 2, y0, y0 + RAIL.t, tr.rbot, tr.rt, railM, {edge: true}); box(tr.rc + RAIL.W / 2 - 0.4, tr.rc + RAIL.W / 2, y0 + RAIL.t * i, y0 + RAIL.t * i + 0.02, tr.rbot, tr.rt, M.dark, {cast: false}); });
+    box(tr.rc - 1.6, tr.rc - 0.6, 3 * T + 2 * RAIL.t + 0.05, 3 * T + 2 * RAIL.t + 0.4, tr.rbot, tr.rt, railM, {edge: true});
+    // ---- power-tool shelf on the toolbox wall ----
+    {
+      const ts = TH.shelf, a0 = ts.a0, a1 = ts.a0 + ts.w, zt = thTop(PB, ts.row), zs = zt - ts.ph, top = zs + T, F = SB - 3 * T;
+      const bx = (aa, ab, u0, u1, z0, z1, m, op) => box(F - u1, F - u0, aa, ab, z0, z1, m, op);
+      extB(HOLD, a0, a1, SB - T, PB + PITCH * ts.row + BF, [M.cap, M.hold]);
+      bx(a0, a1, -T, 0, zs, zt, M.hold, {edge: true});
+      const nd = 2.5, NT = [[3.5, 2], [8.5, 2], [14, 2.25]];
+      bx(a0, a1, 0, ts.dep - nd, zs, top, M.hold, {edge: true});
+      let p0 = a0;
+      NT.forEach(([c, w]) => { bx(p0, a0 + c - w / 2, ts.dep - nd, ts.dep, zs, top, M.hold, {edge: true}); p0 = a0 + c + w / 2; });
+      bx(p0, a1, ts.dep - nd, ts.dep, zs, top, M.hold, {edge: true});
+      [a0, a1 - T].forEach(a => extB([[0, 0], [ts.dep - 1, 0], [0, 6]], a, a + T, F, top, M.hold));
+      const MT = {red: M.red, blk: M.black, stl: M.steel};
+      ts.tools.forEach(([kind, c]) => THPARTS[kind].forEach(([u0, u1, w, z0, z1, m]) => bx(a0 + c - w / 2, a0 + c + w / 2, ts.dep + u0, ts.dep + u1, top + z0, top + z1, MT[m])));
+      lab('Power-tool shelf', [F - 6, a0 + ts.w / 2, top + 11]);
+    }
+    // ---- power-and-air station and cord arm on the front wall ----
+    {
+      const plate = (s0, w, row, ph) => { const zt = thTop(PB, row); ext(HOLD, s0, s0 + w, T, PB + PITCH * row + BF, [M.cap, M.hold]); box(s0, s0 + w, 2 * T, 3 * T, zt - ph, zt, M.hold, {edge: true}); return zt; };
+      [[TH.cordReel, M.bin], [TH.airReel, M.slate]].forEach(([r, m]) => {
+        const zt = plate(r.s0, r.w, r.row, r.ph), c = r.s0 + r.w / 2;
+        box(c - r.rw / 2, c + r.rw / 2, 3 * T + 0.3, 3 * T + 0.3 + r.rd, zt - 1 - r.rh, zt - 1, m, {edge: true});
+        const hub = new THREE.Mesh(new THREE.CylinderGeometry(r.rh * 0.32, r.rh * 0.32, 0.6, 28), M.dark);
+        hub.rotation.x = Math.PI / 2; hub.position.set(-c, zt - 1 - r.rh / 2, 3 * T + 0.6 + r.rd); hub.castShadow = true; G.add(hub);
+      });
+      const cp = TH.comp, czt = plate(cp.s0, cp.w, cp.row, cp.ph), cz0 = czt - cp.ph, dk = cz0 + T, c0 = cp.s0, c1 = cp.s0 + cp.w, cc = (c0 + c1) / 2;
+      box(c0, c1, 3 * T, 3 * T + cp.dep, cz0, dk, M.hold, {edge: true});
+      [c0, c1 - T].forEach(a => ext([[0, 0], [cp.dep, 0], [cp.dep, 2], [0, 8]], a, a + T, 3 * T, dk, M.hold));
+      box(c0 + T, c1 - T, 3 * T + cp.dep - T, 3 * T + cp.dep, dk, dk + 1.5, M.hold, {edge: true});
+      box(cc - cp.cl / 2, cc + cp.cl / 2, 3 * T + 0.6, 3 * T + 0.6 + cp.cw, dk + 0.4, dk + 0.4 + cp.ch - 2.2, M.black);
+      box(cc - cp.cl / 2, cc + cp.cl / 2, 3 * T + 0.6, 3 * T + 0.6 + cp.cw, dk + 0.4 + cp.ch - 2.2, dk + 0.4 + cp.ch, M.red);
+      const ar = TH.airReel;
+      bar([ar.s0 + ar.w / 2 + 3, 3 * T + 4, thTop(PB, ar.row) - 1 - ar.rh], [cc + 5, 3 * T + 6, dk + 0.4 + cp.ch], 0.45, 0.45, M.ramp);
+      const cd = TH.cords, kzt = plate(cd.s0, cd.w, cd.row, cd.ph), kc = cd.s0 + cd.w / 2;
+      box(kc - 0.75, kc + 0.75, 3 * T, 3 * T + cd.arm, kzt - 6, kzt - 2, M.hold, {edge: true});
+      box(kc - 0.75, kc + 0.75, 3 * T + cd.arm - 1.5, 3 * T + cd.arm, kzt - 2, kzt, M.hold, {edge: true});
+      ext([[0, 0], [7, 0], [0, -5]], kc - 0.4, kc + 0.4, 3 * T, kzt - 6, M.hold);
+      [[3, 0xe07a1f], [6.5, 0xe8c21c], [10, 0x3f8f3a]].forEach(([y, col]) => { const co = new THREE.Mesh(new THREE.TorusGeometry(cd.R, 0.9, 10, 40), S_(col)); co.position.set(-kc, kzt - 2 - cd.R + 0.9, 3 * T + y); co.castShadow = true; G.add(co); });
+      lab('Cord reel', [TH.cordReel.s0 + 7, 12, thTop(PB, 6) - 9]);
+      lab('Air hose reel', [ar.s0 + 8, 13, thTop(PB, 6) - 10]);
+      lab('Compressor shelf', [cc, 22, dk + 8]);
+      lab('Extension cords', [kc, 15, kzt - 9]);
+    }
     // ---- rest of the side wall: cabinet and the back corner ----
     const BD = BACK.D, BWd = BACK.W, cb0 = SB - (BACK.C - BD) - CABW, cb1 = SB - (BACK.C - BD);
     box(SB, SB + BD + 6, BWd, YE, 0, CH, M.wall, {cast: false});
@@ -942,26 +1428,17 @@ function init3D() {
     box(...sy(9, 25), 13, 34, 25, 34.5, M.dark);
     box(...sy(9, 25), 20.5, 24.5, 35.98, 36.05, M.red, {cast: false});
     box(...sy(2.2, 32.4), 46.5, 49.2, 36, 38.7, M.alu, {edge: true});
-    let zb2 = holderB(SB, 4, 22, 44, 9, 7, PB);
-    [[24, 29], [30.5, 35.5], [37, 42]].forEach(([a, b]) => box(SB - 3 * T - 5.4, SB - 3 * T - 0.4, a, b, zb2, zb2 + 4.2, M.bin, {}, HG));
-    zb2 = holderB(SB, 6, 46, 70, 4.5, 3.6, PB);
+    let zb2 = holderB(SB, 6, 46, 70, 4.5, 3.6, PB);
     for (let i = 0; i < 5; i++) { const a = 49 + i * 4.4; box(SB - 4.8, SB - 3.6, a, a + 0.4, zb2 - 22, zb2 + 2, M.steel, {}, HG); box(SB - 6.2, SB - 3.2, a - 0.8, a + 1.4, zb2, zb2 + 2.4, M.black, {}, HG); box(SB - 7.4, SB - 4.2, a - 0.5, a + 1.1, zb2 - 17, zb2 - 12, M.black, {}, HG); }
     zb2 = holder(3, SB - 32, SB - 16, 7, 6, PB);
     [SB - 29, SB - 21].forEach(a => { box(a, a + 2, 2.6, 9.4, zb2 + 2.4, zb2 + 5.4, M.slate, {}, HG); box(a + 0.2, a + 1.8, 4.6, 6.6, zb2 - 4.5, zb2 + 2.4, M.slate, {}, HG); box(a - 0.3, a + 2.3, 3.6, 7.8, zb2 - 7.5, zb2 - 4.5, M.black, {}, HG); });
     // holders
-    let zs = holder(4, 44, 66, 9, 7, PB);
-    [[46, 51], [52.5, 57.5], [59, 64]].forEach(([p, q]) => box(p, q, 3.2, 8.6, zs, zs + 4.2, M.bin, {}, HG));
-    zs = holder(6, 70, 92, 4.5, 3.6, PB);
-    for (let i = 0; i < 5; i++) { const p = 73 + i * 4.2; box(p, p + 0.4, 3.6, 4.8, zs - 22, zs + 2, M.steel, {}, HG); box(p - 0.8, p + 1.4, 3.2, 6.2, zs, zs + 2.4, M.black, {}, HG); box(p - 0.8, p + 1.4, 3.2, 6.6, zs - 12, zs - 9.5, M.dark, {}, HG); box(p - 0.5, p + 1.1, 4.2, 7.4, zs - 17, zs - 12, M.black, {}, HG); }
-    zs = holder(1, 46, 68, 6, 5.5, PB);
-    [[48, 56], [58, 66]].forEach(([p, q]) => box(p, q, 3.1, 7.6, zs, zs + 4.4, M.slate, {}, HG));
-    zs = holder(2, 3, 15, 3, 0, PB);
-    [5.5, 12].forEach(p => { box(p - 0.6, p + 0.6, 2.25, 5.5, zs + 0.5, zs + 1.6, M.dark, {}, HG); const coil = new THREE.Mesh(new THREE.TorusGeometry(3.2, 0.7, 10, 28), M.slate); coil.position.set(-p, zs - 2.5, 6.2); coil.castShadow = true; HG.add(coil); });
     HG.visible = $('t-hold').checked;
 
     lab('Panel · ' + fr(d.PL) + ' × 48″', [S * 0.6, 1.6, PT - 1.6]);
     lab('Controller notch', [(CT.s0 + CT.s1) / 2, 4.5, CH - CT.v0 + 3.5]);
     lab('Ramp rack', [sb0 + d.BW / 2, 14, d.bases[0] - 16]);
+    lab('Track rails', [tr.rc, 5, tr.rt - 24]);
     lab('Beam', [S + 8, 24, BB - 3]);
     lab('Door track, 13-3/4″ out', [52, 14.5, CH - 9]);
     lab('Opener, 5″ out + release cord', [7, 9, CH - 29], true);
@@ -977,6 +1454,8 @@ function init3D() {
     wall: () => ({p: [60, 134, 60], t: [62, 6, 54]}),
     notch: () => ({p: [34, 34, P.CH - 36], t: [25, 0, P.CH - 44]}),
     ramps: () => { const d = dv(); return {p: [d.sb0 + d.BW / 2 - 30, 66, 58], t: [d.sb0 + d.BW / 2 + 2, 4, 44]}; },
+    rails: () => { const t = railGeo(dv()); return {p: [t.rc - 6, 80, 69], t: [t.rc + 2, 0, 65]}; },
+    station: () => ({p: [60, 118, 48], t: [62, 4, 46]}),
     door: () => ({p: [30, 44, P.CH - 26], t: [4, 3, P.CH - 30]}),
     side: () => { const d = dv(), hh = Math.atan(Math.tan(cam.fov * Math.PI / 360) * cam.aspect), dist = Math.max(158, (d.SB / 2 + 10) / Math.tan(hh)); return {p: [d.SB / 2 + 6, dist, 62], t: [d.SB / 2 + 6, 0, 58]}; },
     corner: () => { const d = dv(); return {p: [d.SB - 28, 24, d.PB + 47], t: [d.SB - 1, 1, d.PB + 38]}; },
@@ -1028,6 +1507,237 @@ function init3D() {
 try { init3D(); } catch (e) { $('fallback').style.display = 'grid'; $('c').style.display = 'none'; console.warn(e); }
 }
 
+</script>
+<script>
+
+/* ---------- piece drawings ---------- */
+(function(){
+const R=(w,h)=>[[0,0],[w,0],[w,h],[0,h]];
+const P=[
+{id:'A',name:'Boot backer',size:'7-1/4″ × 6-3/4″ · 1 per holder, 2 total',view:'Back face (the side toward the wall)',w:7.25,h:6.75,
+ dz:[[0,4.463,7.25,6.75],[3.25,0.75,4,3.75],[0,0,7.25,0.75]],
+ tx:[[3.625,6.3,'cleat F glues here','middle','sm']],
+ dots:[[0.75,0.375,'s'],[6.5,0.375,'s'],[3.625,2.25,'s'],[0.75,5.6,'e'],[3.625,5.6,'e'],[6.5,5.6,'e'],[1.625,3.25,'w'],[5.625,3.25,'w']],
+ dh:[[0,7.25,'7-1/4″']],dv:[[0,6.75,'6-3/4″']],
+ notes:['Floor screws: 2, 3/8″ up from the bottom edge, 3/4″ in from each end.','Divider screw: 1, 2-1/4″ up, centered.','Cleat F covers the top 2‑9/32″. Its 3 screws come in from the cleat side.','Lock screws: 2, from the front after hanging, 3-1/4″ up and 1-5/8″ in from each end.','The floor and divider sit against the other (front) face.']},
+{id:'B',name:'Floor',size:'7-1/4″ wide × 7″ deep · 1 per holder, 2 total',view:'Top face (back edge at the top)',w:7.25,h:7,
+ dz:[[0,0,7.25,0.75],[3.25,0.75,4,7]],
+ tx:[[3.625,0.375,'lip C','middle','sm'],[4.25,4.0,'divider D','start','sm'],[3.625,7,'back edge, against A','middle','sm',-14]],
+ dots:[[3.625,5.5,'s'],[3.625,2.25,'s'],[0.75,0.375,'s'],[6.5,0.375,'s'],[0.75,7,'e'],[6.5,7,'e']],
+ dh:[[0,7.25,'7-1/4″']],dv:[[0,7,'7″']],
+ notes:['Drive the 4 screws from underneath: 2 into the divider (centered, 1-1/2″ and 4-3/4″ from the back edge) and 2 into the lip (3/8″ from the front, 3/4″ in from each end).','The back edge butts against backer A, and A\u2019s 2 screws land here.','Each side edge takes 2 side screws.']},
+{id:'C',name:'Lip',size:'7-1/4″ × 1-1/2″ · 1 per holder, 2 total',view:'Front face',w:7.25,h:1.5,
+ dots:[[0.75,0,'e'],[6.5,0,'e'],[0,0.75,'e'],[7.25,0.75,'e']],
+ dh:[[0,7.25,'7-1/4″']],dv:[[0,1.5,'1-1/2″']],
+ notes:['Sits on the front edge of the floor, with the front faces flush.','Bottom edge: 2 screws come up through the floor.','Each end: 1 side screw.']},
+{id:'D',name:'Divider',size:'6-1/4″ long × 3″ tall · 1 per holder, 2 total',view:'Side face (back end at the left)',w:6.25,h:3,
+ dots:[[0,1.5,'e'],[1.5,0,'e'],[4.75,0,'e']],
+ tx:[[0,3,'back end','start','sm',-8]],
+ dh:[[0,6.25,'6-1/4″']],dv:[[0,3,'3″']],
+ notes:['Stands on the floor, centered, with 3-1/4″ to each side.','Back end: 1 screw through backer A, 1-1/2″ up from the divider\u2019s bottom.','Bottom edge: 2 screws up through the floor, 1-1/2″ and 4-3/4″ from the back end.','The front end touches the lip.']},
+{id:'E',name:'Side',size:'7-3/4″ long, 4″ → 2-1/4″ tall · 2 per holder, 4 total',view:'Outside face of the left side (wall at the left)',w:7.75,h:4,
+ out:[[0,0],[7.75,0],[7.75,2.25],[0,4]],
+ dl:[[[0.75,0],[0.75,3.83]],[[0.75,0.75],[7.75,0.75]],[[7,0.75],[7,2.25],[7.75,2.25]]],
+ dots:[[0.375,1.25,'s'],[0.375,2.75,'s'],[2.75,0.375,'s'],[5.75,0.375,'s'],[7.375,1.5,'s']],
+ dh:[[0,7.75,'7-3/4″']],dv:[[0,2.25,'2-1/4″']],dvl:[[0,4,'4″']],
+ notes:['Cut two from a 7-3/4″ × 6-1/4″ blank: draw a line from 4″ up on one end to 2-1/4″ up on the other and cut on it.','5 screws per side: 2 into the backer edge (3/8″ from the back, 1-1/4″ and 2-3/4″ up), 2 into the floor edge (3/8″ up, 2-3/4″ and 5-3/4″ from the back), and 1 into the lip (3/8″ from the front, 1-1/2″ up).','Keep the back and bottom flush with the backer and floor.','The right side is the same piece turned around.']},
+{id:'F',name:'Boot cleat',size:'7-1/4″ long · 1 per holder, 2 total',cleat:{scr:1.15},
+ notes:['Cut from the 45° cleat strip.','Glue the short face to the back of backer A, with the square edge flush with A\u2019s top.','3 × 1-1/4″ screws through the long face, 1-1/8″ below the top edge: 3/4″ from each end and one centered.','Countersink flush, because this face sits against the wall.']},
+{id:'G',name:'Keeper backer',size:'7-1/4″ × 6″ · 1 per holder, 2 total',view:'Back face (the side toward the wall)',w:7.25,h:6,
+ dz:[[0,3.713,7.25,6],[3.25,4,4,6]],
+ dots:[[3.625,4.6,'s'],[3.625,5.4,'s'],[0.75,5,'e'],[6.5,5,'e'],[0,4.5,'e'],[0,5.5,'e'],[7.25,4.5,'e'],[7.25,5.5,'e'],[1.625,2,'w'],[5.625,2,'w']],
+ dh:[[0,7.25,'7-1/4″']],dv:[[0,6,'6″']],
+ notes:['Center-arm screws: 2, centered, 5/8″ and 1-3/8″ below the top. Drive them before the cleat goes on, because the cleat covers them.','Cleat L covers the top 2‑9/32″, and its 2 screws come in from the cleat side.','The outer arms screw into both end edges, 1/2″ and 1-1/2″ below the top.','Lock screws: 2, from the front after hanging, 2″ up and 1-5/8″ in from each end.']},
+{id:'H',name:'Center arm',size:'7-3/4″ × 2″ · 1 per holder, 2 total',view:'Side face (back end at the left)',w:7.75,h:2,
+ dots:[[0,0.6,'e'],[0,1.4,'e'],[7.75,0.6,'e'],[7.75,1.4,'e']],
+ dh:[[0,7.75,'7-3/4″']],dv:[[0,2,'2″']],
+ notes:['Glue the back end to the front of backer G, centered and flush with the top.','Back end: 2 screws come through G. Front end: 2 screws come through the bar.']},
+{id:'J',name:'Outer arm',size:'8-1/2″ × 2″ · 2 per holder, 4 total',view:'Outside face (back end at the left)',w:8.5,h:2,
+ dz:[[0,0,0.75,2]],
+ dots:[[0.375,0.5,'s'],[0.375,1.5,'s'],[8.5,0.6,'e'],[8.5,1.4,'e']],
+ dh:[[0,8.5,'8-1/2″']],dv:[[0,2,'2″']],
+ notes:['Covers backer G\u2019s end edge (dashed), flush with G\u2019s top and back face.','2 screws into G\u2019s end edge, 3/8″ from the back end, 1/2″ and 1-1/2″ below the top.','Front end: 2 screws come through the bar.','Make the other one the same, turned around.']},
+{id:'K',name:'Front bar',size:'8-3/4″ × 2″ · 1 per holder, 2 total',view:'Front face',w:8.75,h:2,
+ dz:[[0,0,0.75,2],[4,0,4.75,2],[8,0,8.75,2]],
+ dots:[[0.375,0.6,'s'],[0.375,1.4,'s'],[4.375,0.6,'s'],[4.375,1.4,'s'],[8.375,0.6,'s'],[8.375,1.4,'s']],
+ dh:[[0,8.75,'8-3/4″']],dv:[[0,2,'2″']],
+ notes:['Spans the front ends of all three arms (dashed). Its ends sit flush with the outer arms\u2019 outside faces, and its top is flush with the arms.','6 screws, 2 into each arm end: 3/8″ in from each end plus the center, 5/8″ and 1-3/8″ below the top. Countersink.']},
+{id:'L',name:'Keeper cleat',size:'7-1/4″ long · 1 per holder, 2 total',cleat:{scr:1.0},
+ notes:['Cut from the 45° cleat strip.','Glue the short face to the back of backer G, flush with the top, after the center-arm screws are in.','2 × 1-1/4″ screws through the long face, 1″ below the top edge, 3/4″ from each end.','Countersink flush.']}
+];
+const f=n=>(+n).toFixed(1);
+function draw(p){
+ if(p.cleat) return cleat(p);
+ const L=40,Rm=76,T=26,B=40,k=Math.min(230/p.w,140/p.h,28);
+ const W=L+p.w*k+Rm,H=T+p.h*k+B,X=x=>L+x*k,Y=y=>T+(p.h-y)*k;
+ let s=`<svg viewBox="0 0 ${f(W)} ${f(H)}" role="img" aria-label="${p.name} drawing">`;
+ const out=p.out||R(p.w,p.h);
+ s+=`<polygon class="sw-pc" points="${out.map(q=>f(X(q[0]))+','+f(Y(q[1]))).join(' ')}"/>`;
+ (p.dz||[]).forEach(r=>s+=`<rect class="sw-dz" x="${f(X(r[0]))}" y="${f(Y(r[3]))}" width="${f((r[2]-r[0])*k)}" height="${f((r[3]-r[1])*k)}"/>`);
+ (p.dl||[]).forEach(l=>s+=`<polyline class="sw-dz" points="${l.map(q=>f(X(q[0]))+','+f(Y(q[1]))).join(' ')}"/>`);
+ (p.dh||[]).forEach(d=>{const y=Y(0)+18;s+=`<path class="sw-dm" d="M${f(X(d[0]))} ${f(Y(0)+3)}V${f(y+4)}M${f(X(d[1]))} ${f(Y(0)+3)}V${f(y+4)}M${f(X(d[0]))} ${f(y)}H${f(X(d[1]))}M${f(X(d[0])-3)} ${f(y+3)}l6 -6M${f(X(d[1])-3)} ${f(y+3)}l6 -6"/><text class="sw-t" x="${f((X(d[0])+X(d[1]))/2)}" y="${f(y+15)}" text-anchor="middle">${d[2]}</text>`;});
+ const vd=(d,xr,o,anc)=>{const x=X(xr)+o;s+=`<path class="sw-dm" d="M${f(X(xr)+(o>0?3:-3))} ${f(Y(d[0]))}H${f(x+(o>0?4:-4))}M${f(X(xr)+(o>0?3:-3))} ${f(Y(d[1]))}H${f(x+(o>0?4:-4))}M${f(x)} ${f(Y(d[0]))}V${f(Y(d[1]))}M${f(x-3)} ${f(Y(d[0])+3)}l6 -6M${f(x-3)} ${f(Y(d[1])+3)}l6 -6"/><text class="sw-t" x="${f(x+(o>0?6:-6))}" y="${f((Y(d[0])+Y(d[1]))/2+4)}" text-anchor="${anc}">${d[2]}</text>`;};
+ const xr=Math.max(...out.map(q=>q[0]));
+ (p.dv||[]).forEach(d=>vd(d,xr,16,'start'));
+ (p.dvl||[]).forEach(d=>vd(d,0,-14,'end'));
+ (p.tx||[]).forEach(t=>s+=`<text class="${t[4]}" x="${f(X(t[0]))}" y="${f(Y(t[1])+4+(t[5]||0))}" text-anchor="${t[3]}">${t[2]}</text>`);
+ (p.dots||[]).forEach(d=>s+=`<circle class="${d[2]==='s'?'sw-s':d[2]==='w'?'sw-w':'sw-e'}" cx="${f(X(d[0]))}" cy="${f(Y(d[1]))}" r="4"/>`);
+ return s+'</svg>';
+}
+function cleat(p){
+ const k=38,ox=136,oy=150,X=u=>ox+u*k,Y=v=>oy-v*k,sy=Y(3.037-p.cleat.scr);
+ let s=`<svg viewBox="0 0 300 186" role="img" aria-label="${p.name} end view">`;
+ s+=`<polygon class="sw-pc" points="${[[0,0],[0,3.037],[0.75,3.037],[0.75,0.75]].map(q=>f(X(q[0]))+','+f(Y(q[1]))).join(' ')}"/>`;
+ s+=`<line x1="${f(X(0)-22)}" y1="${f(sy)}" x2="${f(X(0.62))}" y2="${f(sy)}" stroke="#4a4f57" stroke-width="2.2"/><line x1="${f(X(0)-22)}" y1="${f(sy-5)}" x2="${f(X(0)-22)}" y2="${f(sy+5)}" stroke="#4a4f57" stroke-width="2.5"/>`;
+ s+=`<text class="sw-t" x="${f(X(0)-30)}" y="${f(Y(2.6))}" text-anchor="end">wall side</text><text class="sm" x="${f(X(0)-30)}" y="${f(Y(2.6)+15)}" text-anchor="end">long face 3‑1/32″</text>`;
+ s+=`<text class="sw-t" x="${f(X(0.75)+10)}" y="${f(Y(2.6))}">backer side</text><text class="sm" x="${f(X(0.75)+10)}" y="${f(Y(2.6)+15)}">short face 2‑9/32″</text><text class="sm" x="${f(X(0.75)+10)}" y="${f(Y(2.6)+29)}">glues to the backer</text>`;
+ s+=`<text class="sm" x="${f(X(0.375))}" y="${f(Y(3.037)-8)}" text-anchor="middle">square edge up, 3/4″</text>`;
+ s+=`<text class="sm" x="${f(X(0.375))}" y="${f(oy+20)}" text-anchor="middle">45° bevel: sharp edge points down on the wall side</text>`;
+ return s+'</svg>';
+}
+const g=document.getElementById('sw-grid');
+g.innerHTML=P.map(p=>`<div class="sw-card"><h4><span class="sw-id">${p.id}</span>${p.name}</h4><div class="sw-sz">${p.size}</div>${p.view?`<div class="sw-vw">${p.view}</div>`:'<div class="sw-vw">End view, as it hangs (wall at the left)</div>'}${draw(p)}<ul>${p.notes.map(n=>`<li>${n}</li>`).join('')}</ul></div>`).join('');
+})();
+
+/* ---------- 3D view ---------- */
+(function(){
+const wrap=document.getElementById('sw-v3'),cv=document.getElementById('sw-cv'),labs=document.getElementById('sw-labs');
+if(!window.THREE){wrap.classList.add('off');return;}
+let rd;try{rd=new THREE.WebGLRenderer({canvas:cv,antialias:true,alpha:true});}catch(e){wrap.classList.add('off');return;}
+rd.setClearColor(0x000000,0);
+rd.setPixelRatio(Math.min(window.devicePixelRatio||1,2));
+const scene=new THREE.Scene();
+const cam=new THREE.PerspectiveCamera(35,1,0.1,2000);
+const ctl=new THREE.OrbitControls(cam,cv);ctl.enableDamping=true;ctl.dampingFactor=0.12;
+scene.add(new THREE.HemisphereLight(0xffffff,0xb3a796,0.9));
+const d1=new THREE.DirectionalLight(0xffffff,0.6);d1.position.set(-25,45,35);scene.add(d1);
+const d2=new THREE.DirectionalLight(0xffffff,0.25);d2.position.set(35,12,-20);scene.add(d2);
+const RM=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const V=(x,y,z)=>new THREE.Vector3(x,y,z);
+const woodMats=[];
+function wood(c){const m=new THREE.MeshStandardMaterial({color:c,roughness:.85,metalness:0});woodMats.push(m);return m;}
+const edgeM=new THREE.LineBasicMaterial({color:0x3d3226,transparent:true,opacity:.45});
+const screwM=new THREE.MeshStandardMaterial({color:0x4a4f57,roughness:.4,metalness:.6});
+const lockM=new THREE.MeshStandardMaterial({color:0xd9622b,roughness:.5,metalness:.2});
+function geo(p){
+ if(p.box){const[b0,b1,c0,c1,e0,e1]=p.box;const g=new THREE.BoxGeometry(b1-b0,c1-c0,e1-e0);g.translate((b0+b1)/2,(c0+c1)/2,(e0+e1)/2);return g;}
+ const s=new THREE.Shape();p.pr.pts.forEach((q,i)=>i?s.lineTo(q[0],q[1]):s.moveTo(q[0],q[1]));
+ const len=p.pr.x[1]-p.pr.x[0];const g=new THREE.ExtrudeGeometry(s,{depth:len,bevelEnabled:false});
+ g.rotateY(-Math.PI/2);g.translate(p.pr.x[1],0,0);return g;
+}
+function meshOf(g,m){const o=new THREE.Group();o.add(new THREE.Mesh(g,m));o.add(new THREE.LineSegments(new THREE.EdgesGeometry(g,20),edgeM));return o;}
+function screw(s){
+ const g=new THREE.Group(),m=s.w?lockM:screwM;
+ const sh=new THREE.Mesh(new THREE.CylinderGeometry(0.085,0.05,s.L,10),m);sh.position.y=-s.L/2;g.add(sh);
+ const hd=new THREE.Mesh(new THREE.CylinderGeometry(0.19,0.19,0.08,16),m);hd.position.y=-0.03;g.add(hd);
+ g.position.set(s.p[0],s.p[1],s.p[2]);g.quaternion.setFromUnitVectors(V(0,-1,0),V(s.d[0],s.d[1],s.d[2]).normalize());
+ return g;
+}
+const sideP=[[0,0],[7.75,0],[7.75,2.25],[0,4]];
+const BOOT=[
+ {id:'A',box:[0.75,8,0,6.75,0,0.75],c:0xd8b787,ex:[0,0,-3]},
+ {id:'B',box:[0.75,8,0,0.75,0.75,7.75],c:0xe6c99d,ex:[0,-3,0]},
+ {id:'C',box:[0.75,8,0.75,2.25,7,7.75],c:0xd2ae7c,ex:[0,1,3.5]},
+ {id:'D',box:[4,4.75,0.75,3.75,0.75,7],c:0xc9a271,ex:[0,4,0]},
+ {id:'E',pr:{x:[0,0.75],pts:sideP},c:0xdfc193,ex:[-3.5,0,0]},
+ {id:'E',pr:{x:[8,8.75],pts:sideP},c:0xdfc193,ex:[3.5,0,0]},
+ {id:'F',pr:{x:[0.75,8],pts:[[0,6.75],[0,4.463],[-0.75,3.713],[-0.75,6.75]]},c:0xb48f60,ex:[0,0,-6.5]}
+];
+const BS=[
+ [6,{p:[1.5,5.6,-0.75],d:[0,0,1],L:1.25}],[6,{p:[4.375,5.6,-0.75],d:[0,0,1],L:1.25}],[6,{p:[7.25,5.6,-0.75],d:[0,0,1],L:1.25}],
+ [0,{p:[1.5,0.375,0],d:[0,0,1],L:2}],[0,{p:[7.25,0.375,0],d:[0,0,1],L:2}],[0,{p:[4.375,2.25,0],d:[0,0,1],L:2}],
+ [1,{p:[4.375,0,2.25],d:[0,1,0],L:2}],[1,{p:[4.375,0,5.5],d:[0,1,0],L:2}],[1,{p:[1.5,0,7.375],d:[0,1,0],L:2}],[1,{p:[7.25,0,7.375],d:[0,1,0],L:2}],
+ [0,{p:[2.375,3.25,0.75],d:[0,0,-1],L:1.25,w:1}],[0,{p:[6.375,3.25,0.75],d:[0,0,-1],L:1.25,w:1}]
+];
+[[1.25,0.375],[2.75,0.375],[0.375,2.75],[0.375,5.75],[1.5,7.375]].forEach(q=>{BS.push([4,{p:[0,q[0],q[1]],d:[1,0,0],L:2}]);BS.push([5,{p:[8.75,q[0],q[1]],d:[-1,0,0],L:2}]);});
+const KEEP=[
+ {id:'G',box:[0.75,8,0,6,0,0.75],c:0xd8b787,ex:[0,0,-3]},
+ {id:'H',box:[4,4.75,4,6,0.75,8.5],c:0xc9a271,ex:[0,2.6,0]},
+ {id:'J',box:[0,0.75,4,6,0,8.5],c:0xdfc193,ex:[-3.5,0,0]},
+ {id:'J',box:[8,8.75,4,6,0,8.5],c:0xdfc193,ex:[3.5,0,0]},
+ {id:'K',box:[0,8.75,4,6,8.5,9.25],c:0xe6c99d,ex:[0,0,3.8]},
+ {id:'L',pr:{x:[0.75,8],pts:[[0,6],[0,3.713],[-0.75,2.963],[-0.75,6]]},c:0xb48f60,ex:[0,0,-6.5]}
+];
+const KS=[
+ [0,{p:[4.375,4.6,0],d:[0,0,1],L:2}],[0,{p:[4.375,5.4,0],d:[0,0,1],L:2}],
+ [5,{p:[1.5,5,-0.75],d:[0,0,1],L:1.25}],[5,{p:[7.25,5,-0.75],d:[0,0,1],L:1.25}],
+ [2,{p:[0,4.5,0.375],d:[1,0,0],L:2}],[2,{p:[0,5.5,0.375],d:[1,0,0],L:2}],[3,{p:[8.75,4.5,0.375],d:[-1,0,0],L:2}],[3,{p:[8.75,5.5,0.375],d:[-1,0,0],L:2}],
+ [0,{p:[2.375,2,0.75],d:[0,0,-1],L:1.25,w:1}],[0,{p:[6.375,2,0.75],d:[0,0,-1],L:1.25,w:1}]
+];
+[0.375,4.375,8.375].forEach(x=>[4.6,5.4].forEach(y=>KS.push([4,{p:[x,y,9.25],d:[0,0,-1],L:2}])));
+function unit(defs,scr){
+ const root=new THREE.Group(),parts=[];
+ defs.forEach(p=>{const g=geo(p);const grp=meshOf(g,wood(p.c));const wrapG=new THREE.Group();wrapG.add(grp);g.computeBoundingBox();const c=new THREE.Vector3();g.boundingBox.getCenter(c);parts.push({g:wrapG,ex:V(...p.ex),c,id:p.id});root.add(wrapG);});
+ scr.forEach(([i,s])=>parts[i].g.add(screw(s)));
+ return {root,parts};
+}
+const boot=unit(BOOT,BS),keep=unit(KEEP,KS);
+scene.add(boot.root);scene.add(keep.root);
+/* wall scene */
+const wall=new THREE.Group();scene.add(wall);
+const panelM=new THREE.MeshStandardMaterial({color:0xece4d6,roughness:.9});
+const cleatM=new THREE.MeshStandardMaterial({color:0xcdb48c,roughness:.9});
+const ghostM=new THREE.MeshStandardMaterial({color:0xe2dbcf,roughness:.9,transparent:true,opacity:.55});
+wall.add(meshOf(geo({box:[0.75,30,0,48,-0.75,0]}),panelM));
+wall.add(new THREE.Mesh(geo({box:[0,0.75,0,48,-0.75,15]}),ghostM));
+for(let r=0;r<8;r++){const zb=6*r;wall.add(meshOf(geo({pr:{x:[1.5,30],pts:[[0,zb],[0.75,zb],[0.75,zb+3.037],[0,zb+2.287]]}}),cleatM));}
+const redM=new THREE.MeshStandardMaterial({color:0xd8261c,roughness:.5});
+const blkM=new THREE.MeshStandardMaterial({color:0x1e1e1e,roughness:.6});
+const gripM=new THREE.MeshStandardMaterial({color:0x2b2b2b,roughness:1});
+const saws=new THREE.Group();wall.add(saws);
+for(let h=0;h<2;h++){
+ const s0=2.5+9*h;
+ const b=unit(BOOT,BS);b.root.position.set(s0,-1.43,0.75);wall.add(b.root);
+ const k=unit(KEEP,KS);k.root.position.set(s0,35.32,0.75);wall.add(k.root);
+ [1,5].forEach(off=>{const x=s0+off;
+  saws.add(meshOf(geo({box:[x,x+2.75,0.57,41.07,1.75,7.5]}),redM));
+  saws.add(meshOf(geo({box:[x,x+2.75,-0.68,0.57,1.75,7.5]}),blkM));
+  saws.add(meshOf(geo({box:[x,x+2.75,41.07,42.32,1.75,7.5]}),blkM));
+  saws.add(new THREE.Mesh(geo({box:[x+0.35,x+2.4,2.4,18.9,7.5,7.56]}),gripM));
+  saws.add(new THREE.Mesh(geo({box:[x+0.35,x+2.4,24.1,40.6,7.5,7.56]}),gripM));
+  saws.add(meshOf(geo({box:[x+0.8,x+1.95,19.4,23.6,7.5,7.85]}),redM));
+ });
+}
+/* labels */
+function mkLab(t,cls){const d=document.createElement('div');d.className='sw-lb'+(cls?' '+cls:'');d.textContent=t;labs.appendChild(d);return d;}
+boot.parts.forEach(p=>p.el=mkLab(p.id));keep.parts.forEach(p=>p.el=mkLab(p.id));
+const wl=[{v:V(11.4,-5.5,10),el:mkLab('Boots · bottom row','w')},{v:V(11.4,45.5,11),el:mkLab('Keepers · 36″ row','w')},{v:V(0.4,24,14),el:mkLab('toolbox wall','w')}];
+/* state */
+let view='boot',ex=0,exT=0,xr=false;
+const btn=id=>document.getElementById(id);
+const VIEWS={boot:{t:V(4.375,2.6,3.6),o:V(-11.5,12.5,21.5)},keep:{t:V(4.375,3.4,4.2),o:V(-11.5,11,22.5)},wall:{t:V(13,21,4),o:V(40,9,80)}};
+function setView(v){
+ view=v;boot.root.visible=v==='boot';keep.root.visible=v==='keep';wall.visible=v==='wall';
+ ['sw-vBoot','sw-vKeep','sw-vWall'].forEach((id,i)=>btn(id).setAttribute('aria-pressed',['boot','keep','wall'][i]===v));
+ btn('sw-tEx').disabled=v==='wall';btn('sw-tSaw').disabled=v!=='wall';
+ const P=VIEWS[v];ctl.target.copy(P.t);cam.position.copy(P.t).add(P.o);ctl.update();
+}
+btn('sw-vBoot').onclick=()=>setView('boot');btn('sw-vKeep').onclick=()=>setView('keep');btn('sw-vWall').onclick=()=>setView('wall');
+btn('sw-tEx').onclick=()=>{exT=exT?0:1;btn('sw-tEx').setAttribute('aria-pressed',!!exT);if(RM)ex=exT;};
+btn('sw-tX').onclick=()=>{xr=!xr;btn('sw-tX').setAttribute('aria-pressed',xr);woodMats.forEach(m=>{m.transparent=xr;m.opacity=xr?.28:1;m.depthWrite=!xr;m.needsUpdate=true;});};
+btn('sw-tSaw').onclick=()=>{saws.visible=!saws.visible;btn('sw-tSaw').setAttribute('aria-pressed',saws.visible);};
+function size(){const w=wrap.clientWidth,h=wrap.clientHeight;rd.setSize(w,h,false);cam.aspect=w/h;cam.updateProjectionMatrix();}
+new ResizeObserver(size).observe(wrap);size();
+const tmp=new THREE.Vector3();
+function place(el,v,show){if(!show){el.style.display='none';return;}tmp.copy(v).project(cam);if(tmp.z>1){el.style.display='none';return;}el.style.display='block';el.style.left=((tmp.x+1)/2*wrap.clientWidth)+'px';el.style.top=((1-tmp.y)/2*wrap.clientHeight)+'px';}
+function frame(){
+ ex+=(exT-ex)*(RM?1:0.14);if(Math.abs(exT-ex)<0.001)ex=exT;
+ [boot,keep].forEach(u=>u.parts.forEach(p=>{p.g.position.copy(p.ex).multiplyScalar(ex);}));
+ ctl.update();rd.render(scene,cam);
+ boot.parts.forEach(p=>place(p.el,tmp.copy(p.c).addScaledVector(p.ex,ex).clone(),view==='boot'));
+ keep.parts.forEach(p=>place(p.el,tmp.copy(p.c).addScaledVector(p.ex,ex).clone(),view==='keep'));
+ wl.forEach(l=>place(l.el,l.v,view==='wall'));
+}
+let need=true,vis=true;
+ctl.addEventListener('change',()=>{need=true;});
+['sw-vBoot','sw-vKeep','sw-vWall','sw-tEx','sw-tX','sw-tSaw'].forEach(id=>btn(id).addEventListener('click',()=>{need=true;}));
+new ResizeObserver(()=>{need=true;}).observe(wrap);
+if('IntersectionObserver' in window)new IntersectionObserver(es=>{vis=es[0].isIntersecting;if(vis)need=true;}).observe(wrap);
+function loop(){requestAnimationFrame(loop);if(!vis)return;const moving=ctl.update()||Math.abs(exT-ex)>0.001;if(moving||need){need=false;frame();if(Math.abs(exT-ex)>0.001)need=true;}}
+setView('boot');
+window.__swFrame=frame;window.__swSetView=setView;
+loop();
+})();
 </script>
 </body>
 </html>
